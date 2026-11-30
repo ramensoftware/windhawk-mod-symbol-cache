@@ -161,6 +161,14 @@ class TestProcessSymbolBlock(unittest.TestCase):
                   '};\n')
         self.assertEqual(self.process(source), ['void __cdecl f(void)'])
 
+    def test_a_name_with_an_arch_prefix(self):
+        source = ('const SYMBOL_HOOK targetDllHooks[] = {\n'
+                  '    {{LR"(void f(void))", LR"(arch=ARM64EC\\void f(void))"},\n'
+                  '     (void**)&original},\n'
+                  '};\n')
+        self.assertEqual(self.process(source),
+                         ['void f(void)', 'arch=ARM64EC\\void f(void)'])
+
     def test_a_string_given_to_a_member_which_is_not_the_names(self):
         source = ('const SYMBOL_HOOK targetDllHooks[] = {\n'
                   '    {{L"a"}, (void**)&original, L"b"},\n'

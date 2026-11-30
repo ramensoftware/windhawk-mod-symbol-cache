@@ -897,8 +897,20 @@ class TestConcatAdjacentLiterals(PreprocessorTestCase):
         self.assertEqual(concat_adjacent_literals('"a" \'x\' "b"'),
                          'L"a" \'x\' L"b"')
 
+    def test_a_backslash_in_a_raw_literal_is_kept_raw(self):
+        cases = [
+            (r'LR"(arch=x\a)"', r'LR"(arch=x\a)"'),
+            (r'R"(a\)" "b"', r'LR"(a\b)"'),
+            (r'{R"(a\b)", "c"}', r'{LR"(a\b)", L"c"}'),
+        ]
+
+        for code, expected in cases:
+            with self.subTest(code=code):
+                self.assertEqual(concat_adjacent_literals(code), expected)
+
     def test_a_value_which_cannot_be_rewritten_is_rejected(self):
-        for code in (r'"a\\b"', r'"a\"b"', r'"a\n"', 'R"(a"b)"', 'R"(a\nb)"'):
+        for code in (r'"a\\b"', r'"a\"b"', r'"a\n"', 'R"(a"b)"', 'R"(a\nb)"',
+                     r'R"(a\b)" "\\c"'):
             with self.subTest(code=code):
                 with self.assertRaises(Exception):
                     concat_adjacent_literals(code)
