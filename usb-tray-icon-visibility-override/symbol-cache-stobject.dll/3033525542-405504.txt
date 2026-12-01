@@ -1,0 +1,1 @@
+1#3033525542#405504#void __cdecl HotPlugShowNotifyIcon(int)#29240#void __cdecl UpdateHotPlugIconState(void)#41708

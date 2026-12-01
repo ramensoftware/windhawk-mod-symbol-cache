@@ -1,0 +1,1 @@
+1;stobject.dll;arm64_1041516161_741376;void __cdecl HotPlugShowNotifyIcon(int);97152;void __cdecl UpdateHotPlugIconState(void);
