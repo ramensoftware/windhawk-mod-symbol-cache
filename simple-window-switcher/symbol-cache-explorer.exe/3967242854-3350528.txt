@@ -1,0 +1,1 @@
+1#3967242854#3350528#protected: void __cdecl CTray::_RaiseDesktop(enum RAISEDESKTOPFLAGS)#31024#protected: void __cdecl CTray::HandlePTPTap(enum SETTING_IDENTIFIER)#945320
