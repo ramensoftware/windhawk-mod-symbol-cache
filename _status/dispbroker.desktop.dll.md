@@ -98,12 +98,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | a34852...<!-- a34852133337f583bf805a9ad18f75224a7e87e8e99fc50f7de0aaca38aae634 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🔴](https://msdl.microsoft.com/download/symbols/dispbroker.desktop.dll/AEADFB1212d000/dispbroker.desktop.dll) | ❓ |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 43b95a...<!-- 43b95a8eba5505bde6bac26fb15379dfc0d863a6e89e645cec0328b9f64370d1 --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🔴](https://msdl.microsoft.com/download/symbols/dispbroker.desktop.dll/F28CF874126000/dispbroker.desktop.dll) | ❓ |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -123,8 +117,6 @@
 | d43188...<!-- d43188fc308e73621b5bda9ce2f86f6d5fcbbe925e3efbb4008e23cd5bf528cc --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 | 2e619d...<!-- 2e619de64b27a1b9e9cfde2ca6f668c49bcb7ea20ece5bfe8a8bb39c03a8951b --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | 🔴 | ❓ |
 | 1481fa...<!-- 1481fa91c0d041a9b01d5d4b3cb1016f131fddd28e208c264e3d330f5fae417d --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🔴](https://msdl.microsoft.com/download/symbols/dispbroker.desktop.dll/0FB0EFF812a000/dispbroker.desktop.dll) | ❓ |
-| 67a88a...<!-- 67a88a6c8fda8f3d90ea7cb10cf62a8993c55f9ff24b9036cb93402a0f4c8e99 --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3112 | [🔴](https://msdl.microsoft.com/download/symbols/dispbroker.desktop.dll/E08D8687128000/dispbroker.desktop.dll) | ❓ |
-| 3cb12d...<!-- 3cb12dc6ca62cfa10472b41ef19cda68b9857b1003c5d22f2c2ba576541d45e4 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> | 10.0.28000.3032 | 10.0.28000.3032 | [🔴](https://msdl.microsoft.com/download/symbols/dispbroker.desktop.dll/D761042A128000/dispbroker.desktop.dll) | ❓ |
 
 ### 10.0.26100
 

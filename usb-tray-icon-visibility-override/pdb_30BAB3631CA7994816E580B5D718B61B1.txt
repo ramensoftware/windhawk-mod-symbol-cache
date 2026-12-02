@@ -1,1 +1,0 @@
-1#stobject.dll#x86-64_2293650171_401408#void __cdecl HotPlugShowNotifyIcon(int)#29240#void __cdecl UpdateHotPlugIconState(void)#41708

@@ -68,12 +68,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | f4d6ee...<!-- f4d6ee535e88c53c55af08da1f1f60c1a56a20ec4080cc82810e61fa948f5359 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 2608.7000.0.6000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/systemtray.dll/6A7666D2203000/systemtray.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SystemTray.pdb/E27E58E0F6214CA3A4245911286DBCE11/SystemTray.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| a3561b...<!-- a3561b6999f539ee5801e2d78add1f485e8a17ba92d11919cc86b7bd0ec4988f --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 2607.29000.0.6000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/systemtray.dll/6A6A3A99202000/systemtray.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SystemTray.pdb/B2DA352EDF914331A8103DBFD065A8E71/SystemTray.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |

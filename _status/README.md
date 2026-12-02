@@ -4,6 +4,7 @@
 | ------ |
 | [actioncenter.dll](actioncenter.dll.md) |
 | [applicationframe.dll](applicationframe.dll.md) |
+| [audioses.dll](audioses.dll.md) |
 | [authui.dll](authui.dll.md) |
 | [cbdhsvc.dll](cbdhsvc.dll.md) |
 | [cmd.exe](cmd.exe.md) |

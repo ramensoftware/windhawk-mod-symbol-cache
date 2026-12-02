@@ -100,12 +100,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | e36b2d...<!-- e36b2d3281b1631ce6ad04159c7f90c5ac5e1f41b00879957c4bec18f73df0d4 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🔴](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/60C8B1CE12d000/taskbarcpl.dll) | ❓ |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 17ada9...<!-- 17ada9d4cdf4bc8d81a3f937f223f4b1e4e2120e02552673ff86adee9e7775d4 --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🔴](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/2E904ADB12d000/taskbarcpl.dll) | ❓ |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |

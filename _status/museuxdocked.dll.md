@@ -84,12 +84,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | cc1049...<!-- cc1049b43bfcbf31557e99ac0f37b87d6be4e6ba47a3c61bceabde9b9c2009f5 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/museuxdocked.dll/31E036D519000/museuxdocked.dll) | [🟢](https://msdl.microsoft.com/download/symbols/MuseUxDocked.pdb/CA54AA3D5CD0A97EAB104C3E78B457561/MuseUxDocked.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 38d586...<!-- 38d5862e94b62ec355d75f1ed03e0b6b85b4557afa68640c597aeddf95ac0708 --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/museuxdocked.dll/5636B0CD1b000/museuxdocked.dll) | [🟢](https://msdl.microsoft.com/download/symbols/MuseUxDocked.pdb/1EC59A1D3C7F42D6435382ACC2D211971/MuseUxDocked.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -107,8 +101,6 @@
 | 074d45...<!-- 074d459df0b11159e37b30b93ba98115ad14c975c8d7a40dcbc44d8d35f80cc1 --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | [🟢](https://msdl.microsoft.com/download/symbols/museuxdocked.dll/121BBB911a000/museuxdocked.dll) | [🟢](https://msdl.microsoft.com/download/symbols/MuseUxDocked.pdb/AA6C31DC3D41DA99BCE408049F3A4CA31/MuseUxDocked.pdb) |
 | a5e6b9...<!-- a5e6b927214ea745241573f9b698e9e7026fad00bbcb7a38168c7ca62c6a113e --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 | 2bcad1...<!-- 2bcad1ec69aa03e211ff8450417787e93e59578201e1d320899b9f957b3fceab --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/museuxdocked.dll/A69239C01a000/museuxdocked.dll) | [🟢](https://msdl.microsoft.com/download/symbols/MuseUxDocked.pdb/ECCC706CB168AB77F96FA001AB8D3D4F1/MuseUxDocked.pdb) |
-| f5f448...<!-- f5f44886050796298008cffeb63ef53675bb7bf1b380110f8897ff77efc75e2b --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> |  | 10.0.28000.3032 | [🟢](https://msdl.microsoft.com/download/symbols/museuxdocked.dll/23A1D3BF1a000/museuxdocked.dll) | [🟢](https://msdl.microsoft.com/download/symbols/MuseUxDocked.pdb/DD188F57F40D088EADCAA6C16EFE36DF1/MuseUxDocked.pdb) |
-| e21648...<!-- e21648a7a6862056cf19129127548350b16274ae725595afd5bf7472d59dd472 --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/museuxdocked.dll/778987C41a000/museuxdocked.dll) | [🟢](https://msdl.microsoft.com/download/symbols/MuseUxDocked.pdb/461600CC9DBF168FC94ED3F66BF855471/MuseUxDocked.pdb) |
 
 ### 10.0.26100
 

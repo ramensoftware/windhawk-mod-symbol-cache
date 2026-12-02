@@ -108,12 +108,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 02dd3f...<!-- 02dd3f5159f1a6ac0978d4862743887ee2f2c1b874647a5a62ed4e03da4e143d --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/62CC048231000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/2DF49D18D53AF9B0C8AD5C00C45F56E61/winbrand.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| a9a400...<!-- a9a4005758f8e87947139b41ef1e4ab839612f3e337c4959c7dc8282f3a1a025 --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/EF4A882F31000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/6ECBEE0019621425551DA402991B9EB71/winbrand.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -132,8 +126,6 @@
 | 200e71...<!-- 200e715a9b8053be9e38a1995e4525ab0fa424b1597fcc474957c67a166f0a4c --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/7BBB172D33000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/75AF9A381CB26B79308A342A7A4C70C71/winbrand.pdb) |
 | 533313...<!-- 533313e0d4450da8f629192618f43ae0c15beae4bceef8a6540f704c491774f0 --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 | 1582ad...<!-- 1582ad4b803d2ea56d5899e2637662661aeb71319a3654108a46604a48565611 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/FCB00D5533000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/B83FD3A9FAB0A1E4B4224363EF097B0D1/winbrand.pdb) |
-| d47c93...<!-- d47c93434b49c42ddcf11e40730fd438b6e2cebacff5db5b35c7fe7a9fc6c302 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> |  | 10.0.28000.3032 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/A03BFD7B33000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/51C26D7241CF07393640667716DFB06F1/winbrand.pdb) |
-| 937bf7...<!-- 937bf72d78f4abe0fda44398e1b5a5d76f98cd99809e3a60c99df00cf76d8467 --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/FF1BF4B733000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/CC9C0B034D8D7C8B9BA1E61DAD72853A1/winbrand.pdb) |
 
 ### 10.0.26100
 

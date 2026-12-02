@@ -80,12 +80,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 4ca02c...<!-- 4ca02cf99fc9fad5ce6cfc87347cbefe173321a573917eb85f6210d4ba70c1d0 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 2608.8002.0.6000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.view.dll/6A775526994000/taskbar.view.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.View.pdb/1AA6F171FD5346299D07F3D02FC223EE1/Taskbar.View.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| e169fd...<!-- e169fd9c4a0cb714a264d1d597c627500084aa97f2cf5680c4b4aaeb359ce8b9 --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 2608.3000.100.6000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.view.dll/6A727035993000/taskbar.view.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.View.pdb/D8BC3A3B6F184730A09B76DC91EF9FBA1/Taskbar.View.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -110,7 +104,6 @@
 | fb0c9f...<!-- fb0c9ff7271f4d3e2d312b340f36c4526aa7d8271e0069837af9da1ea95ffbd1 --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> | 2610.19001.100.0 | 10.0.26100.9876 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.view.dll/6ADFF1F399b000/taskbar.view.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.View.pdb/2E8A4189C7314C0E848B07A0E9D831321/Taskbar.View.pdb) |
 | 161bfd...<!-- 161bfdd9e7e24b2acd00cbb1689e4c2562bff89b80f71908d9c4039b2874b20d --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> | 2610.13000.100.6000 | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.view.dll/6ACF406399a000/taskbar.view.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.View.pdb/F1BCB33F6D8E4F379E11E989734155071/Taskbar.View.pdb) |
 | d3df25...<!-- d3df25b7325eeac2c3d76b4451580faba11b22239de006768531ba23dd0267f4 --> | 2026-10-23 | e40554cc...<!-- e40554cc-ac0b-4a07-b9a0-701d7893a07e --> | 2610.6003.0.6000 | 10.0.26100.9757 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.view.dll/6AC58260987000/taskbar.view.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.View.pdb/3DD9B85CE33346F78B05F4A25401568C1/Taskbar.View.pdb) |
-| 9e8891...<!-- 9e88912521e2390f31a2e87ef961989928c3d5a436c0656d211f7f285ca71441 --> | 2026-10-02 | 418a07e4...<!-- 418a07e4-a107-4852-af98-df842c41465f --> | 2609.10000.100.6000 | 10.0.26100.9587 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.view.dll/6AA349B0982000/taskbar.view.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.View.pdb/21A1A751EFD847AEB9F8FF1276D968761/Taskbar.View.pdb) |
 
 ### 10.0.22621
 

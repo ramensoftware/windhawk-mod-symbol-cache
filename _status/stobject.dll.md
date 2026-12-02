@@ -113,12 +113,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 746e9a...<!-- 746e9a3cb7cc24f71a4a395bf6d8129a14f3bb534ed6e573920bca2696e6a3a3 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/stobject.dll/55183ABC60000/stobject.dll) | [🟢](https://msdl.microsoft.com/download/symbols/stobject.pdb/1E382EA9437DEFDF41C60E1F05EFD91B1/stobject.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| c0f7d6...<!-- c0f7d6e498e702ced1c6a94e4f863c9b0909845dd5ce7df58f933a145a5d4e5e --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/stobject.dll/114839E560000/stobject.dll) | [🟢](https://msdl.microsoft.com/download/symbols/stobject.pdb/B9DCAC1D3517448867C4EBF62F54787A1/stobject.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -141,8 +135,6 @@
 | 8089b1...<!-- 8089b18b8f181ffad14c67a4f060dd3d3d826754c618fb156bcbc8ae81dd5dc6 --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 | 0fed4b...<!-- 0fed4bf772d35d8ccc9f9dd74b918fd4b982c07d42f3dbaf1f6b253481076244 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/stobject.dll/F834242763000/stobject.dll) | [🟢](https://msdl.microsoft.com/download/symbols/stobject.pdb/36122B0CCFEB69F883094C4E88FBE7241/stobject.pdb) |
 | 3066d3...<!-- 3066d3cf82e77aef4db5350f483942ac3f21f726f745479bf7d3d050f46f91d9 --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/stobject.dll/9CB9504063000/stobject.dll) | [🟢](https://msdl.microsoft.com/download/symbols/stobject.pdb/9AEB34382617CA031FDBE65C0D03645D1/stobject.pdb) |
-| 62c6a8...<!-- 62c6a8cec8c2f6c18f29a31e5f890731204101b93d486935e3acb32375a58ce6 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> | 10.0.28000.3122 | 10.0.28000.3122 | [🟢](https://msdl.microsoft.com/download/symbols/stobject.dll/953C5EC962000/stobject.dll) | [🟢](https://msdl.microsoft.com/download/symbols/stobject.pdb/1CF24AFFB1F4678F89AADDB3E674B7591/stobject.pdb) |
-| b5dc17...<!-- b5dc17d2704e3760c745285e848fc0f2822ff5af6a2bdd6d93e47c8f26c4b08c --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3112 | [🟢](https://msdl.microsoft.com/download/symbols/stobject.dll/88B652FB62000/stobject.dll) | [🟢](https://msdl.microsoft.com/download/symbols/stobject.pdb/30BAB3631CA7994816E580B5D718B61B1/stobject.pdb) |
 
 ### 10.0.26100
 
@@ -168,8 +160,6 @@
 | ca42c6...<!-- ca42c680a3f8f27ff75e502cde92bd03d2cfe1568d72cb17b3b5ef12e699fbef --> | 2026-10-16 | c3a9b208...<!-- c3a9b208-4ef4-47b9-a35d-c49436347474 --> |  | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/stobject.dll/6134D65E64000/stobject.dll) | [🟢](https://msdl.microsoft.com/download/symbols/stobject.pdb/8057644628C79590FC45C6FDE2ECE19E1/stobject.pdb) |
 | 6cb8f0...<!-- 6cb8f0a0b9c0915a94a67b06d262d45a105a1234acbf2fcff4bb8f71d3fdeff5 --> | 2026-10-16 | b7cbe624...<!-- b7cbe624-ae0e-43a7-93e4-b56e624489ee --> | 10.0.26100.9616 | 10.0.26100.9616 | [🟢](https://msdl.microsoft.com/download/symbols/stobject.dll/C1DCF01F64000/stobject.dll) | [🟢](https://msdl.microsoft.com/download/symbols/stobject.pdb/28482A01392E1CE54957C941F30914911/stobject.pdb) |
 | a60450...<!-- a60450f0d08228fe1ff29bd66ae23e9f09810848f4d90c607c0d0511185e4eb5 --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> |  | 10.0.26100.9606 | [🟢](https://msdl.microsoft.com/download/symbols/stobject.dll/B8E0806E64000/stobject.dll) | [🟢](https://msdl.microsoft.com/download/symbols/stobject.pdb/75A2DB580B606707617194E262D7839C1/stobject.pdb) |
-| 0f4f90...<!-- 0f4f90a2c5bb3e46cb30b93225b6206252f19fbe990fa4dbb1dd44a50aa48155 --> | 2026-10-02 | 2fd276a6...<!-- 2fd276a6-a727-40b6-b642-d71660dfe30c --> |  | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/stobject.dll/2598E4DF64000/stobject.dll) | [🟢](https://msdl.microsoft.com/download/symbols/stobject.pdb/C9009A5D079CEC9267F321333CD959111/stobject.pdb) |
-| 849337...<!-- 84933785715667378d4135f753e5c489393f2e59691372c53fcbb29086c58531 --> | 2026-10-02 | 418a07e4...<!-- 418a07e4-a107-4852-af98-df842c41465f --> | 10.0.26100.9587 | 10.0.26100.9587 | [🟢](https://msdl.microsoft.com/download/symbols/stobject.dll/C8D8FF2F64000/stobject.dll) | [🟢](https://msdl.microsoft.com/download/symbols/stobject.pdb/E7BE30B777EAD1E9F6214ED02604C3901/stobject.pdb) |
 
 ### 10.0.22621
 

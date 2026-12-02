@@ -102,12 +102,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 236a24...<!-- 236a24edd22aad1e9e4c990b3fa286af303d01fdb0c241c3aaa10d55a24d15ed --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.graphics.display.displayenhancementmanagement.dll/C3561E8030000/windows.internal.graphics.display.displayenhancementmanagement.dll) | ❓ |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| edc7bf...<!-- edc7bf302be555770f92d40fac770a24e82f2fcdee630436b0f178f145166608 --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.graphics.display.displayenhancementmanagement.dll/DE95B8B430000/windows.internal.graphics.display.displayenhancementmanagement.dll) | ❓ |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -128,8 +122,6 @@
 | 5bcade...<!-- 5bcade5aceca92cd74cf0dec0c2644e6b13bed598a1a653938e8ccafab65729b --> | 2026-10-16 | 87eb00ac...<!-- 87eb00ac-5c24-4a60-a005-a5bbf9f58b2f --> |  | 10.0.28000.3272 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.graphics.display.displayenhancementmanagement.dll/566EE48131000/windows.internal.graphics.display.displayenhancementmanagement.dll) | ❓ |
 | bcf6a2...<!-- bcf6a2be8c369928df3de66d76722a08374d3cb1b4b19a5c04dd6a1d311cd46b --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.graphics.display.displayenhancementmanagement.dll/599CD30B31000/windows.internal.graphics.display.displayenhancementmanagement.dll) | ❓ |
 | c4407f...<!-- c4407f178553fa5b87cbaf494da548dde47c2f6190f6326a624b40a1f7ee0430 --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.graphics.display.displayenhancementmanagement.dll/42E2362A31000/windows.internal.graphics.display.displayenhancementmanagement.dll) | ❓ |
-| 4ed6d2...<!-- 4ed6d2096d1f45e9adb4048a9b67be321e6534987191bd3b1a1f497f06a1bdc8 --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3112 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.graphics.display.displayenhancementmanagement.dll/0EB0E50531000/windows.internal.graphics.display.displayenhancementmanagement.dll) | ❓ |
-| d45a79...<!-- d45a7944cb533e85401acc1d61692562c08fda5e7a83b0644af7cccd465a5713 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> |  | 10.0.28000.3032 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.graphics.display.displayenhancementmanagement.dll/91F46C1631000/windows.internal.graphics.display.displayenhancementmanagement.dll) | ❓ |
 
 ### 10.0.26100
 

@@ -122,12 +122,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 7174ab...<!-- 7174ab62c2e24599701326cfae67b3956418e3916879001a55cb4fbee7475ec9 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/5D43ECA68bb000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/607D9823C35ADACF3B3D47D0B7C85C8E1/Windows.Storage.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 296fe0...<!-- 296fe0301f899879fa831563dacf740d14baea11fc13b94b295ca8f3d4a81e28 --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/E21FA93E8ba000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/DD337E87A8A7B6335C67C0EFC80187801/Windows.Storage.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -157,8 +151,6 @@
 | 497090...<!-- 4970902d723db8f6c4b070f20899dde6a689ce71acaccc3aea06da039b80877d --> | 2026-10-16 | 87eb00ac...<!-- 87eb00ac-5c24-4a60-a005-a5bbf9f58b2f --> |  | 10.0.28000.3272 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/712D3EFD8b7000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/93D34C73B8D9E0B9FF98A9272CFA65D41/Windows.Storage.pdb) |
 | 58309b...<!-- 58309bb2d4ab15bbe5448f5b72d7789baaddb7920111ec2e423d5f53e16866ee --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/147A80318b7000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/6B62A589A69B54FD79A246DE9D91D9061/Windows.Storage.pdb) |
 | 109306...<!-- 1093063c357dc138f39062de7cf08793421132c0752ab2ce2ee105c2effd9d29 --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/81C747558b6000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/7C34D1520DB394E596AEF5B734D06EA21/Windows.Storage.pdb) |
-| d4f917...<!-- d4f91701475b014f99ca9762bd357614cea386d8e3e9b86d75f711c5d60124f9 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> |  | 10.0.28000.3151 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/926570718b6000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/063F24487A544D6EE17A9363E145B6EF1/Windows.Storage.pdb) |
-| 39b0fa...<!-- 39b0fa7861ab2826c778bb64bcc201e08d13bdd7d83b1dea7d8d114f2975d068 --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3142 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/1E1572268b7000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/ED42FDEE5F05AA99B1E9C48B1F0A6BE91/Windows.Storage.pdb) |
 | f0e1b8...<!-- f0e1b879364d148c395d79c1f740b5c42d0c3866c982b32a86cc23600a56ecd7 --> | 2026-10-02 | 85607ef9...<!-- 85607ef9-78bd-4a56-9d3e-ae965b063469 --> | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/C9ECD67F8cd000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/BE15A07271042CC9A33E18F5579D56A91/Windows.Storage.pdb) |
 
 ### 10.0.26100
@@ -192,8 +184,6 @@
 | f91216...<!-- f91216b03c862feb1cb08855f2d50b3bbc02db754889124f483f644f7176f319 --> | 2026-10-16 | c3a9b208...<!-- c3a9b208-4ef4-47b9-a35d-c49436347474 --> |  | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/23C54C958c0000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/C43402392A1637FBF89219C4D44CC5C31/Windows.Storage.pdb) |
 | 247bab...<!-- 247babf3c6264f227d7fa1e686f1b9f459ac361f6b5b81ea15fb2b05a9f6c6b4 --> | 2026-10-07 | 398e3bc2...<!-- 398e3bc2-9c3f-4d87-b40b-e54a46826056 --> | 10.0.26100.9616 | 10.0.26100.9616 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/E711E7BB8bf000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/9803863D044904EAEBAB3207DA05AA7F1/Windows.Storage.pdb) |
 | f02a21...<!-- f02a218be5b5fe9502cad304b64a408d886834338750b9cf6348c3acbefb5e6c --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> |  | 10.0.26100.9606 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/69D974628c0000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/F27728CDBA0FDDD703DA992BA6E30FE31/Windows.Storage.pdb) |
-| 8c4b0a...<!-- 8c4b0a3826030fc48464a551155dba16572451840f14fbb7c2f54c7e85ba9ed1 --> | 2026-10-02 | 2fd276a6...<!-- 2fd276a6-a727-40b6-b642-d71660dfe30c --> | 10.0.26100.9596 | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/6747265A8ae000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/E0737315561F9A9B0974AA1B8538FB571/Windows.Storage.pdb) |
-| c47150...<!-- c4715039636e02b97b474593d573e43fbd5d6aefd733e893bcac804c114148fb --> | 2026-10-02 | 418a07e4...<!-- 418a07e4-a107-4852-af98-df842c41465f --> | 10.0.26100.9587 | 10.0.26100.9587 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/A6146B4C8ae000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/C139A41E0B965A54609F582B7BC4AAF51/Windows.Storage.pdb) |
 
 ### 10.0.22621
 

@@ -122,12 +122,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 5f343c...<!-- 5f343c7985346a229e3ecabce30fc597e91dbac20263793702083510ab4219a1 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/06C2654C3e2000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/EC50B78718E7BE16475126455FAA422D1/dwmcore.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 262db8...<!-- 262db8505899edc7d8de820fdce1efa1b0879ca994ed99a2f950ba4c76bc6110 --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/6459EEC93e0000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/32F6EA2AD99E82FF06F8B6BA6068809C1/dwmcore.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -158,8 +152,6 @@
 | 21098e...<!-- 21098e2bf127c3f3c86ee1620975141041ba86941876de297033e95e8c460d03 --> | 2026-10-16 | 87eb00ac...<!-- 87eb00ac-5c24-4a60-a005-a5bbf9f58b2f --> |  | 10.0.28000.3272 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/E32F528D419000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/EB6D4AEA8C62886E016C43C95090B3141/dwmcore.pdb) |
 | 329164...<!-- 329164527c3cc8405f1eecea4056bea145674ab2c89ad7c7db42837d93e5e6b0 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | 🔴 | ❓ |
 | 2db284...<!-- 2db28482c8de6ae879a6d349dff295a0cde217bba264b001170b1a516322c643 --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/0FEBBBD9415000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/EA16D9EFFD0CB1C6330E18E29C1A91B31/dwmcore.pdb) |
-| b5fa79...<!-- b5fa79c60675894c5742b24de45a8df6a78e1a2b375bdd67fb03c3033fda00d6 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> |  | 10.0.28000.3151 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/595C3F7D40f000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/86353EBEFD6186961C66B4C8A4F3B5CE1/dwmcore.pdb) |
-| 1659de...<!-- 1659debf85a96e41b282b33a0855990a1c78e6640dff4c81d665f2225f00bc71 --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3142 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/398B69C740f000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/F69125FAEC9D1E04441D6CEBF44BA7B71/dwmcore.pdb) |
 | ed49dc...<!-- ed49dce92e968f50065279f4c617e4c3ef465aa8e53c1815e309404109b7de7d --> | 2026-10-02 | 85607ef9...<!-- 85607ef9-78bd-4a56-9d3e-ae965b063469 --> | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/438185A342c000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/C0ADEA78652691D558899AD0297F3B411/dwmcore.pdb) |
 
 ### 10.0.26100
@@ -193,8 +185,6 @@
 | 864282...<!-- 86428242e7b6968198eca0aae98562148115fd81284819f49f2a0c5fcc1d497e --> | 2026-10-16 | c3a9b208...<!-- c3a9b208-4ef4-47b9-a35d-c49436347474 --> |  | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/62F99339483000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/19B91FDE91423DCEB591B236D855F50E1/dwmcore.pdb) |
 | 6f0459...<!-- 6f04595385afd3662febf24f6dc8e3b6edc390e97f66dd30eb69e3a8aa837a8a --> | 2026-10-07 | 398e3bc2...<!-- 398e3bc2-9c3f-4d87-b40b-e54a46826056 --> | 10.0.26100.9616 | 10.0.26100.9616 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/BE315808486000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/6203C3BF8746A965FD45703F7D7B80761/dwmcore.pdb) |
 | f9d10d...<!-- f9d10d3e85b8997ee9420ea76cceaeccfe97421f40fd822c28ec0223b68b423e --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> | 10.0.26100.9606 | 10.0.26100.9606 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/0BD821F7486000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/E51DBE57178AF61ECC02FC30B12783931/dwmcore.pdb) |
-| 8a2307...<!-- 8a2307db59a92c0067e600ca924cc968523b821ab72bffbb295b4871037db0e6 --> | 2026-10-02 | 2fd276a6...<!-- 2fd276a6-a727-40b6-b642-d71660dfe30c --> | 10.0.26100.9596 | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/84121400450000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/3C65EB0D922680C955E6B6057720070B1/dwmcore.pdb) |
-| ae7e21...<!-- ae7e21eaa0388ffa03c1f882291bf39c5fbefc05568dccbf3b7ebb9149ec7424 --> | 2026-10-02 | 418a07e4...<!-- 418a07e4-a107-4852-af98-df842c41465f --> | 10.0.26100.9587 | 10.0.26100.9587 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/9623AE84450000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/B9311E55289D34A60011941EA2E4335B1/dwmcore.pdb) |
 
 ### 10.0.22621
 

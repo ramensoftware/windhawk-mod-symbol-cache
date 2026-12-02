@@ -108,12 +108,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 117a5f...<!-- 117a5fab3d0fd7f5c3413fc51bd3d4b5ba51b964aa8dc717d21fb437bea7ad16 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.exe/8425FDC917000/rundll32.exe) | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.pdb/C7E2890B363B98AA590279AE53A24D621/rundll32.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| c37a52...<!-- c37a52fe30dc020927748232950330628f8728dbf3a3e65003c22bdd2d09cddc --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.exe/C3444C3517000/rundll32.exe) | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.pdb/C7DB5BFF91FDFD080F6C6369E85B812B1/rundll32.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -131,8 +125,6 @@
 | 6f186c...<!-- 6f186c411ef74ba3e4dc4dd1a144a53801d9e15d2788173f43e87fc8b18182c4 --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> | 10.0.28000.3181 | 10.0.28000.3181 | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.exe/9C79141C17000/rundll32.exe) | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.pdb/3794C2B658C261D74E6248AEFC346D5A1/rundll32.pdb) |
 | 14ffdc...<!-- 14ffdcb20ab81376682f0ee8442e6db2aeac2fb048b1e1a43c3c9f47d379505b --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 | bbbff3...<!-- bbbff3e2e393bd45143d0a8293046422124372d4aae561094870361498b45394 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> | 10.0.28000.3172 | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.exe/E1DDD05317000/rundll32.exe) | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.pdb/699823C8A07B51AD29A1EAB2BDC98E841/rundll32.pdb) |
-| d13272...<!-- d132726de7f1ec7093d87d59cdcbdc8408605c2a5596d6b2b1752532096a8162 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> | 10.0.28000.3032 | 10.0.28000.3032 | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.exe/12D3FDB317000/rundll32.exe) | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.pdb/5D60DF41C6432547895389BCE1DFAB941/rundll32.pdb) |
-| a12603...<!-- a1260345678dfe40ef4bd730baa5c880cbb6964bf668036d7792e2b530305244 --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> | 10.0.28000.3023 | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.exe/1B13E26017000/rundll32.exe) | [🟢](https://msdl.microsoft.com/download/symbols/rundll32.pdb/019EC341D4EF79C8E573386BC4D3C6611/rundll32.pdb) |
 
 ### 10.0.26100
 

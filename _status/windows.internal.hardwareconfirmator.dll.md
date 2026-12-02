@@ -84,12 +84,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | fece52...<!-- fece5287fb33657a69fba252f2d239016df7ff72df45d0504c424d6aa74fc42e --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/windows.internal.hardwareconfirmator.dll/A7D291AA9c000/windows.internal.hardwareconfirmator.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Internal.HardwareConfirmator.pdb/FB08C910B590BD365A6509F0550CECFF1/Windows.Internal.HardwareConfirmator.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| ba6ac4...<!-- ba6ac400a5447939e55a5ef5eada670b763c110adf14ed33d00a40bd5cbe6c10 --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/windows.internal.hardwareconfirmator.dll/BD559C619c000/windows.internal.hardwareconfirmator.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Internal.HardwareConfirmator.pdb/B82F95B2B330E12173C39E530F0C04E21/Windows.Internal.HardwareConfirmator.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -109,8 +103,6 @@
 | d634da...<!-- d634da8e9ff4a70ace58f88e28358f8fdc666a41a50cd55b984c47e8bf9af89e --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 | 7209a1...<!-- 7209a105e9c957fd024cf935b85b175f7fbc99618869d7318918d20267aef0b0 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/windows.internal.hardwareconfirmator.dll/C135A8F699000/windows.internal.hardwareconfirmator.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Internal.HardwareConfirmator.pdb/4835D2B5C0B706C13A6FF087DBF46B4C1/Windows.Internal.HardwareConfirmator.pdb) |
 | 519c38...<!-- 519c383e092ddbb06f094b77a337a5824edb8261d8ca28edbc4f312d63122713 --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/windows.internal.hardwareconfirmator.dll/94B86BF799000/windows.internal.hardwareconfirmator.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Internal.HardwareConfirmator.pdb/A417A147D219FD8B99C511056A8F91E01/Windows.Internal.HardwareConfirmator.pdb) |
-| b12896...<!-- b1289607a2b1039f3e91b14244072e6d503b13e2b45c6523a969a1bc34fda259 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> |  | 10.0.28000.3151 | [🟢](https://msdl.microsoft.com/download/symbols/windows.internal.hardwareconfirmator.dll/1AE04AB499000/windows.internal.hardwareconfirmator.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Internal.HardwareConfirmator.pdb/4CAFE62F2E1880EE549DBCF7D7B69D551/Windows.Internal.HardwareConfirmator.pdb) |
-| 4d2002...<!-- 4d20020c82c9bf977ca70549c6c296a6e5d36180f5e81c88d20b161f31fed4ec --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3142 | [🟢](https://msdl.microsoft.com/download/symbols/windows.internal.hardwareconfirmator.dll/466C987399000/windows.internal.hardwareconfirmator.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Internal.HardwareConfirmator.pdb/B22A7CF5E6CFE4452B2DEA0FF4DBB0981/Windows.Internal.HardwareConfirmator.pdb) |
 
 ### 10.0.26100
 

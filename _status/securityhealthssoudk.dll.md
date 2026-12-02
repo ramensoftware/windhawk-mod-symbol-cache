@@ -84,12 +84,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 5c2c44...<!-- 5c2c4466c96e3a915a812d577688a3c6b2053148d49540edb2fb2232bf52f4be --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/87315A8218000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/8F89AA990646B5204B6ED5D5FE8B90651/SecurityHealthSsoUdk.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| eda699...<!-- eda6992cdf5624eb99b4747c0f60590815d7a0caf077b424a54f0d658ab453bf --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/D0AD3F3D1a000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/08F24273D6CAA8EEBBC95F555BC03E361/SecurityHealthSsoUdk.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -107,8 +101,6 @@
 | ccad01...<!-- ccad017aa7af6d8fc00a55091f6cdbecf54ca96973c51ef09cdc985c5c50bd90 --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/03CF3B0419000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/6B642694C8A9C4E96C7DBDF3B1CFA9C31/SecurityHealthSsoUdk.pdb) |
 | c8b3e1...<!-- c8b3e1305489546041fcf88ae85f53258e27f2bcb8f4f493839e271436343114 --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 | 0f8590...<!-- 0f85909f02ecd357f3656f5e4cc5c8b643a9a4a8685fb2eec2f092079f8a6f97 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/8CA7EE4719000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/C39354CDF79B55046F2FD932203097491/SecurityHealthSsoUdk.pdb) |
-| d3627e...<!-- d3627eb0c990275ee9ab5440b2527fddf749938f515f2abeea57c168412849c3 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> |  | 10.0.28000.3032 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/8830C62419000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/7F65F9A2A8813BB2A5C15DD7A254859C1/SecurityHealthSsoUdk.pdb) |
-| 8105bd...<!-- 8105bdc845dd3ea07be3dd060500603f606dc2ea31da5ba0ffab1bec8ddb11e3 --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/102DA6F419000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/3438434E12A2BD18D09793F027F3080A1/SecurityHealthSsoUdk.pdb) |
 
 ### 10.0.26100
 

@@ -92,12 +92,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | b941f4...<!-- b941f4f4eafb2b69a9b09525e8cceae222c15d89d8ec67cf9aee5b4e896fd418 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 1511.2609.21022.0 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/E41805CFb4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/359B7A4B4EFB083905010AAFA5BCDFBB1/MoNotificationUx.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 33d05b...<!-- 33d05b3eb0052160d606e7ee295881f006c3e059eaa0eeba61f23f0ca05b9cfa --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 1511.2609.16032.0 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/72E1B8DEb4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/990B8C56859DCE463EFFF3C7766024561/MoNotificationUx.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |

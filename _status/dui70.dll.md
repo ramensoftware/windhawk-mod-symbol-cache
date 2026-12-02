@@ -116,12 +116,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 1545d9...<!-- 1545d9b80f51b2c4e8e01cbe8b5f70ccfb0a4ff52b4120bf030188376cf72f91 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/B65DCCAA1a1000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/A40D8B5C382A2EB663DA6A40B88C65C61/DUI70.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| c0f291...<!-- c0f291acc41b9d3e8c5a43b43e1611be705d3df6919083a6c56e293276b13ccb --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/C962D39C1a1000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/1EB38761836C0EA00B466134D53489881/DUI70.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -143,9 +137,6 @@
 | 5839d5...<!-- 5839d5e14e732a4dc2c1c659295b77d5f2af659f28aefff3534dcbcd2a21a9ce --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 | 3aebec...<!-- 3aebecdd97857dfcc1be5ba895ff844c25b98b4864b5b4833c93f7774164145d --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | 🔴 | ❓ |
 | afc374...<!-- afc374ba25426b16c97123b294fe4544dc3e24a16fdd108d72c0fee3a2b42f4a --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/E1894ED21a7000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/E5B6B298E0F370E2C52E1532998675661/DUI70.pdb) |
-| c1aac7...<!-- c1aac75bf6046315542fd000bb90e1ac8177cfb9076bf2a568b08b9f62180df3 --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3142 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/C3A22AD31a7000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/5B3489484A9B3FE9CF58D55EC7AC64281/DUI70.pdb) |
-| c691cc...<!-- c691ccc153ef45e4c8e191e915f1cb8c67f7b694f12a22dcbc599c174c106146 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> | 10.0.28000.3032 | 10.0.28000.3032 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/F869D22A1a7000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/102BC24C9DA120436400E13A34DC24B31/DUI70.pdb) |
-| 779c3f...<!-- 779c3fc33f24f37735f35aad8978b99b335d55ec83be2cfd7633799e87805a3c --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/7C9AC2001a7000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/F7D453054F4094C5E8357325F38637DD1/DUI70.pdb) |
 
 ### 10.0.26100
 

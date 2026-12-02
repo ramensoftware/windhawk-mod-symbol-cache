@@ -127,12 +127,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 6bad91...<!-- 6bad910384158294eb67f34914683038b9bd18b0efdc0f0025b223f0d431f1ae --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/7E0FDEF2268000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/71535A9E98866FDEFAFF4BB30EAD8DE41/ntdll.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 174ac0...<!-- 174ac083635e607cc6401ce2321a979fe88e05764f51754a5235e6a4d57ba98e --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/A330D25E268000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/491E11CEAA421D41F4359B0A7FB783C51/ntdll.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -162,8 +156,6 @@
 | 16b9d1...<!-- 16b9d15fe69e9875c93437fa9c4b67ae79ef264c7ed7aeb1e412da9a622746d1 --> | 2026-10-16 | 87eb00ac...<!-- 87eb00ac-5c24-4a60-a005-a5bbf9f58b2f --> |  | 10.0.28000.3272 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/41E4EB9825e000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/B547ADFFB4F66BB58E0C53E7B8BE9B441/ntdll.pdb) |
 | 0aa39d...<!-- 0aa39dc5de250bad64b1d8fa7bc5db01b243bff44e8ca6f7237eadf181208b86 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/836AA53125e000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/4973F19AFCA978874248D8AEC0092B1C1/ntdll.pdb) |
 | 7f571f...<!-- 7f571f5766ef2303cddc98625b95f3a5b433cf79cae741911ad8523e8af0dd60 --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/D7EDDE4225f000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/02D0C5FC349ABE0E1649C8986F187F7D1/ntdll.pdb) |
-| dbff12...<!-- dbff12d48c41961d7a310780388de3e825a89f641e72061732605a5e90576658 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> |  | 10.0.28000.3151 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/737ACC0125f000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/599FA4B24E7623B7EBE8C1189682C5881/ntdll.pdb) |
-| 01a281...<!-- 01a281e868e62637a2b5dd7707f688cdb9b9d63f02a6ac30f2e12975ecac0a75 --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3142 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/595F915B25f000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/BACD8691BF2E38554FE2234F77FD3E4F1/ntdll.pdb) |
 | 08118e...<!-- 08118e4c55385a0484ba31e79b096c5589814e3399da541d861d0291ed63e4a8 --> | 2026-10-02 | 85607ef9...<!-- 85607ef9-78bd-4a56-9d3e-ae965b063469 --> |  | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/C05C4707265000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/6083C58BA2766CCF2997758E8D0862941/ntdll.pdb) |
 
 ### 10.0.26100
@@ -197,8 +189,6 @@
 | 2602c2...<!-- 2602c29f2ccf72fa503326d3f0aeb063730e4de04b79fea7fd7e313f8ca03cf1 --> | 2026-10-16 | c3a9b208...<!-- c3a9b208-4ef4-47b9-a35d-c49436347474 --> |  | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/ED83458E26c000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/3C9BB16A241634AF202A692E3657EC201/ntdll.pdb) |
 | cbb367...<!-- cbb367f523ebafbf24d16fc6ec5ac53fdb1fcd3d2f2eed344e72355be9e7a94c --> | 2026-10-07 | 398e3bc2...<!-- 398e3bc2-9c3f-4d87-b40b-e54a46826056 --> | 10.0.26100.9616 | 10.0.26100.9616 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/CE9EB3F926c000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/4628C59F823FB982FF2F121A2A7E5ED51/ntdll.pdb) |
 | 846791...<!-- 846791cef360412b3be5be3ce4b691bc2dc4d2b6c5ade97a0ac2df2689af5a46 --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> |  | 10.0.26100.9606 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/154B1A3226c000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/BCC1AA6D6FB315F05F53BDCDC3BFD8291/ntdll.pdb) |
-| 1e3a51...<!-- 1e3a516b28d32884ca511f2b0653f028f9538a64166dc0c15b97356f9a354a2f --> | 2026-10-02 | 2fd276a6...<!-- 2fd276a6-a727-40b6-b642-d71660dfe30c --> | 10.0.26100.9596 | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/658724AC267000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/59E0AF93C41964C17F40EC5EDD74409E1/ntdll.pdb) |
-| dcf83b...<!-- dcf83b0428655dd73bebb2327e33b75b9d15c8366359229d9843975ecb574a86 --> | 2026-10-02 | 418a07e4...<!-- 418a07e4-a107-4852-af98-df842c41465f --> |  | 10.0.26100.9587 | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.dll/C8256E10267000/ntdll.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ntdll.pdb/897447744DC0DEFAC18482EE24F255E61/ntdll.pdb) |
 
 ### 10.0.22621
 

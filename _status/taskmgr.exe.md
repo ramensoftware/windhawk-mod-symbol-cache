@@ -129,12 +129,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | d154bc...<!-- d154bcc42269e1c9c5ef14e6e4c13f5e28f380fef1b5bd7fdb02513b71c1abf8 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/49159FE6572000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/ED649EBC991DB5F4FD6362A735BA04C21/Taskmgr.pdb) |
 
-### 10.0.29680
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| c134e9...<!-- c134e97f4781d4f8f36edec342704d1e561a3c3e91e08a3e378cee19853b832f --> | 2026-10-02 | 5c6e84eb...<!-- 5c6e84eb-d808-40b4-8261-cb232666149a --> | 10.0.29680.1000 | 10.0.29680.1000 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/BA62ADE2564000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/EF480A12DEC91EFA0D259435E79B46F91/Taskmgr.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -171,10 +165,6 @@
 | 042dbf...<!-- 042dbf8b166277af50973ac69585b815ff29def7ab20914f53ffdf3ae9e07685 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> | 10.0.28000.3262 | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/95A44170587000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/89361A79D37AED169E808DD91781A33B1/Taskmgr.pdb) |
 | ebc265...<!-- ebc2656743e6c81f38d4a06d39faef88d641550a712155347828f257dbaf3426 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/E4AC055451000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.pdb/5CD077FE1ED5D6B85911B0E962F38B921/taskmgr.pdb) |
 | 045780...<!-- 045780c6671aa032887e7786b904de47bf032df660ac6a434115a0f6c415166a --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> | 10.0.28000.3172 | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/D7E9AF35587000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/2BA15559D9DD2D83C2613C597B7B0EE21/Taskmgr.pdb) |
-| 2f5bee...<!-- 2f5bee24b32f616753234c487f5489e4768bf3c4dc0ce8e7d95227485dc0d9e7 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> | 10.0.28000.3151 | 10.0.28000.3151 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/DBCC5330587000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/41D38CC194BE291F8A2B406BF1BA1D2D1/Taskmgr.pdb) |
-| cb0a80...<!-- cb0a80c14403b650648bd7c70ad2421f25943970f33a262b6dbf36d0a71427ac --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3142 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/754844A2587000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/4D1E642EEC49BF36F3D96E5FB701A6C81/Taskmgr.pdb) |
-| 3ad931...<!-- 3ad931a8406ab68256084c226d79343752aaf14839a205569be918d3d6a6b782 --> | 2026-10-02 | a626bb90...<!-- a626bb90-3fc7-42e2-bb67-67849ba009c9 --> |  | 10.0.28000.3032 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/D76C6A5D51000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.pdb/6209E711A250D3C0C998A8C89F4121AF1/taskmgr.pdb) |
-| 1c39a3...<!-- 1c39a3dc339bc0c006e7ec20987575352d0949b3426c54bcd0e8adefb71dcc51 --> | 2026-10-02 | 0ee8591b...<!-- 0ee8591b-997d-4fe9-9aa7-bcdf4d0c94e2 --> |  | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/A9C38BF551000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.pdb/12C5161AC09CEED800805DC1B57194061/taskmgr.pdb) |
 
 ### 10.0.26100
 
@@ -217,8 +207,6 @@
 | 6c9559...<!-- 6c95590fb6cb737571da28b21695eed7b279fb3293532208119f4227157b7641 --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> | 10.0.26100.9606 | 10.0.26100.9606 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/09D928F9595000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/0D6A0569BF6B3AA58B8BF7A7F4033DD11/Taskmgr.pdb) |
 | ee814c...<!-- ee814ce57c1deccab85bfb555f3467eb55517aded4eace495e891966f1089fdd --> | 2026-10-07 | 398e3bc2...<!-- 398e3bc2-9c3f-4d87-b40b-e54a46826056 --> |  | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/F5ABBFE152000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.pdb/C944C295BE3E0C9502D71344CAB780131/taskmgr.pdb) |
 | 24b663...<!-- 24b663835ccf55fd9f07222243ff418eb88ba9377cd7730aaacb88c7fc5bc908 --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> |  | 10.0.26100.9587 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/7CED12A552000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.pdb/B7DD3B466702C102465145CFCB908B8D1/taskmgr.pdb) |
-| 5be1ab...<!-- 5be1ab23f46c232e6b26fb86942b0c6587fbdfa8bfff614e8ea643973f304b81 --> | 2026-10-02 | 2fd276a6...<!-- 2fd276a6-a727-40b6-b642-d71660dfe30c --> | 10.0.26100.9596 | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/5A6C6CA6592000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/A7340069BB979B419CCA03AFCAB3680E1/Taskmgr.pdb) |
-| a90c44...<!-- a90c44d38d8df3fd571b6ec3e424521b3c028037611afb6aceb0e75370d3c4ce --> | 2026-10-02 | 418a07e4...<!-- 418a07e4-a107-4852-af98-df842c41465f --> | 10.0.26100.9587 | 10.0.26100.9587 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/898F4530592000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/06B2006DBBFCB0009AD745F4426E22501/Taskmgr.pdb) |
 
 ### 10.0.22621
 
