@@ -136,7 +136,7 @@ def synthesize_pdb_lookup_pe(machine: int,
         )
     else:
         optional_header = struct.pack(
-            '<HBBIIIIIIIIIIHHHHHHIIIIHHIIIIII',
+            '<HBBIIIIIIIIIHHHHHHIIIIHHIIIIII',
             _IMAGE_NT_OPTIONAL_HDR32_MAGIC,
             14, 0,
             0, 0, 0, 0, 0, 0,
