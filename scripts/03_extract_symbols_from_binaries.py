@@ -165,19 +165,27 @@ def extract_all_symbols_worker(path: Path,
                                windhawk_symbol_helper_path: Path,
                                windhawk_engine_path: Path,
                                symbols_path: Path):
+    """Returns None on success, or a (message, is_error) pair."""
     helper_output_path = path.with_name(path.name + '.txt')
     try:
+        pe_info = get_pe_information(path)
         run_windhawk_symbol_helper(windhawk_symbol_helper_path,
                                    windhawk_engine_path,
                                    symbols_path,
                                    path,
                                    helper_output_path)
         write_symbols_file(path.with_name(path.name + SYMBOLS_FILE_SUFFIX),
-                           get_pe_information(path),
+                           pe_info,
                            helper_output_path.read_bytes())
         return None
+    except subprocess.CalledProcessError as e:
+        # A synthetic PE has nothing but the PDB reference, so the helper fails
+        # on it while the PDB isn't on the symbol server.
+        if pe_info.get('synthetic'):
+            return f'PDB not on the symbol server yet for binary {path}', False
+        return f'Failed to extract symbols from binary {path}: {e}', True
     except Exception as e:
-        return f'Failed to extract symbols from binary {path}: {e}'
+        return f'Failed to extract symbols from binary {path}: {e}', True
     finally:
         path.unlink()
         helper_output_path.unlink(missing_ok=True)
@@ -194,15 +202,20 @@ def extract_all_symbols(binaries_folder: Path,
                                                          ADDRESSES_FILE_SUFFIX)))
 
     with Pool(POOL_PROCESSES) as pool:
-        errors = pool.starmap(extract_all_symbols_worker, zip(
+        failures = pool.starmap(extract_all_symbols_worker, zip(
             paths,
             repeat(windhawk_symbol_helper_path),
             repeat(windhawk_engine_path),
             repeat(symbols_path_resolved),
         ))
 
-    errors = [e for e in errors if e is not None]
-    print(f'Extracted symbols from {len(paths)-len(errors)} of {len(paths)} files')
+    failures = [f for f in failures if f is not None]
+    errors = [message for message, is_error in failures if is_error]
+    print(f'Extracted symbols from {len(paths)-len(failures)} of {len(paths)} files')
+
+    for message, is_error in failures:
+        if not is_error:
+            print(message)
 
     if errors:
         print('Errors:')
