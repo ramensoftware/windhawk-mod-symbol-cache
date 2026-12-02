@@ -1,0 +1,1 @@
+1#inputswitch.dll#x86-64_561075609_880640#public: long __cdecl CTsfHandler::HookupModalAndShow(struct HOTKEY_INFO const *,struct tagRECT const *,enum __MIDL___MIDL_itf_inputswitchserver_0000_0000_0006,bool,unsigned long,enum __MIDL___MIDL_itf_inputswitchserver_0000_0000_0005)#11596
