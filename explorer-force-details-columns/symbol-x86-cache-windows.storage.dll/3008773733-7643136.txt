@@ -1,0 +1,1 @@
+1#3008773733#7643136#private: unsigned int __cdecl CViewSettings::_GetMinimumColumnWidth(unsigned int)##unsigned int __cdecl CViewSettings::_GetMinimumColumnWidth(unsigned int)##private: unsigned int __thiscall CViewSettings::_GetMinimumColumnWidth(unsigned int)#2174934#unsigned int __thiscall CViewSettings::_GetMinimumColumnWidth(unsigned int)#

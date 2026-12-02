@@ -1,0 +1,1 @@
+1#763294289#3076096#private: void __thiscall CTaskBtnGroup::_ComputeRenderPropsBar(struct BUTTONRENDERINFO &)#

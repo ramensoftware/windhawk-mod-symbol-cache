@@ -1,0 +1,1 @@
+1#2021922975#6852608#private: long __thiscall CDragDropHelper::_AddInfoToWindow(void)#3448013#GetDragImageMsg##private: static long __stdcall CListViewHost::s_ListViewSubclassWndProc(struct HWND__ *,unsigned int,unsigned int,long,unsigned int,unsigned long)#1205456

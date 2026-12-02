@@ -1,0 +1,1 @@
+1#2597896899#528384#public: long __thiscall CThemeSignature::Verify(void *)#419570

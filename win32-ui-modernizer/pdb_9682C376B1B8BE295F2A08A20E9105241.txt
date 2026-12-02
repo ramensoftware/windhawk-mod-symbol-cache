@@ -1,0 +1,1 @@
+1#windows.ui.fileexplorer.dll#x86_849111115_1617920#public: virtual long __thiscall winrt::WindowsUdk::UI::Shell::implementation::FileExplorerNavigationController::SetNavigationState(unsigned long)#

@@ -1,0 +1,1 @@
+1#comdlg32.dll#x86_3743935795_761856#protected: void __thiscall CFileOpenSave::ScaleAndSetToggleBarImageListIfNeeded(void)#299949#protected: void __thiscall CFileOpenSave::_SetToggleBar(void)#299662

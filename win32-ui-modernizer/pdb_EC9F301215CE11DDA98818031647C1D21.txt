@@ -1,0 +1,1 @@
+1#explorer.exe#x86_4104028556_3158016#bool __stdcall ImmersiveContextMenuHelper::CanApplyOwnerDrawToMenu(struct HMENU__ *,struct HWND__ *)#

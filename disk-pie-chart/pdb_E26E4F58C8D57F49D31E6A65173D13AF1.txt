@@ -1,0 +1,1 @@
+1#shell32.dll#x86_2310545667_6914048#void __stdcall _DrvPrshtDrawItem(struct DRIVEPROPSHEETPAGE const *,struct tagDRAWITEMSTRUCT const *)#3832892#_DrawPie@20#5231377

@@ -1,0 +1,1 @@
+1#620493433#36864#public: void __thiscall CListView::OnSetSortColumnColor(unsigned long)#

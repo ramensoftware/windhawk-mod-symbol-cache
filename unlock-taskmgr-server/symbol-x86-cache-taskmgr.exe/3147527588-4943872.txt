@@ -1,0 +1,1 @@
+1#3147527588#4943872#public: bool __thiscall RunTimeSettings::IsServer(void)#1382490

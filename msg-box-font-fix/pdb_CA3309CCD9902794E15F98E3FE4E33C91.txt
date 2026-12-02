@@ -1,0 +1,1 @@
+1#user32.dll#x86_48931598_2060288#struct HFONT__ * __stdcall GetMessageBoxFontForDpi(unsigned int)#598440

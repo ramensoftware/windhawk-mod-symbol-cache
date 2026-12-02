@@ -1,0 +1,1 @@
+1#comdlg32.dll#x86_1793864926_937984#_ColorDlgProc@16#338480#_ChangeColorSettings@4#345549#_SetRGBEdit@8#350057#_SetHLSEdit@8#349945#_CrossHairPaint@16#345762#_bMouseCapture#608916

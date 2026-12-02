@@ -1,0 +1,1 @@
+1#shell32.dll#x86_250413656_6856704#public: virtual long __stdcall CDrivesViewCallback::ShouldShow(struct IShellFolder *,struct _ITEMIDLIST_ABSOLUTE const *,struct _ITEMID_CHILD const *)#5154224#_CLSID_ControlPanel#411708#_CLSID_ControlPanelCategory#265564

@@ -1,0 +1,1 @@
+1#explorerframe.dll#x86_545244826_2572288#protected: long __thiscall CExecuteFolder::ShowFolder(struct _ITEMIDLIST_ABSOLUTE const *,bool)#1573726

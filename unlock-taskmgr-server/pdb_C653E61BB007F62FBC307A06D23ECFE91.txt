@@ -1,0 +1,1 @@
+1#taskmgr.exe#x86_3431360542_4993024#public: bool __thiscall RunTimeSettings::IsServer(void)#1382463

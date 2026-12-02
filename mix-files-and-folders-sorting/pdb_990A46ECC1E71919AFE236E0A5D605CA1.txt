@@ -1,0 +1,1 @@
+1#windows.storage.dll#x86_1201959654_7561216#public: virtual long __stdcall CFSFolder::CompareIDs(long,struct _ITEMIDLIST_RELATIVE const *,struct _ITEMIDLIST_RELATIVE const *)#1664960

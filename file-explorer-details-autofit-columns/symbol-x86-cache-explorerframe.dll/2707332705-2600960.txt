@@ -1,0 +1,1 @@
+1#2707332705#2600960#public: virtual long __cdecl CBrowserHost::Refresh(long)##public: virtual long __thiscall CBrowserHost::Refresh(long)#

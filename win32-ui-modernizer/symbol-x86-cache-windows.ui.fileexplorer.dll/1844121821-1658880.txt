@@ -1,0 +1,1 @@
+1#1844121821#1658880#public: virtual long __thiscall winrt::WindowsUdk::UI::Shell::implementation::FileExplorerNavigationController::SetNavigationState(unsigned long)#

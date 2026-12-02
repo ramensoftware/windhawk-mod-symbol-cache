@@ -1,0 +1,1 @@
+1#explorerframe.dll#x86_412843961_2588672#private: bool __thiscall CUniversalSearchBand::IsModernSearchBoxEnabled(void)##public: long __thiscall CSearchEditBox::HideSuggestions(void)#1815723

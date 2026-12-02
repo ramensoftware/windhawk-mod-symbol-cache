@@ -1,0 +1,1 @@
+1#uxtheme.dll#x86_1727506346_573440#int __stdcall _GetNcBtnMetrics(struct _NCWNDMET *,struct _NCTHEMEMET const *,struct HICON__ *,int)#152192#_ClassicGetSystemMetrics@4#153280

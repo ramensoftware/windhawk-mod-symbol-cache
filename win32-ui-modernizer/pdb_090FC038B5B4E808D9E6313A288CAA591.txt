@@ -1,0 +1,1 @@
+1#dui70.dll#x86_4054805716_1486848#struct HWND__ * __stdcall DirectUI::GetHwndFromElement(class DirectUI::Element *)#996256

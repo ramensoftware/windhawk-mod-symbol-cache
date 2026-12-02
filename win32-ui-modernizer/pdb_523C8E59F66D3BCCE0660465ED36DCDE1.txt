@@ -1,0 +1,1 @@
+1#shell32.dll#x86_529081233_6918144#bool __stdcall ImmersiveContextMenuHelper::CanApplyOwnerDrawToMenu(struct HMENU__ *,struct HWND__ *)#6051151#_DrawPie@20#5227585#void __stdcall _DrvPrshtDrawItem(struct DRIVEPROPSHEETPAGE const *,struct tagDRAWITEMSTRUCT const *)#3842893

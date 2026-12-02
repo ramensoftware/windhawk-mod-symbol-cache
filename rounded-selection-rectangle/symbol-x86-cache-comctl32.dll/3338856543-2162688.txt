@@ -1,0 +1,1 @@
+1#3338856543#2162688#private: void __thiscall CLVDrawManager::_PaintMarquee(struct HDC__ *,void *,struct tagRECT const *)#1669485#public: void __thiscall CLVSelectionManager::DragSelect(int,int)#1676897

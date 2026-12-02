@@ -1,0 +1,1 @@
+1#363725767#6922240#unsigned int __stdcall GetThumbnailCutoffFromType(unsigned short const *)#
