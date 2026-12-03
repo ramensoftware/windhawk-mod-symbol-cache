@@ -134,7 +134,6 @@
 | 8cad26...<!-- 8cad26620055e17711048473af3c452d9252013dda8c2c2e171d5c967ca9ae14 --> | 2026-10-16 | 87eb00ac...<!-- 87eb00ac-5c24-4a60-a005-a5bbf9f58b2f --> |  | 10.0.28000.3272 | [🟢](https://msdl.microsoft.com/download/symbols/uxinit.dll/A9519D052b000/uxinit.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UXInit.pdb/0D62F8C669B8A0DACE1C75B4F3B93CFB1/UXInit.pdb) |
 | bfb9d6...<!-- bfb9d6f669f9ee9038bb462a11d68e62787400cfd0376585dacabdf0a02722c2 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/uxinit.dll/A42628B22b000/uxinit.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UXInit.pdb/7C2869BDBB6201563AC27F69DAABB7A81/UXInit.pdb) |
 | c3a289...<!-- c3a2893387e5dc7ba954557ad21f600d320c7d8c5d1878c4d2590a7191e5278d --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/uxinit.dll/8C0E29062a000/uxinit.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UXInit.pdb/C0BE28DAC2B15FC435033C95F64475491/UXInit.pdb) |
-| a1085a...<!-- a1085a6271d32b460e7030bb7a0f732674fb0ea4648702fcdfe5f5a1e95752be --> | 2026-10-02 | 85607ef9...<!-- 85607ef9-78bd-4a56-9d3e-ae965b063469 --> |  | 10.0.28000.2804 | [🟢](https://msdl.microsoft.com/download/symbols/uxinit.dll/A30936832b000/uxinit.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UXInit.pdb/B7959202E0B71759937537AA14A738881/UXInit.pdb) |
 
 ### 10.0.26100
 

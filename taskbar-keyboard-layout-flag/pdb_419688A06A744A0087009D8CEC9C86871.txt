@@ -1,0 +1,1 @@
+1#taskbar.view.dll#arm64_1711496222_11603968#public: __cdecl winrt::SystemTray::implementation::IconView::IconView(void)#201392#public: void __cdecl winrt::SystemTray::implementation::IconView::UpdateIcon(void)##public: void __cdecl winrt::SystemTray::implementation::IconView::OnPointerEntered(struct winrt::Windows::UI::Xaml::Input::PointerRoutedEventArgs const &)#

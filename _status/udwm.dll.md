@@ -142,7 +142,6 @@
 | e6bd66...<!-- e6bd662dc7c33e05d89775e85d07a071555b00d612d6e851b02ae37a043e439e --> | 2026-10-16 | 87eb00ac...<!-- 87eb00ac-5c24-4a60-a005-a5bbf9f58b2f --> |  | 10.0.28000.3272 | [🟢](https://msdl.microsoft.com/download/symbols/udwm.dll/461CC0F5141000/udwm.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/0BE8D3A1A125D8C670E56DCAF7B604501/uDWM.pdb) |
 | 9e64ca...<!-- 9e64ca49c01c3b53cd21baa86aeba1c34516b0b2a0322b3bfd49dc2f2392a5b7 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/udwm.dll/24BC07F3141000/udwm.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/20F53F01E0A3E6504A882A620E3EA85B1/uDWM.pdb) |
 | c1a141...<!-- c1a141e95e8893ddf503c106dde3599a976605dd89ff05e187588eb1fb39f353 --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/udwm.dll/38F8BB74141000/udwm.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/56E3936BB2860340ACC2769F0EAC49D21/uDWM.pdb) |
-| c0562a...<!-- c0562ae5cd1bf278c3737d1415da1c94605b5af8d348a59e80833c79e71c7795 --> | 2026-10-02 | 85607ef9...<!-- 85607ef9-78bd-4a56-9d3e-ae965b063469 --> |  | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/udwm.dll/DC74A133143000/udwm.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/2ED841FDA74A4F207B3C00A10CC6C5081/uDWM.pdb) |
 
 ### 10.0.26100
 

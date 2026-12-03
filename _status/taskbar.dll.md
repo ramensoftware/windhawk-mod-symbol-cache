@@ -114,7 +114,6 @@
 | cb2d41...<!-- cb2d418c4ab64caf9f5a009bdb96e623874646a1dbdbb5491f3e38486043f1c7 --> | 2026-10-16 | 87eb00ac...<!-- 87eb00ac-5c24-4a60-a005-a5bbf9f58b2f --> |  | 10.0.28000.3272 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.dll/F8FA9FE0313000/taskbar.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.pdb/6519DE26CF2955644FA1E12B6298151E1/Taskbar.pdb) |
 | ff6d63...<!-- ff6d6344b511e4aaa332b63fc4a7933d8b6cc2a2bb559d1861e46a9e5cff1eec --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.dll/C4EFA3EE313000/taskbar.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.pdb/75943FDE9488B9675501EE5C0A26BBA51/Taskbar.pdb) |
 | 660d69...<!-- 660d691cda2e8af2757d1ceb495fac613bd2aa568e2ed037ebe6f327500059bc --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.dll/7A41D475313000/taskbar.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.pdb/682338B8B4584A20F7FFA55F1C5BEA3A1/Taskbar.pdb) |
-| 319d0f...<!-- 319d0f43f87025a93baac252ff8a6c15d48a884e7f8dd0024b01179593f7e73d --> | 2026-10-02 | 85607ef9...<!-- 85607ef9-78bd-4a56-9d3e-ae965b063469 --> |  | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.dll/2C636B27310000/taskbar.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.pdb/94E59139873A2D08AA8B853B4D625D251/Taskbar.pdb) |
 
 ### 10.0.26100
 
