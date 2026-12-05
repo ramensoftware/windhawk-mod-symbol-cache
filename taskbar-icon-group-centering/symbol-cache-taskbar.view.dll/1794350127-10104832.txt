@@ -1,0 +1,1 @@
+1#1794350127#10104832#private: void __cdecl winrt::Taskbar::implementation::TaskListButton::UpdateVisualStates(void)#272544#public: virtual int __cdecl winrt::impl::produce<struct winrt::Taskbar::implementation::TaskbarFrame,struct winrt::Taskbar::ITaskbarFrame>::get_Alignment(int *)#7441456

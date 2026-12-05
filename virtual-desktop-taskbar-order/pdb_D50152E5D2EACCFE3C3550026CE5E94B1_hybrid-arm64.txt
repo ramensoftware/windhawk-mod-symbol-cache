@@ -1,0 +1,1 @@
+1;twinui.pcshell.dll;arm64_1683330367_22392832;public: virtual long __cdecl CApplicationViewManager::GetViewInFocus(struct IApplicationView * *);527712

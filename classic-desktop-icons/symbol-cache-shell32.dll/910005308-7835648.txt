@@ -1,0 +1,1 @@
+1#910005308#7835648#protected: long __cdecl CDesktopBrowser::SetDesktopWorkAreas(struct HWND__ *,struct tagRECT *)#1066504

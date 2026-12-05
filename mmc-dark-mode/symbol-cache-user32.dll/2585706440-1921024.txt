@@ -1,0 +1,1 @@
+1#2585706440#1921024#void __cdecl DrawCommandRectangle(struct HWND__ *)#389984

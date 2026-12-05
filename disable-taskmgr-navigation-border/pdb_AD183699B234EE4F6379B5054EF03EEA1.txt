@@ -1,0 +1,1 @@
+1#taskmgr.exe#arm64_1380749737_6819840#private: void __cdecl AtmView::SetBorderUponNavigationForColumnHeader(void)#1328872#private: void __cdecl AtmView::SetBorderUponNavigationForListRow(void)#1329096#private: void __cdecl AtmView::SetBorderUponNavigationForListRowWithColumnTraversal(void)#1329480#void __cdecl SetBorderUponNavigatingIntoElement(class DirectUI::Element *)#1159048

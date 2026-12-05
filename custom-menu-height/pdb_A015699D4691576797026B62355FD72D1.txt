@@ -1,0 +1,1 @@
+1#explorerframe.dll#x86-64_3462583748_3166208#bool __cdecl ImmersiveContextMenuHelper::CanApplyOwnerDrawToMenu(struct HMENU__ *,struct HWND__ *)#1017664

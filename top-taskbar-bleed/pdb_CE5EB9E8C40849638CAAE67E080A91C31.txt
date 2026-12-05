@@ -1,0 +1,1 @@
+1#taskbar.view.dll#x86-64_1794350127_10104832#private: void __cdecl winrt::Taskbar::implementation::TaskbarFrame::OnTaskbarLayoutChildBoundsChanged(void)#1783376#private: void __cdecl winrt::Taskbar::implementation::TaskListButton::UpdateVisualStates(void)#272544

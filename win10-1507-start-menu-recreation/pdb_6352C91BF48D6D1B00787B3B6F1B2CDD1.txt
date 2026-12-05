@@ -1,0 +1,1 @@
+1#twinui.pcshell.dll#x86-64_1474142537_10407936#public: virtual long __cdecl XamlLauncher::ShowStartView(enum IMMERSIVELAUNCHERSHOWMETHOD,enum IMMERSIVELAUNCHERSHOWFLAGS)#3046352

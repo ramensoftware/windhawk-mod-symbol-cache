@@ -1,0 +1,1 @@
+1#910005308#7835648#private: static bool __cdecl CDesktopWatermark::s_IsRetailReady(void)#

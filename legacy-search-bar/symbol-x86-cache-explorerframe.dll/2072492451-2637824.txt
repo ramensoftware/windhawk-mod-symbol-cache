@@ -1,0 +1,1 @@
+1#2072492451#2637824#private: bool __thiscall CUniversalSearchBand::IsModernSearchBoxEnabled(void)##public: long __thiscall CSearchEditBox::HideSuggestions(void)#1861419

@@ -1,0 +1,1 @@
+1#777213134#3362816#bool __cdecl IsControlPanel(struct IShellItem *)#156652#bool __cdecl UseSeparateProcess(struct IShellItem *)#980264#void __cdecl CopyPropertyFromItemToPropStore(struct _tagpropertykey const &,struct IShellItem2 *,struct IPropertyStore *)#1214368

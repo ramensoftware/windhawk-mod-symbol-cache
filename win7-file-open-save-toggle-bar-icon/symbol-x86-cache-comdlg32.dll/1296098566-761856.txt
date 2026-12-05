@@ -1,0 +1,1 @@
+1#1296098566#761856#protected: void __thiscall CFileOpenSave::ScaleAndSetToggleBarImageListIfNeeded(void)#300093#protected: void __thiscall CFileOpenSave::_SetToggleBar(void)#299806

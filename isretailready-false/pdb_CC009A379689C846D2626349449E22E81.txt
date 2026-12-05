@@ -1,0 +1,1 @@
+1#shell32.dll#x86_1387340511_6946816#private: static bool __thiscall CDesktopWatermark::s_IsRetailReady(void)#

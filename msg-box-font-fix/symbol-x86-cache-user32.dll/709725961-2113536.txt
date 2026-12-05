@@ -1,0 +1,1 @@
+1#709725961#2113536#struct HFONT__ * __stdcall GetMessageBoxFontForDpi(unsigned int)#331534

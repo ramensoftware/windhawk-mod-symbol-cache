@@ -1,0 +1,1 @@
+1#taskbar.dll#arm64_2751312109_3710976#public: virtual enum eTBGROUPTYPE __cdecl CTaskBtnGroup::GetGroupType(void)#559264#protected: void __cdecl CTaskListWnd::_HandleClick(struct ITaskBtnGroup *,int,enum CTaskListWnd::eCLICKACTION,int,int)#601816#public: virtual long __cdecl CTaskListWnd::HandleWinNumHotKey(short,unsigned short)#1539488

@@ -1,0 +1,1 @@
+1#fileexplorerextensions.dll#arm64_1794450413_11059200#public: void __cdecl winrt::FileExplorerExtensions::implementation::CommandBarManager::CommandBar(struct winrt::Microsoft::UI::Xaml::Controls::CommandBar const &)#6556888

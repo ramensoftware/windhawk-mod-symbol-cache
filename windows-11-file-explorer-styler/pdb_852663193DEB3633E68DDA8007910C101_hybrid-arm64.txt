@@ -1,0 +1,1 @@
+1;windows.ui.fileexplorer.dll;arm64_1731166709_4407296;public: virtual long __cdecl XamlIslandViewAdapter::get_DesiredSizeInPhysicalPixels(struct tagSIZE *);430432

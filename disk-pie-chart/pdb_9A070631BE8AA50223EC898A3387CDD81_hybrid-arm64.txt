@@ -1,0 +1,1 @@
+1;shell32.dll;arm64_1356729742_16154624;void __cdecl _DrvPrshtDrawItem(struct DRIVEPROPSHEETPAGE const *,struct tagDRAWITEMSTRUCT const *);3125568;DrawPie;4388424

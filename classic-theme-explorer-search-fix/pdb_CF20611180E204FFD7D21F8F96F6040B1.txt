@@ -1,0 +1,1 @@
+1#explorerframe.dll#x86_2644369780_2637824#private: void __stdcall CSearchEditBox::_Draw(struct HDC__ *,struct tagRECT *)#

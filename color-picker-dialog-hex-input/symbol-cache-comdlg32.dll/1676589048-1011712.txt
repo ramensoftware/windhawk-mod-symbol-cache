@@ -1,0 +1,1 @@
+1#1676589048#1011712#ColorDlgProc#308912#ChangeColorSettings#318100#SetRGBEdit#324244#SetHLSEdit#324072#CrossHairPaint#318404#bMouseCapture#954800

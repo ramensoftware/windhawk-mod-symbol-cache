@@ -1,0 +1,1 @@
+1;twinui.pcshell.dll;arm64_3800033875_22081536;bool __cdecl ImmersiveContextMenuHelper::CanApplyOwnerDrawToMenu(struct HMENU__ *,struct HWND__ *);7062328

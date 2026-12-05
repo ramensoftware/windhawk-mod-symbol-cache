@@ -1,0 +1,1 @@
+1#910005308#7835648#public: static bool __cdecl CDesktopWatermark::s_WantWatermark(void)#517592#private: static void __cdecl CDesktopWatermark::s_GetProductBuildString(unsigned short *,unsigned int)#478748

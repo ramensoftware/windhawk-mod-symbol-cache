@@ -1,0 +1,1 @@
+1#1318913760#2768896#private: void __stdcall CSearchEditBox::_Draw(struct HDC__ *,struct tagRECT *)#

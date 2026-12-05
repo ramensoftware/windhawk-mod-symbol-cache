@@ -1,0 +1,1 @@
+1#systemtray.dll#x86-64_1794272872_2138112#public: __cdecl winrt::SystemTray::implementation::IconView::IconView(void)#252628#public: void __cdecl winrt::SystemTray::implementation::TextIconContent::ShowContextMenu(void)#694668#public: void __cdecl winrt::SystemTray::implementation::DateTimeIconContent::ShowContextMenu(void)#196492

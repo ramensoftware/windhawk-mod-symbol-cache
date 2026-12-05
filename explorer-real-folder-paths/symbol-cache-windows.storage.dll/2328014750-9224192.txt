@@ -1,0 +1,1 @@
+1#2328014750#9224192#public: virtual long __cdecl CShellItem::GetDisplayName(enum _SIGDN,unsigned short * *)#782832#public: virtual long __cdecl CShellItem::GetDisplayName(enum _SIGDN,unsigned short **)##public: virtual long __cdecl CShellItem::GetDisplayName(enum _SIGDN,wchar_t * *)##public: virtual long __cdecl CShellItem::GetDisplayName(enum _SIGDN,wchar_t **)#

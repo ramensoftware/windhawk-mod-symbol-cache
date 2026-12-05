@@ -1,0 +1,1 @@
+1#ntdll.dll#x86_1569563590_1867776#_SwitchedRtlGetVersion@4#375005

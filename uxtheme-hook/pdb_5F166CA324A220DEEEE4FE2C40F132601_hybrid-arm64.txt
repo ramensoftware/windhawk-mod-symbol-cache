@@ -1,0 +1,1 @@
+1;uxtheme.dll;arm64_562684830_1257472;public: long __cdecl CThemeSignature::Verify(void *);414248

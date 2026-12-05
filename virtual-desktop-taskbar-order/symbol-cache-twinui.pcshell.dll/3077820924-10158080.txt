@@ -1,0 +1,1 @@
+1@3077820924@10158080@public: virtual long __cdecl CApplicationViewManager::GetViewInFocus(struct IApplicationView * *)@1552416

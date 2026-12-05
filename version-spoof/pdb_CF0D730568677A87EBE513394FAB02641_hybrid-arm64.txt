@@ -1,0 +1,1 @@
+1;ntdll.dll;arm64_43414279_4677632;SwitchedRtlGetVersion;280512

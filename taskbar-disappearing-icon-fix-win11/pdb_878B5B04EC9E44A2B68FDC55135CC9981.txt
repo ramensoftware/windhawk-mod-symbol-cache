@@ -1,0 +1,1 @@
+1#taskbar.view.dll#arm64_1794350134_13922304#public: void __cdecl winrt::Taskbar::implementation::TaskListButton::DisplayName(struct winrt::hstring)#7577528#public: void __cdecl winrt::Taskbar::implementation::TaskListButton::DisplayName(struct winrt::hstring) __ptr64#

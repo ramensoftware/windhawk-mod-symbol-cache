@@ -1,0 +1,1 @@
+1#controlcenter.dll#x86-64_2134244802_4530176#public: virtual int __cdecl winrt::impl::produce<struct winrt::ControlCenter::implementation::MediaTransportControls,struct winrt::ControlCenter::IMediaTransportControls>::OnShowing(void)#3035280

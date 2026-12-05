@@ -1,0 +1,1 @@
+1;twinui.pcshell.dll;arm64_2561124421_21880832;private: void __cdecl UndockedSearchAppExperienceManager::OnSearchAppHideRequestedTimer(void);3380800

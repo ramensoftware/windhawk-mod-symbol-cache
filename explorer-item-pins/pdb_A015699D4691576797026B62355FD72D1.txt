@@ -1,0 +1,1 @@
+1#explorerframe.dll#x86-64_3462583748_3166208#public: virtual void __cdecl UIImage::Paint(struct HDC__ *,struct tagRECT const *,struct tagRECT const *,struct tagRECT *,struct tagRECT *)#171968

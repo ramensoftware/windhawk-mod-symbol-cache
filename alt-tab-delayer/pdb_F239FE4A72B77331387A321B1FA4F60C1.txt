@@ -1,0 +1,1 @@
+1#twinui.pcshell.dll#x86-64_3916002218_10412032#public: virtual long __cdecl XamlAltTabViewHost::ViewLoaded(void)#7381776#private: void __cdecl XamlAltTabViewHost::DisplayAltTab(void)#619312#public: virtual long __cdecl CAltTabViewHost::Show(struct IImmersiveMonitor *,enum ALT_TAB_VIEW_FLAGS,struct IApplicationView *)#4053584

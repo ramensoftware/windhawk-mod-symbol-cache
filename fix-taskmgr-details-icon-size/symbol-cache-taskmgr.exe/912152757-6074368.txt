@@ -1,0 +1,1 @@
+1#912152757#6074368#public: long __cdecl WdcDataMonitor::CreateImageListWithResizedImage(void)#1529356#public: long __cdecl WdcDataMonitor::AddResizedIconToImageList(struct HICON__ *,int *)#1528244

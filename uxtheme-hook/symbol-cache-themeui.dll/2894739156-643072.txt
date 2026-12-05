@@ -1,0 +1,1 @@
+1#2894739156#643072#public: long __cdecl CThemeSignature::Verify(void *)#459736

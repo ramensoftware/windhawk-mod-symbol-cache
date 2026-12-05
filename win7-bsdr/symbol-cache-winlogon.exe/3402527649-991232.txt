@@ -1,0 +1,1 @@
+1#3402527649#991232#int g_fShutdownResolverDisabled#921992#WluiInformLogonUI#65596#WluiGetShutdownResolverInfo#329908

@@ -1,0 +1,1 @@
+1#264167331#3174400#protected: long __thiscall CTray::_OnSessionChange(unsigned int,long)#336293

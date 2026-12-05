@@ -1,0 +1,1 @@
+1#explorer.exe#x86_2512160463_3182592#protected: long __thiscall CTray::_OnSessionChange(unsigned int,long)#339621

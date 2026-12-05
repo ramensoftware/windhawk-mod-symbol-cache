@@ -1,0 +1,1 @@
+1#shell32.dll#x86_2480694015_53248#ShellExecCmdLineWithSite##private: int __cdecl CRunDlg::OKPushed(void)##IsSHExecuteErrorMessageBoxPresent#

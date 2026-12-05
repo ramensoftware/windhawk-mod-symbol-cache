@@ -1,0 +1,1 @@
+1#3672204965#3276800#protected: virtual __int64 __cdecl CTaskBand::v_WndProc(struct HWND__ *,unsigned int,unsigned __int64,__int64)#356912#protected: virtual long __thiscall CTaskBand::v_WndProc(struct HWND__ *,unsigned int,unsigned int,long)##public: virtual int __cdecl CTaskListWnd::PermitAutoHide(void)#267472#public: virtual int __stdcall CTaskListWnd::PermitAutoHide(void)#
