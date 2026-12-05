@@ -161,6 +161,29 @@ class TestProcessSymbolBlock(unittest.TestCase):
                   '};\n')
         self.assertEqual(self.process(source), ['void __cdecl f(void)'])
 
+    def test_each_block_uses_the_macros_above_it(self):
+        source = ('#define CALL L" __cdecl "\n'
+                  'const SYMBOL_HOOK targetDllHooks[] = {\n'
+                  '    {{L"void" CALL L"f(void)"}, (void**)&original},\n'
+                  '};\n'
+                  '#undef CALL\n'
+                  '#define CALL L" __stdcall "\n'
+                  'const SYMBOL_HOOK otherDllHooks[] = {\n'
+                  '    {{L"void" CALL L"g(void)"}, (void**)&original},\n'
+                  '};\n'
+                  '#undef CALL\n')
+        self.assertEqual(self.process(source),
+                         ['void __cdecl f(void)', 'void __stdcall g(void)'])
+
+    def test_a_macro_defined_below_the_block(self):
+        source = ('const SYMBOL_HOOK targetDllHooks[] = {\n'
+                  '    {{L"void" CALL L"f(void)"}, (void**)&original},\n'
+                  '};\n'
+                  '#define CALL L" __cdecl "\n')
+        with self.assertRaises(Exception) as context:
+            self.process(source)
+        self.assertIn('Unexpanded token', str(context.exception))
+
     def test_a_name_with_an_arch_prefix(self):
         source = ('const SYMBOL_HOOK targetDllHooks[] = {\n'
                   '    {{LR"(void f(void))", LR"(arch=ARM64EC\\void f(void))"},\n'

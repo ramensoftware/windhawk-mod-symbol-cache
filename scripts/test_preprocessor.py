@@ -44,6 +44,9 @@ class PreprocessorTestCase(unittest.TestCase):
         for index, line in enumerate(result.source.split('\n')):
             self.assertIn(line, ('', source.split('\n')[index]))
 
+        # The changes, replayed past the last line, give the final macros.
+        self.assertEqual(result.macros_at(len(source.split('\n'))), result.macros)
+
         return result
 
     def kept_lines(self, source: str, defined=None, undefined=()):
@@ -767,6 +770,49 @@ class TestDefinitions(PreprocessorTestCase):
         macros = self.macros('CODE\n', {'A': '1'}, ['B'])
         self.assertEqual(macros['A'], '1')
         self.assertIs(macros['B'], MacroState.UNDEFINED)
+
+
+class TestMacrosAt(PreprocessorTestCase):
+    def test_each_line_sees_the_directives_above_it(self):
+        source = ('BEFORE\n'
+                  '#define A 1\n'
+                  'ONE\n'
+                  '#undef A\n'
+                  '#define A 2\n'
+                  'TWO\n'
+                  '#undef A\n'
+                  'AFTER\n')
+        result = self.preprocess(source)
+        self.assertNotIn('A', result.macros_at(0))
+        self.assertEqual(result.macros_at(2)['A'], '1')
+        self.assertEqual(result.macros_at(5)['A'], '2')
+        self.assertIs(result.macros_at(7)['A'], MacroState.UNDEFINED)
+
+    def test_the_given_macros_apply_from_the_first_line(self):
+        result = self.preprocess('#undef A\nCODE\n', {'A': '1'}, ['B'])
+        self.assertEqual(result.macros_at(0), {'A': '1', 'B': MacroState.UNDEFINED})
+        self.assertIs(result.macros_at(1)['A'], MacroState.UNDEFINED)
+
+    def test_a_definition_applies_after_its_last_line(self):
+        result = self.preprocess('#define A \\\n    1\nCODE\n')
+        self.assertNotIn('A', result.macros_at(1))
+        self.assertEqual(result.macros_at(2)['A'], '1')
+
+    def test_a_branch_which_is_not_taken_applies_after_the_group(self):
+        result = self.preprocess('#if 0\n#define A 1\n#endif\nCODE\n')
+        self.assertNotIn('A', result.macros_at(2))
+        self.assertIs(result.macros_at(3)['A'], MacroState.UNDEFINED)
+
+    def test_a_definition_under_an_unresolved_condition(self):
+        source = ('#define A 1\n'
+                  'BEFORE\n'
+                  '#if UNKNOWN\n'
+                  '#undef A\n'
+                  '#endif\n'
+                  'AFTER\n')
+        result = self.preprocess(source)
+        self.assertEqual(result.macros_at(1)['A'], '1')
+        self.assertIs(result.macros_at(5)['A'], MacroState.AMBIGUOUS)
 
 
 class TestExpandMacros(PreprocessorTestCase):
