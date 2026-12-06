@@ -1,0 +1,1 @@
+1#controlcenter.dll#arm64_1439001645_6684672#public: virtual int __cdecl winrt::impl::produce<struct winrt::ControlCenter::implementation::FullScreenPage,struct winrt::Windows::UI::Xaml::Markup::IComponentConnector>::Connect(int,void *)#2073920

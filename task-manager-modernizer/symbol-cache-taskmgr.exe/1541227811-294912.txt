@@ -1,0 +1,1 @@
+1#1541227811#294912#void __cdecl SetBorderUponNavigatingIntoElement(class DirectUI::Element *)##private: void __cdecl AtmView::SetBorderUponNavigationForColumnHeader(void)##private: void __cdecl AtmView::SetBorderUponNavigationForListRow(void)##private: void __cdecl AtmView::SetBorderUponNavigationForListRowWithColumnTraversal(void)#
