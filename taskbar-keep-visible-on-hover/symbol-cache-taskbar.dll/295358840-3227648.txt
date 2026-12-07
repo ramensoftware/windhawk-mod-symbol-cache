@@ -1,0 +1,1 @@
+1#295358840#3227648#public: void __cdecl TrayUI::_SetAutoHideTimer(void)#702220#public: void __cdecl TrayUI::_Hide(void)#1016252#const CSecondaryTray::`vftable'{for `ISecondaryTray'}#1923608#public: virtual struct HWND__ * __cdecl CSecondaryTray::GetTrayWindow(void)#1382832#private: void __cdecl CSecondaryTray::_AutoHide(bool)#1387832
