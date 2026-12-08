@@ -1,1 +1,1 @@
-1#shell32.dll#x86-64_2626205374_73728#public: virtual long __cdecl CDefView::SetGroupBy(struct _tagpropertykey const &,int)#
+1#shell32.dll#x86-64_2626205374_73728#public: virtual long __cdecl CDefView::SetGroupBy(struct _tagpropertykey const &,int)##private: void __cdecl CDefView::DoClassicMenu(struct IContextMenu *,struct HMENU__ *,struct tagPOINT const &,struct IShellItemArray *)##unsigned int __cdecl FileExplorerContextMenu::ShowOwnerDrawAppliedHMenu(struct HMENU__ *,struct HWND__ *,struct tagPOINT,bool,bool,enum CONTEXT_MENU_PRESENTER_FLAGS)#
