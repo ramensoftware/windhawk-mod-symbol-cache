@@ -17,7 +17,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| c75c86...<!-- c75c867bef91cea5f6037b835548aaca5601e7e2172067f537a9c1f7ba2a6275 --> | 2026-11-19 | KB5132057 | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/5D9AF67935000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/211F31F136EAFF187BAF2933B4C10FEA1/sysdm.pdb) |
+| c75c86...<!-- c75c867bef91cea5f6037b835548aaca5601e7e2172067f537a9c1f7ba2a6275 --> | 2026-12-08 | KB5135566 | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/5D9AF67935000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/211F31F136EAFF187BAF2933B4C10FEA1/sysdm.pdb) |
 | 8ef39a...<!-- 8ef39a1adef69b6a4dcbfdb23d5356a001951ce78cdfb2c02ed1fc0def6ae9de --> | 2026-10-28 | KB5127936 | 10.0.26100.8115 | 10.0.26100.8115 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/2D1790D330000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/8117A039E954717D2E53754F5BA0BAD91/sysdm.pdb) |
 
 ### 10.0.22621
@@ -31,14 +31,14 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 827a41...<!-- 827a41e49a2935397d1df0654adc98096fb1f591e9414b1f08a81b0e94a866b1 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/4843345233000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/34D7B64CB2CBFAD7A22EACF6F34165A51/sysdm.pdb) |
+| 827a41...<!-- 827a41e49a2935397d1df0654adc98096fb1f591e9414b1f08a81b0e94a866b1 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/4843345233000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/34D7B64CB2CBFAD7A22EACF6F34165A51/sysdm.pdb) |
 | b20a81...<!-- b20a815df62470baebd522dde896dc9c628e6faedcb1a0b8ef228a045614dd09 --> | 2026-10-26 | KB5134125 | 10.0.19041.4355 | 10.0.19041.4355 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/9AE7A0E92d000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/127F596D0A70CEFEBB10F34F3729F87C1/sysdm.pdb) |
 
 ### 10.0.17763
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 3a12e5...<!-- 3a12e50ee849aba233ae58d28d837f8437374e5e14e94a65c8cb6554b3aff71e --> | 2026-11-13 | KB5136490 | 10.0.17763.8755 | 10.0.17763.8755 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/163C45975a000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/82596DA9981663244DF89B281AB812A51/sysdm.pdb) |
+| 3a12e5...<!-- 3a12e50ee849aba233ae58d28d837f8437374e5e14e94a65c8cb6554b3aff71e --> | 2026-12-08 | KB5134640 | 10.0.17763.8755 | 10.0.17763.8755 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/163C45975a000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/82596DA9981663244DF89B281AB812A51/sysdm.pdb) |
 
 ### 10.0.14393
 
@@ -61,7 +61,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 8c950f...<!-- 8c950ff68b2301cbb8ab0c145f16421a1e98d7c7f67740394fc72790c8d3f562 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/6BD026AF33000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/0E4A2D108FEB663EDEECC539018EF2211/sysdm.pdb) |
+| 8c950f...<!-- 8c950ff68b2301cbb8ab0c145f16421a1e98d7c7f67740394fc72790c8d3f562 --> | 2026-12-08 | KB5135566 |  | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/6BD026AF33000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/0E4A2D108FEB663EDEECC539018EF2211/sysdm.pdb) |
 | b527a8...<!-- b527a868d42771880e5d9f0b19bde0f525778811436048cf0a864ae6fd5a59ea --> | 2026-10-28 | KB5127936 |  | 10.0.26100.8115 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/5345AB5B2f000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/94CAB26FB6EA009E8B1A08FFA36852131/sysdm.pdb) |
 
 ### 10.0.22621
@@ -137,12 +137,12 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| c75c86...<!-- c75c867bef91cea5f6037b835548aaca5601e7e2172067f537a9c1f7ba2a6275 --> | 2026-12-08 | e3486175...<!-- e3486175-25f5-40c9-bd6b-c9c8a0b44356 --> | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/5D9AF67935000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/211F31F136EAFF187BAF2933B4C10FEA1/sysdm.pdb) |
+| 9703a8...<!-- 9703a8f0c4a6015d862252a8d590e3cdfe5d8971f8c021d4d1f108e73e1fe43e --> | 2026-12-08 | e3486175...<!-- e3486175-25f5-40c9-bd6b-c9c8a0b44356 --> | 10.0.26100.1 | 10.0.26100.1 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/A101FABA30000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/8A233B2BC64B1ECE7686829BC0B4D5F01/sysdm.pdb) |
 | 58431f...<!-- 58431fc8fa02a41f400949f409135f2efa87a5fd796e07370bc60133a53bcc74 --> | 2026-12-04 | 12b40fc3...<!-- 12b40fc3-4def-42c4-8bab-dc8a213a16e6 --> |  | 10.0.26100.10032 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/3DA0157235000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/92AB83AC60310C5D2111A3244B5720CB1/sysdm.pdb) |
 | 3cee7d...<!-- 3cee7dbb71847503e70e27201045913f48157d96ec08edc4bf549e021542565e --> | 2026-12-04 | 1d105b27...<!-- 1d105b27-d647-4405-8feb-29ec5acd7f0d --> |  | 10.0.26100.10021 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/0D64BB8335000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/972348FD5787A3A2D026C1A00FC013811/sysdm.pdb) |
 | 412e16...<!-- 412e168d56ffb79a9654a6f17579eb0cfbc17f055ad1d3ac037fc8317fdc4007 --> | 2026-12-04 | 1d105b27...<!-- 1d105b27-d647-4405-8feb-29ec5acd7f0d --> |  | 10.0.26100.1746 | 🔴 | ❓ |
 | cb456f...<!-- cb456f28cfbb2a891774248dc4d66fcb31f6ec2da0a8ff0defa176adb1dd0c5d --> | 2026-12-04 | 1d105b27...<!-- 1d105b27-d647-4405-8feb-29ec5acd7f0d --> | 10.0.26100.6 | 10.0.26100.6 | [🔴](https://msdl.microsoft.com/download/symbols/sysdm.cpl/450780AF30000/sysdm.cpl) | ❓ |
-| c75c86...<!-- c75c867bef91cea5f6037b835548aaca5601e7e2172067f537a9c1f7ba2a6275 --> | 2026-11-30 | 71ab9cfc...<!-- 71ab9cfc-4bdf-48b7-b7ad-7f4ce4605cd7 --> | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/5D9AF67935000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/211F31F136EAFF187BAF2933B4C10FEA1/sysdm.pdb) |
-| 9703a8...<!-- 9703a8f0c4a6015d862252a8d590e3cdfe5d8971f8c021d4d1f108e73e1fe43e --> | 2026-11-30 | 71ab9cfc...<!-- 71ab9cfc-4bdf-48b7-b7ad-7f4ce4605cd7 --> | 10.0.26100.1 | 10.0.26100.1 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/A101FABA30000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/8A233B2BC64B1ECE7686829BC0B4D5F01/sysdm.pdb) |
 | 6b479c...<!-- 6b479c2fcc0a66db8025bcf2a69b0eb00bb2efbe3ee7baf51ffd3791d0cb12ad --> | 2026-11-16 | c3e98026...<!-- c3e98026-e31c-4082-98e8-b5a7ef6b4cf7 --> |  | 10.0.26100.10013 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/AB477693419D3D712F02C41F45AEA6E01/sysdm.pdb) |
 | 745ebb...<!-- 745ebb8706b7c0735349aaafa494e62af3f33d6cedb85ad3cad7ab21c10e7073 --> | 2026-11-16 | 5f5dba53...<!-- 5f5dba53-64ac-4815-bbdd-0e63ce84ab27 --> |  | 10.0.26100.10003 | 🔴 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/0D2B40C5AF632341C62F290753EEC6D31/sysdm.pdb) |
 | 8ef39a...<!-- 8ef39a1adef69b6a4dcbfdb23d5356a001951ce78cdfb2c02ed1fc0def6ae9de --> | 2026-11-10 | 2ad1d9f3...<!-- 2ad1d9f3-b3dd-4014-9eb1-152e1ee1dbd9 --> | 10.0.26100.8115 | 10.0.26100.8115 | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.cpl/2D1790D330000/sysdm.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/sysdm.pdb/8117A039E954717D2E53754F5BA0BAD91/sysdm.pdb) |

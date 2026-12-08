@@ -1,0 +1,1 @@
+1#2880921075#9191424#public: virtual long __cdecl CDefImageRenderer::Draw(struct HDC__ *,struct tagRECT const *)#1791872#private: int __cdecl CDefImageRenderer::_GetOverlayIndex(void)#1793688#private: long __cdecl RegDataDrivenCommand::CheckTogglePane(unsigned long *)#889428#private: long __cdecl RegDataDrivenCommand::_TryPane(int *)#2190124

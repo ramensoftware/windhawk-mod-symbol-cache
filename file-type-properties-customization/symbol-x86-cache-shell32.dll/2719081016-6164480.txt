@@ -1,0 +1,1 @@
+1#2719081016#6164480#public: virtual long __stdcall CNewMenu::QueryContextMenu(struct HMENU__ *,unsigned int,unsigned int,unsigned int,unsigned int)#4852480#public: virtual long __stdcall CNewMenu::HandleMenuMsg(unsigned int,unsigned int,long)#4850288#public: virtual long __stdcall CNewMenu::HandleMenuMsg2(unsigned int,unsigned int,long,long *)#4850224

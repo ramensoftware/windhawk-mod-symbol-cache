@@ -1,0 +1,1 @@
+1#4252620362#974848#int __cdecl WMsgPSPHandler(unsigned long,struct tagPOWERSTATEPARAMS *,struct _RPC_ASYNC_STATE *,long *)#222336

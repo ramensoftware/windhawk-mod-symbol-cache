@@ -1,0 +1,1 @@
+1#user32.dll#x86_1484445553_1789952#long __stdcall RealDefWindowProcWorker(struct tagWND *,unsigned int,unsigned int,long,unsigned long)#304656#void __stdcall RenderTooltip(struct HWND__ *,struct HDC__ *,struct TooltipInfo *)##int __stdcall MB_DlgProc(struct HWND__ *,unsigned int,unsigned int,long)#605600#void __stdcall DrawCommandRectangle(struct HWND__ *)#604189

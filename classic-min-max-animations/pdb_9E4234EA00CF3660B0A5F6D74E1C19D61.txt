@@ -1,0 +1,1 @@
+1#user32.dll#x86_1565668307_1912832#_GetWindowBordersForDpi@20#698240#struct tagWND * __fastcall ValidateHwnd(struct HWND__ *)#306496#__HasCaptionIcon@8#698985

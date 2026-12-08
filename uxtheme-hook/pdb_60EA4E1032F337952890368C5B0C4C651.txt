@@ -1,0 +1,1 @@
+1#uxtheme.dll#x86_3968485141_503808#public: long __thiscall CThemeSignature::Verify(void *)#436462

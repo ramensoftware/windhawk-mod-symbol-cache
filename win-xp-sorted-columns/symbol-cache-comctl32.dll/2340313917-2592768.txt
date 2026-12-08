@@ -1,0 +1,1 @@
+1#2340313917#2592768#public: unsigned long __cdecl CListView::GetSortColumnColor(void)#870576

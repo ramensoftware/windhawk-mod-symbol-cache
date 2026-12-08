@@ -1,0 +1,1 @@
+1#windows.storage.dll#x86_301427011_6426624#unsigned int __stdcall GetThumbnailCutoffFromType(unsigned short const *)#5182441#private: unsigned int __thiscall CImageManager::_GetThumbnailCutoff(struct IItemImageStore *)#1748539#private: long __thiscall CImageManager::_GetItem(struct IItemImageStore *,struct _GUID const &,void * *)#5185769

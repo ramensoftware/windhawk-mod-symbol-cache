@@ -1,0 +1,1 @@
+1#shell32.dll#x86-64_1835080663_7827456#unsigned int __cdecl GetThumbnailCutoffFromType(unsigned short const *)#4760432

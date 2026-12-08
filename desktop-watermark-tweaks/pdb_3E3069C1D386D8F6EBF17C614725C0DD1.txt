@@ -1,0 +1,1 @@
+1#shell32.dll#x86-64_1835080663_7827456#public: static bool __cdecl CDesktopWatermark::s_WantWatermark(void)#414716#private: static void __cdecl CDesktopWatermark::s_GetProductBuildString(unsigned short *,unsigned int)#417708

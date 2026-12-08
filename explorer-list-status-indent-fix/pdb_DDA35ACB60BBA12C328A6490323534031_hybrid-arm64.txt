@@ -1,0 +1,1 @@
+1;explorerframe.dll;arm64_1954942428_6782976;public: virtual int __cdecl UIProperty::HasVisibleContent(void);875232;public: static struct DirectUI::PropertyInfo const * __cdecl UIBase::VisibleMinSizeProp(void);928816

@@ -1,0 +1,1 @@
+1#uxtheme.dll#x86_3193510767_475136#public: unsigned long __thiscall _NCWNDMET::GetCaptionColor(bool)#147239#struct HICON__ * __stdcall _GetWindowIcon(struct HWND__ *,int)#221060

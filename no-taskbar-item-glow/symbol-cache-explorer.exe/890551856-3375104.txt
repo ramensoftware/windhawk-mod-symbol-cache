@@ -1,0 +1,1 @@
+1#890551856#3375104#long __cdecl DrawRadialGradient(struct HDC__ *,struct tag_TASKBAND_RADIALGRADIENT *)#
