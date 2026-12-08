@@ -1,0 +1,1 @@
+1#uxinit.dll#arm64_188784832_151552#public: long __cdecl CThemeSignature::Verify(void *)#75704

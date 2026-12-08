@@ -62,7 +62,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| e932ca...<!-- e932ca8fe0f04c882a584c2c93f55286fba970fe3f6910e2c772adc613ea7ef7 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/6E15666A4d000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/E8CFEDE21A1F2E93A4BD63DEE880EBB61/DesktopSwitcherDataModel.pdb) |
+| e932ca...<!-- e932ca8fe0f04c882a584c2c93f55286fba970fe3f6910e2c772adc613ea7ef7 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/6E15666A4d000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/E8CFEDE21A1F2E93A4BD63DEE880EBB61/DesktopSwitcherDataModel.pdb) |
 
 ## x64 (insider preview builds)
 

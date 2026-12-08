@@ -41,7 +41,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 83a2c5...<!-- 83a2c5bcbae20f201557ff820ca185b9466efc77d10a878177332778d4abc4f3 --> | 2026-11-10 | KB5131291 | 10.0.14393.9507 | 10.0.14393.9507 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/6A97973E53000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/3C1FC4ECE7FC4C92B52816679AE6E6A91/thumbcache.pdb) |
+| 83a2c5...<!-- 83a2c5bcbae20f201557ff820ca185b9466efc77d10a878177332778d4abc4f3 --> | 2026-12-08 | KB5134786 | 10.0.14393.9507 | 10.0.14393.9507 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/6A97973E53000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/3C1FC4ECE7FC4C92B52816679AE6E6A91/thumbcache.pdb) |
 
 ## ARM64 (release builds)
 
@@ -72,7 +72,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 53457d...<!-- 53457dd82f62651c28fa952205bc60eb025ddbc8558182e823787ad20c7bfe13 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/138467F66d000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/38FC8BFD498B9C1EC73C7C16829375731/thumbcache.pdb) |
+| 53457d...<!-- 53457dd82f62651c28fa952205bc60eb025ddbc8558182e823787ad20c7bfe13 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/138467F66d000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/38FC8BFD498B9C1EC73C7C16829375731/thumbcache.pdb) |
 | 989a34...<!-- 989a34d921b1355644aaf69b82cafdd8a83b9531947939c105ea1f4340009dac --> | 2026-10-13 | KB5126657 |  | 10.0.19041.7725 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/138467F66d000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/38FC8BFD498B9C1EC73C7C16829375731/thumbcache.pdb) |
 
 ## x64 (insider preview builds)

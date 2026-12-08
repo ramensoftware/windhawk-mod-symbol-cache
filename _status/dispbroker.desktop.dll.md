@@ -58,7 +58,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 41a522...<!-- 41a5227e8b5cf31cf070b483d81b90ddcd226550750f435c41b1b10d270ecf1e --> | 2026-11-13 | KB5136493 |  | 10.0.19041.5848 | [❓](https://msdl.microsoft.com/download/symbols/dispbroker.desktop.dll/69A8EFA16b000/dispbroker.desktop.dll) | ❓ |
+| 41a522...<!-- 41a5227e8b5cf31cf070b483d81b90ddcd226550750f435c41b1b10d270ecf1e --> | 2026-12-08 | KB5134642 |  | 10.0.19041.5848 | [❓](https://msdl.microsoft.com/download/symbols/dispbroker.desktop.dll/69A8EFA16b000/dispbroker.desktop.dll) | ❓ |
 
 ## x64 (insider preview builds)
 

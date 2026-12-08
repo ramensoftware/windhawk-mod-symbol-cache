@@ -1,0 +1,1 @@
+1#shell32.dll#arm64_43713375_8753152#private: long __cdecl CDragDropHelper::_AddInfoToWindow(void)#2616696#GetDragImageMsg#2356712#private: static __int64 __cdecl CListViewHost::s_ListViewSubclassWndProc(struct HWND__ *,unsigned int,unsigned __int64,__int64,unsigned __int64,unsigned __int64)#33088

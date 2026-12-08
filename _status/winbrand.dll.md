@@ -39,7 +39,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| ddfcf9...<!-- ddfcf94da71c8f49dc505f2fc94540037a0955be831bf59c34bfbb62a998fb20 --> | 2026-11-10 | KB5131291 | 10.0.14393.4530 | 10.0.14393.4530 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/60E33DAD14000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/B3A5FFB137C54BC4851DEEE4C84E0D7A1/winbrand.pdb) |
+| ddfcf9...<!-- ddfcf94da71c8f49dc505f2fc94540037a0955be831bf59c34bfbb62a998fb20 --> | 2026-12-08 | KB5134786 | 10.0.14393.4530 | 10.0.14393.4530 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/60E33DAD14000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/B3A5FFB137C54BC4851DEEE4C84E0D7A1/winbrand.pdb) |
 
 ## ARM64 (release builds)
 
@@ -68,7 +68,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 19c189...<!-- 19c189b56553fdf829964bfe5a136cd3cfabea43166a9f66ba018cd104ab7327 --> | 2026-11-13 | KB5136493 | 10.0.19041.5794 | 10.0.19041.5794 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/100AA86230000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/F64DCF52D929467023175C0127B0673E1/winbrand.pdb) |
+| 19c189...<!-- 19c189b56553fdf829964bfe5a136cd3cfabea43166a9f66ba018cd104ab7327 --> | 2026-12-08 | KB5134642 | 10.0.19041.5794 | 10.0.19041.5794 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/100AA86230000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/F64DCF52D929467023175C0127B0673E1/winbrand.pdb) |
 
 ## x64 (insider preview builds)
 

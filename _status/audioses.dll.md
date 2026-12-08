@@ -42,7 +42,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| aab1a8...<!-- aab1a8f8e85979936a360d1a11a8f10c05e32f794a11c9f353fa46936c82d0b5 --> | 2026-11-10 | KB5131291 | 10.0.14393.9685 | 10.0.14393.9685 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/6AEC3BE494000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/9A7026088BB64BEAB5B75A7075C4F4701/audioses.pdb) |
+| aab1a8...<!-- aab1a8f8e85979936a360d1a11a8f10c05e32f794a11c9f353fa46936c82d0b5 --> | 2026-12-08 | KB5134786 | 10.0.14393.9685 | 10.0.14393.9685 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/6AEC3BE494000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/9A7026088BB64BEAB5B75A7075C4F4701/audioses.pdb) |
 | d9b238...<!-- d9b23842cd2a5dadfdea88a67bba02c67400974347438a3fb104485d9f71bb87 --> | 2026-10-26 | KB5134123 | 10.0.14393.9611 | 10.0.14393.9611 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/6AC8DAC594000/audioses.dll) | ❓ |
 
 ## ARM64 (release builds)
@@ -72,6 +72,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| cfaef7...<!-- cfaef7533786721ce96f3d0da85919d31c26a42cec750939fa7063cecccf7561 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7940 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/5F4C8BBFEB4A1634B2AA02B49001BA541/audioses.pdb) |
 | 32e9b9...<!-- 32e9b93857cd90746ef7dcc21ca10171fd9f8605cf3c6bc1f6a100c10879d762 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/9553EB0C1a3000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/ECB1BFF84A69851A9DCD7F2DCAC9A3851/audioses.pdb) |
 
 ## x64 (insider preview builds)

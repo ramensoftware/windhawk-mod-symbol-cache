@@ -1,0 +1,1 @@
+1#1796451959#22044672#private: long __cdecl COpenDefaultLocationCommand::_GetNavTarget(struct IShellItem * *)#1616428

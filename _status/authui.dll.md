@@ -40,6 +40,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 69e02e...<!-- 69e02e20def021ee8ba1914e47920a3ea1df2cd88f78d4a806ccf12b42e40c22 --> | 2026-12-08 | KB5134786 | 10.0.14393.9782 | 10.0.14393.9782 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/6B13AC14dd000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/97A525016F7F4F0CB47B79922EE27D471/authui.pdb) |
 | ea5f02...<!-- ea5f023f0519bc9879a36ebf003de1200867b66c35147b62980c5290c8f35982 --> | 2026-11-10 | KB5131291 | 10.0.14393.9611 | 10.0.14393.9611 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/6AC8D4E7dc000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/0E795BF4FDFC4EA9AA5987F257477AEB1/authui.pdb) |
 
 ## ARM64 (release builds)
@@ -69,7 +70,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| c62081...<!-- c62081c51543a2edbc4224627ba7dc493d33bd31e25a1e7628f716d68742ca4a --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/DE6F115551000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/841E0F2C534562835ACF8BE610F64AD71/authui.pdb) |
+| c62081...<!-- c62081c51543a2edbc4224627ba7dc493d33bd31e25a1e7628f716d68742ca4a --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/DE6F115551000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/841E0F2C534562835ACF8BE610F64AD71/authui.pdb) |
 | 41145c...<!-- 41145c6635d74a40b56177f6cde63b2f65329cf2e137065d82788db1cadb88e8 --> | 2026-10-13 | KB5126657 |  | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/F8345CC851000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/D072B4A19439B595ED78C5913C9ED4F01/authui.pdb) |
 
 ## x64 (insider preview builds)

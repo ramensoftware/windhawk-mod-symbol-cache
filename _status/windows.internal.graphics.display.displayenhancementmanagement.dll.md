@@ -62,7 +62,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 116514...<!-- 116514e73b88185fe3cde99334207d183c2f6518c099f025583b0ade00585191 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7181 | [🟢](https://msdl.microsoft.com/download/symbols/windows.internal.graphics.display.displayenhancementmanagement.dll/AC0291DB36000/windows.internal.graphics.display.displayenhancementmanagement.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Internal.Graphics.Display.DisplayEnhancementManagement.pdb/45725721F822013392BF5AD9A66939E21/Windows.Internal.Graphics.Display.DisplayEnhancementManagement.pdb) |
+| 116514...<!-- 116514e73b88185fe3cde99334207d183c2f6518c099f025583b0ade00585191 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7181 | [🟢](https://msdl.microsoft.com/download/symbols/windows.internal.graphics.display.displayenhancementmanagement.dll/AC0291DB36000/windows.internal.graphics.display.displayenhancementmanagement.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Internal.Graphics.Display.DisplayEnhancementManagement.pdb/45725721F822013392BF5AD9A66939E21/Windows.Internal.Graphics.Display.DisplayEnhancementManagement.pdb) |
 
 ## x64 (insider preview builds)
 

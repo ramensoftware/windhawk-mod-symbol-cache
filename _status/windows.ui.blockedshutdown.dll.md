@@ -40,7 +40,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 5aa8e7...<!-- 5aa8e7461c7560eeb73c069680313affb0c90268128f3324879cb95546d9147c --> | 2026-11-10 | KB5131291 | 10.0.14393.9060 | 10.0.14393.9060 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/69DBD85C6c000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/9A25EBC500024AF19728288566DBC5671/Windows.UI.BlockedShutdown.pdb) |
+| 5aa8e7...<!-- 5aa8e7461c7560eeb73c069680313affb0c90268128f3324879cb95546d9147c --> | 2026-12-08 | KB5134786 | 10.0.14393.9060 | 10.0.14393.9060 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/69DBD85C6c000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/9A25EBC500024AF19728288566DBC5671/Windows.UI.BlockedShutdown.pdb) |
 
 ## ARM64 (release builds)
 
@@ -70,7 +70,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| a77ab6...<!-- a77ab6c167c9179f75f3cc09376c1be61d423e119a1e3cfadf73487533a0abda --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7181 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/FE53BA188b000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/51B08E5AB2C2181E447189B55B6C045C1/Windows.UI.BlockedShutdown.pdb) |
+| a77ab6...<!-- a77ab6c167c9179f75f3cc09376c1be61d423e119a1e3cfadf73487533a0abda --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7181 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/FE53BA188b000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/51B08E5AB2C2181E447189B55B6C045C1/Windows.UI.BlockedShutdown.pdb) |
 
 ## x64 (insider preview builds)
 

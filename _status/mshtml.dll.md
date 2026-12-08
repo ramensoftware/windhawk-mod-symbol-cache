@@ -44,6 +44,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 5f98c9...<!-- 5f98c9de053ea88056ad9ec0b9f31b7bb53fb6323ea73d186717c1993eb36f93 --> | 2026-12-08 | KB5134786 | 11.00.14393.9782 | 11.0.14393.9782 | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.dll/6B13AE1D16ba000/mshtml.dll) | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.pdb/2FB99C35E29A41D58E77BD86D9C43E3B1/mshtml.pdb) |
 | 41893c...<!-- 41893c0e082ab058d5a3325489a95b3f0c02d86ac8e21f0e07ff202d3c34b1f4 --> | 2026-11-10 | KB5131291 | 11.00.14393.9685 | 11.0.14393.9685 | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.dll/6AEC375F16bb000/mshtml.dll) | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.pdb/3FD8F5CEAB7E4F90876749B5A3E6AFD11/mshtml.pdb) |
 | 53cfaa...<!-- 53cfaadfb062f1448525885e7bcce44833e99d44bc10c69bd42568fcb0564026 --> | 2026-10-26 | KB5134123 | 11.00.14393.9611 | 11.0.14393.9611 | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.dll/6AC8D68116bb000/mshtml.dll) | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.pdb/0420C4A7E9A14E56A3A576F3E9928AB01/mshtml.pdb) |
 
@@ -79,6 +80,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| aef6cd...<!-- aef6cdfea9cb22c37c57cfa883c5ba0e35f3d075a7e38dc02fa29197c9a2266c --> | 2026-12-08 | KB5134642 |  | 11.0.19041.7940 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.pdb/0E97C37E1103A41062E75B2D160C91051/mshtml.pdb) |
 | 1b5b4c...<!-- 1b5b4c371ca8df103c206e1a0731615f80b133a6ed514cbebb3b88a8d41759d4 --> | 2026-11-13 | KB5136493 |  | 11.0.19041.7850 | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.dll/0253B8A6161f000/mshtml.dll) | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.pdb/CE2BD4ECBDD65E0A05EFB8D99A71B18C1/mshtml.pdb) |
 | c1bdb1...<!-- c1bdb12081315d51c85605dadf12a567813c9288bb552a0ee31f37309fd8af98 --> | 2026-11-10 | KB5131096 |  | 11.0.19041.7844 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.pdb/853324CE66D4A9DA3972272291661C411/mshtml.pdb) |
 | 72821b...<!-- 72821b66fa34011abfc6385a23f4b2e319291759d067f80939abca8ac92a89bd --> | 2026-10-26 | KB5134125 |  | 11.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.dll/DF6051D2161f000/mshtml.dll) | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.pdb/9220DF6C647880AC1D5D8BD58DBEBDF11/mshtml.pdb) |

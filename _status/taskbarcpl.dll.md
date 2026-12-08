@@ -33,7 +33,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 036af7...<!-- 036af704a3ba552d40ec3293ea53f45fe4dedc9d7a39d6f39509a55aa17b3376 --> | 2026-11-10 | KB5131291 | 10.0.14393.2273 | 10.0.14393.2273 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/5AE40A5Eb4000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/50A13E8932BF49FFB921C1F66F9746C71/taskbarcpl.pdb) |
+| 036af7...<!-- 036af704a3ba552d40ec3293ea53f45fe4dedc9d7a39d6f39509a55aa17b3376 --> | 2026-12-08 | KB5134786 | 10.0.14393.2273 | 10.0.14393.2273 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/5AE40A5Eb4000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/50A13E8932BF49FFB921C1F66F9746C71/taskbarcpl.pdb) |
 
 ## ARM64 (release builds)
 
@@ -60,7 +60,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| ebdf87...<!-- ebdf874337f5e7f9999fe81328d7c716b5174133b1a359d1940760cd2fdc71b2 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/59C9D785111000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/8470F6779C956B8F8F19BF3728266FB31/taskbarcpl.pdb) |
+| ebdf87...<!-- ebdf874337f5e7f9999fe81328d7c716b5174133b1a359d1940760cd2fdc71b2 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/59C9D785111000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/8470F6779C956B8F8F19BF3728266FB31/taskbarcpl.pdb) |
 
 ## x64 (insider preview builds)
 

@@ -1,0 +1,1 @@
+1#twinui.dll#x86-64_1796451959_9089024#private: long __cdecl CDCompAbstractThumbnail::_AddTransition(unsigned int,unsigned int,struct TA_TIMINGFUNCTION *,struct IUIAnimationStoryboard2 *,struct IUIAnimationVariable2 *,double * const,unsigned int,bool)#686720#public: virtual bool __cdecl CSwitchThumbnailDeviceManager::AnimationsEnabled(void)#703824

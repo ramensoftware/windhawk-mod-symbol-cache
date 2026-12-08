@@ -67,6 +67,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 63c96c...<!-- 63c96c1af4e9b6a3fddf5845e4dfaedc5f1b3e774fc1413cbebf8b8985b733c7 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7940 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/961900B27C0EA9B41BE7EC96A79A7DBC1/StartTileData.pdb) |
 | d22c70...<!-- d22c7006c37d912804a737dc96043f9b21deccd3c02e2a8da6033ca680fb262d --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/B03FE53C73d000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/7C706719CC98A79E3AC1E22835A30D461/StartTileData.pdb) |
 
 ## x64 (insider preview builds)

@@ -41,7 +41,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| f5d30f...<!-- f5d30ff5b323867dd6ac6e652a4ca85af133594bc9b29184f9239b4b6241bec2 --> | 2026-11-10 | KB5131291 | 10.0.14393.7693 | 10.0.14393.7693 | [🟢](https://msdl.microsoft.com/download/symbols/inputswitch.dll/675BB7EA5a000/inputswitch.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/D3019506BE17465690BFBC1138611BD91/InputSwitch.pdb) |
+| f5d30f...<!-- f5d30ff5b323867dd6ac6e652a4ca85af133594bc9b29184f9239b4b6241bec2 --> | 2026-12-08 | KB5134786 | 10.0.14393.7693 | 10.0.14393.7693 | [🟢](https://msdl.microsoft.com/download/symbols/inputswitch.dll/675BB7EA5a000/inputswitch.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/D3019506BE17465690BFBC1138611BD91/InputSwitch.pdb) |
 
 ## ARM64 (release builds)
 
@@ -73,7 +73,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 4a3927...<!-- 4a3927f8d1dbe0eef01515379c4ec296eaee9cc4ba529084aee448133d746668 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/inputswitch.dll/06C5A6807d000/inputswitch.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/E09A93B28246B814E74D43F5740073C71/InputSwitch.pdb) |
+| 4a3927...<!-- 4a3927f8d1dbe0eef01515379c4ec296eaee9cc4ba529084aee448133d746668 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/inputswitch.dll/06C5A6807d000/inputswitch.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/E09A93B28246B814E74D43F5740073C71/InputSwitch.pdb) |
 | f13dc7...<!-- f13dc7b4bec4dfd7caccddf2786401daec5828553d854f667d58d78be2745de2 --> | 2026-10-13 | KB5126657 |  | 10.0.19041.7663 | [🔴](https://msdl.microsoft.com/download/symbols/inputswitch.dll/9F82CC1B7d000/inputswitch.dll) | ❓ |
 
 ## x64 (insider preview builds)

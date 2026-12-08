@@ -1,0 +1,1 @@
+1#authui.dll#x86-64_1796451348_905216#private: long __cdecl CCredDialog::CalculateWindowPosition(struct tagSIZE,struct tagRECT,struct tagRECT *)#114792#private: bool __cdecl CCredDialog::_IsOnSecureDesktop(void)#129496#public: struct HWND__ * __cdecl CCredUI::_GetHwndParent(void)#74488

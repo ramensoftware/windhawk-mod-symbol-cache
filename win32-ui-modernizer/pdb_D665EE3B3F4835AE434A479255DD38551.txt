@@ -1,0 +1,1 @@
+1#windows.storage.dll#arm64_1853762632_9646080#public: virtual long __cdecl CDefImageRenderer::Draw(struct HDC__ *,struct tagRECT const *)#1184176#private: int __cdecl CDefImageRenderer::_GetOverlayIndex(void)##private: long __cdecl RegDataDrivenCommand::CheckTogglePane(unsigned long *)#899456#private: long __cdecl RegDataDrivenCommand::_TryPane(int *)#1407984
