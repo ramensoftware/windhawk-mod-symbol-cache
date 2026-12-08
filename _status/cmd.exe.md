@@ -6,7 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 18635e...<!-- 18635edfecc234f37b547a374a628cb82beec157c35a03e0895c491162db9064 --> | 2026-11-19 | KB5132265 | 10.0.28000.3614 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/DEE0F8246e000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/E112295658E33E4193559AE74011485F1/cmd.pdb) |
+| 18635e...<!-- 18635edfecc234f37b547a374a628cb82beec157c35a03e0895c491162db9064 --> | 2026-12-08 | KB5135564 | 10.0.28000.3614 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/DEE0F8246e000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/E112295658E33E4193559AE74011485F1/cmd.pdb) |
 | 9893e5...<!-- 9893e5f40d498a594838a16e92679975c791d024c3d4c9f23064b35dd6bfee05 --> | 2026-11-10 | KB5132059 | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/51D710056e000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/06C0D5BE137788A74DF40D8687B6E2E71/cmd.pdb) |
 | 308cae...<!-- 308caeee4c0706a8ab67c5e0aa0ac21926239711c5017561be97e0c9dfbb01f3 --> | 2026-10-13 | KB5127646 | 10.0.28000.2804 | 10.0.28000.2804 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/41F3FE9270000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/3576505AD3843B138C980A8CAC1913751/cmd.pdb) |
 
@@ -41,7 +41,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 05edb6...<!-- 05edb647f15e9b197db8f13cc94daa871e69a5bae52dd786c1ad0f9584cd4189 --> | 2026-11-19 | KB5132265 | 10.0.28000.3614 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/A17777CEc9000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/511A502172FAFE12276D12BE533C2C7C1/cmd.pdb) |
+| 05edb6...<!-- 05edb647f15e9b197db8f13cc94daa871e69a5bae52dd786c1ad0f9584cd4189 --> | 2026-12-08 | KB5135564 | 10.0.28000.3614 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/A17777CEc9000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/511A502172FAFE12276D12BE533C2C7C1/cmd.pdb) |
 | 635993...<!-- 6359936316ec3e7c1df611bfb5d9e9855e46ea42a3906471736a97d339bf9008 --> | 2026-11-10 | KB5132059 | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/E07E4426c9000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/94EB7FD0E1899BCC1C722C7866648DF81/cmd.pdb) |
 | e6a75f...<!-- e6a75f9e5f640b702e70fb7782b309ac4d89293150c09e22bb15d052ac1d3b48 --> | 2026-10-26 | KB5134134 | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/79F9818Bcb000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/437AB1B1D280E11A82F05BF2DCD3208C1/cmd.pdb) |
 

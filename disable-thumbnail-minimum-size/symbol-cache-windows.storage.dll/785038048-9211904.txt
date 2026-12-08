@@ -1,0 +1,1 @@
+1#785038048#9211904#unsigned int __cdecl GetThumbnailCutoffFromType(unsigned short const *)#3133264#private: unsigned int __cdecl CImageManager::_GetThumbnailCutoff(struct IItemImageStore *)#445304#private: long __cdecl CImageManager::_GetItem(struct IItemImageStore *,struct _GUID const &,void * *)#441016

@@ -6,7 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 4b93fa...<!-- 4b93fa7521df479e4cf9d3494c79ad9ae600daaaa308c661aa2e48efe5a8d188 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/sud.dll/8C9FFDB730000/sud.dll) | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/EF702C7934550646A0C62B7F2330EBEC1/sud.pdb) |
+| 4b93fa...<!-- 4b93fa7521df479e4cf9d3494c79ad9ae600daaaa308c661aa2e48efe5a8d188 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/sud.dll/8C9FFDB730000/sud.dll) | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/EF702C7934550646A0C62B7F2330EBEC1/sud.pdb) |
 | d43d2d...<!-- d43d2db767d85e43503d50b0b1e9205c03be633725eb0cb36d1f3a3b0a48d582 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/sud.dll/F6ADFA8630000/sud.dll) | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/064A6B622B9E34676A706EEA71C5FB711/sud.pdb) |
 | cf2010...<!-- cf2010d0b74675f052d1d33bc49fd7f077bec25bb4b9d5d29238fc201cb2d2d8 --> | 2026-10-13 | KB5127646 |  | 10.0.28000.2804 | [🔴](https://msdl.microsoft.com/download/symbols/sud.dll/F4B7A98D30000/sud.dll) | ❓ |
 
@@ -47,7 +47,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 970ce9...<!-- 970ce9ddb8e087136dd9f5fd14fbc952656a78f86267aaf46d96560f85fb932a --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/sud.dll/2FAB337359000/sud.dll) | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/4DCBEEDF231EFB0F8E33FDB9099FB6741/sud.pdb) |
+| 970ce9...<!-- 970ce9ddb8e087136dd9f5fd14fbc952656a78f86267aaf46d96560f85fb932a --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/sud.dll/2FAB337359000/sud.dll) | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/4DCBEEDF231EFB0F8E33FDB9099FB6741/sud.pdb) |
 | 56707f...<!-- 56707fb9cff692173f05b2fa030fbb1b4f23baa5c489b3585ab897759db09cae --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/sud.dll/000A446559000/sud.dll) | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/9189A3CC93C821CF2DB536BE122C51E21/sud.pdb) |
 | 2adea7...<!-- 2adea7d718f725e9cea3d1033c7185debc7dae8d76e86fd945fc20fd9eb6fd94 --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3086 | [🔴](https://msdl.microsoft.com/download/symbols/sud.dll/9709D5D356000/sud.dll) | ❓ |
 

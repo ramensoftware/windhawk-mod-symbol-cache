@@ -6,6 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| c17b9b...<!-- c17b9b2ce12073aad99dfce9d5406e595bd8c0912390a183d9cc8cba509c1739 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/35870A11E5E798A5C91F935090D0E6451/twinui.pcshell.pdb) |
 | 4f1ce3...<!-- 4f1ce3efb7eb19daba6739406c2fa652ca3cfbfd627bec99cc9604f8fc40efc4 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.dll/33B1F1FE9d7000/twinui.pcshell.dll) | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/68F5EEFE37B4C0EA3E714DFB3519230B1/twinui.pcshell.pdb) |
 | e4f9aa...<!-- e4f9aa45b83d71839dd25af63d7b51ed6005033dea2a994f35a172fda82a7bd9 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/E0FC665DFCA5CF9BDFAC21D788B138261/twinui.pcshell.pdb) |
 | 7cda1b...<!-- 7cda1bce4543969ab2d626b28ead3e6ce66db73d2582e1505ae780887aa0b7bc --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/96FAFC164D6D6A27D2AE67403C61D2D91/twinui.pcshell.pdb) |
@@ -54,6 +55,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 64bb17...<!-- 64bb176a2767d52bff29947b61fdc7fadea212262857a49b794955adcb1a9083 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/94BBDE88F420D4043DEAE54AD29C4B551/twinui.pcshell.pdb) |
 | 7f33ae...<!-- 7f33aecbb763725c7d459adc5478d141691aaa040d96e55b450e703e88683c39 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.dll/9D9C9CB11527000/twinui.pcshell.dll) | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/A95BE541092D08A57EAC92A0796283C91/twinui.pcshell.pdb) |
 | 3de9c1...<!-- 3de9c12b59e23eb83fd6cc5f16b95c6ee2e7619f6ce5b38230f4ebd788dcc7cd --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/6BCB096C741D320DE4B4384544D0421E1/twinui.pcshell.pdb) |
 | e98472...<!-- e98472618d9c5d8e1e372bea86abf28b08cf40a9faf006433708307234d2639b --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.dll/B0A6A17414c9000/twinui.pcshell.dll) | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/6423190BB33EBE9501FA9F7FAC44E6BA1/twinui.pcshell.pdb) |

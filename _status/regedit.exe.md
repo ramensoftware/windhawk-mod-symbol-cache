@@ -6,7 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| a25b4d...<!-- a25b4d45da9b9bff715a8a212aa9eb03bf7c1a3da5b2f06c3908664164ad76de --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/5813D75Ad0000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/4563EC333CA4A3BBB28808D7302B426E1/regedit.pdb) |
+| a25b4d...<!-- a25b4d45da9b9bff715a8a212aa9eb03bf7c1a3da5b2f06c3908664164ad76de --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/5813D75Ad0000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/4563EC333CA4A3BBB28808D7302B426E1/regedit.pdb) |
 | 5d3039...<!-- 5d3039c314ef09e2027f99a1caf3a0ea73e73533b7cba4f31135626c0c958568 --> | 2026-11-10 | KB5132059 | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/64D0F8E3d0000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/6DB6EEF980D769172E3CB4C6F91048FF1/regedit.pdb) |
 | 1a5b26...<!-- 1a5b26b3e45efb77a78fb85238aabee4a0a186ef917a2b298301cd87acc2210f --> | 2026-10-13 | KB5127646 | 10.0.28000.2804 | 10.0.28000.2804 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/E6EC1F1Ad1000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/3D8F0872188C6AB01021333745829A5E1/regedit.pdb) |
 
@@ -47,7 +47,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| f634a8...<!-- f634a86a39a936f13b756d79385021657b0da94fdd6b83ad4d0ef7ec41b83d4c --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/A6377DACd0000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/311A06D5BDEA652EE1FBE1A4AFC2310A1/regedit.pdb) |
+| f634a8...<!-- f634a86a39a936f13b756d79385021657b0da94fdd6b83ad4d0ef7ec41b83d4c --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/A6377DACd0000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/311A06D5BDEA652EE1FBE1A4AFC2310A1/regedit.pdb) |
 | 37b415...<!-- 37b4152ec93752643a21716cc4a1800ee32ccf252834d1d52080c3c9486b21ed --> | 2026-11-10 | KB5132059 | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/79358872d0000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/4A1DB7B8B6210B624EC8E8A20489473C1/regedit.pdb) |
 | ed1dff...<!-- ed1dfffb74a3e7d0da187ad8575223e2bc35ebee258daf45d5c538a6b3f3fc89 --> | 2026-10-26 | KB5134134 | 10.0.28000.2804 | 10.0.28000.2804 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/288285CDd0000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/FB933DFB3BD326AC001491462D93D90E1/regedit.pdb) |
 

@@ -6,6 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 39ce42...<!-- 39ce42a5f794cc3c30fded6a65fb65dd85ac0ed04a56e351a229a31224b20f86 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/6D93D0ACB44C34880D00F8FA2BD5F8491/uDWM.pdb) |
 | c3a8c0...<!-- c3a8c02e6fcec613f451045b30a6422adc8ff5497eccd6eb2ed1aff5749f33b5 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/udwm.dll/9EF73D5C143000/udwm.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/59A748C1E39CEF4C9E195996B279C5A61/uDWM.pdb) |
 | e5bae8...<!-- e5bae842173ae36087ba6a36ee894d08d380f78804d47e4ffb9ea4ffe41da2e6 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/4BC1E8D8E6ECFA3EB18F2C39421ABA0C1/uDWM.pdb) |
 | e9377f...<!-- e9377f587a5c9d23528c54b4a10be8d9e36f72e0e6ddd6589aefda2f8933c241 --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/DB59FC7EDC1AA40F22A935F09000A9A91/uDWM.pdb) |
@@ -56,6 +57,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 213a80...<!-- 213a802b5196f9f2132c05c725526420a3af4827ddf2bbcae89dd21786dce7bc --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/AFF3F289BB77A9B57A671AEF8FB9074F1/uDWM.pdb) |
 | cd2a3c...<!-- cd2a3ce35f81c7fc706d1b934305870537c2c1f1919d3250a8f5100f28944e03 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/udwm.dll/29D1D75515c000/udwm.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/5E81DA05C91C037ED211782E821CAA001/uDWM.pdb) |
 | 8d2ce1...<!-- 8d2ce12e9011dff485d8fc307234ec1b0f6e97a3c1ac8cb2f0b0b28f1840ecf8 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/0475DA19EC66A91CDB13B4857530C0D51/uDWM.pdb) |
 | eab358...<!-- eab358f44547eb139278858cfded3eeedb342efcc1a65b911ba520981a6f228e --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/udwm.dll/7E139410159000/udwm.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/8FF1EF8974F35008D9C4C8DCCD282CEB1/uDWM.pdb) |

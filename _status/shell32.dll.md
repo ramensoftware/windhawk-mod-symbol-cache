@@ -6,6 +6,8 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 98e4c1...<!-- 98e4c18830451be3d16249ccb61261ef4a5fa0ba24bb9aeb45c84d8923177264 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/shell32.pdb/403D4F7A97BC2593B8DAF86C0E6699091/shell32.pdb) |
+| 6f1267...<!-- 6f12672cac0654bf6b51b95885dee3477c5f004f2245d54675a6d4f73cdf3bcf --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/shell32.pdb/751523189A0DE3814ECE91FE5C3EB76F1/shell32.pdb) |
 | a23717...<!-- a237171511646912f0ba4c1e29abf90be60cd2eb42ae13ca3fe6803ae7e93569 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/shell32.dll/961BAF2A12000/shell32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shell32.pdb/D7E43D99CCC327B25AA53AD90D46287C1/shell32.pdb) |
 | 0ca3d3...<!-- 0ca3d3538fb2a94ccf4f5bfda8088a7b0423bd6d15ba159e3ad87380c6c3f9d4 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/shell32.dll/E48FB88E7aa000/shell32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shell32.pdb/4C8109FB650FB2E889A01F70D2CA29011/shell32.pdb) |
 | a6e103...<!-- a6e103a456bb424f0dc4fbaf86587de648fc3e6967d9d4bcd58a337bc313c2bf --> | 2026-11-10 | KB5132059 | 10.0.28000.3501 | 10.0.28000.3501 | [🟢](https://msdl.microsoft.com/download/symbols/shell32.dll/DBF20174790000/shell32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shell32.pdb/BE04B587FE51C3855BC42A5C1074E8F01/shell32.pdb) |
@@ -76,6 +78,8 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 63f784...<!-- 63f78493e47e6812e311c1d89df05b0e793703a1c2e521c58d0fd6f622f6abfb --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/shell32.pdb/7046CFC2ABD412D1718EDCCEF76E2CB31/shell32.pdb) |
+| 0dadfc...<!-- 0dadfc7424769f75608c2aa3a5fa70227adfec16036fdd47da2ff1e9af939359 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/shell32.pdb/B7DEA97FDEE8AD8CB2AEBCB5D6D7DB6F1/shell32.pdb) |
 | d8459f...<!-- d8459fd4d7649edbf5208e5bbddd7d30c8f3e880bf94dcecad972affcecc55e6 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/shell32.dll/2EA4133623000/shell32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shell32.pdb/3ACA33B029D18B270A79EA48ECC6064C1/shell32.pdb) |
 | 65f53e...<!-- 65f53ecde89263c59d00b17cb0a7316801e093852e27eac552be057a6ed7f2bd --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/shell32.dll/9B066307f40000/shell32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shell32.pdb/5D3006ED42998A244A2ED5810DEC9B6E1/shell32.pdb) |
 | a51b0c...<!-- a51b0c0b1cf2b397630acdeecbaa3127b0af58ae6c75bafa0d55abeab9990d99 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/shell32.pdb/B1CBA90BBEBFC81BD073F22F2F5D98E41/shell32.pdb) |

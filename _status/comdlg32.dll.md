@@ -6,6 +6,8 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| d3269e...<!-- d3269eab798f0b72505ea4f1bb845ec98cb8c4abc969f719817bd5b109f0caa4 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.pdb/F167B79707F998E80F9EE87C4F3E6E011/comdlg32.pdb) |
+| 3a4dbc...<!-- 3a4dbc1dd020dcd078157d4dccfe564681d2751c4410081e9b84e1cbd5213823 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.pdb/58AFE8D119361BF99583F933F3F5C8C11/comdlg32.pdb) |
 | 406959...<!-- 4069599a0eac0bb14e53642c4d2720bf60833729177e8db9d35726d97e53ac9f --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.dll/05742EFCa000/comdlg32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.pdb/783F3682B4F8DDBA2F69054F1FA402BA1/comdlg32.pdb) |
 | 35da65...<!-- 35da6532fcd47d7036176f42d8c115c9ba2e8f1d4a73e7773a4c9b3ec5caee76 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.dll/5009B5DDf3000/comdlg32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.pdb/E0E44F32AF69717BDE71DC7EF5D066F71/comdlg32.pdb) |
 | e8bcb4...<!-- e8bcb4c40a7d4730d39d77cda47de433346f389bf256d335f212ff227db92185 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.pdb/661B10A1416D4599803BCE803324DCBC1/comdlg32.pdb) |
@@ -73,6 +75,8 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 7eac0e...<!-- 7eac0ee618fa9f27e871cd4e6f9963baec41294a2ad68c912c65531ec970bdf0 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.pdb/94104D5F5623CA69B0F9C1D270593A891/comdlg32.pdb) |
+| 6c38ed...<!-- 6c38ed512e94b4c05ab8a1b48847a177c2dc539fcd17fb19aad6ccac7f28fd4c --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.pdb/59836CC52C4C7C0771060763312B59AF1/comdlg32.pdb) |
 | fd34ed...<!-- fd34ed210042e74c4eb867103cc1a219ba92736bb6bde70008871ed734b2c508 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.dll/18C545AB1d5000/comdlg32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.pdb/023182BD28FEBA60D00CD5970601D0111/comdlg32.pdb) |
 | 670e4d...<!-- 670e4dc31329d779f2308386dff6dd498eaf68d7e3827d4ba37dff8a3d7452a9 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.dll/4ADAEB1514000/comdlg32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.pdb/43CB6ABDA4A834113E6778BBEEDC1CEA1/comdlg32.pdb) |
 | 238438...<!-- 238438a052ab21defebd7270f93599dfcbeca424596479f27ca21e102a2059d5 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/comdlg32.pdb/4A7F85F1AC4535D1A10F8BD85D2A32571/comdlg32.pdb) |

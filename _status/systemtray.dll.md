@@ -6,7 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 497d08...<!-- 497d082b1b0af6f3ce84da6a55c2f962cc0f3e62e0e8a1ee3c569f71913ea98e --> | 2026-11-19 | KB5132265 | 2610.5000.200.0 | 10.0.28000.3620 | [🟢](https://msdl.microsoft.com/download/symbols/systemtray.dll/6AE01416202000/systemtray.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SystemTray.pdb/FC75C96D15CA4706BB4BCB0DB963C34C1/SystemTray.pdb) |
+| 497d08...<!-- 497d082b1b0af6f3ce84da6a55c2f962cc0f3e62e0e8a1ee3c569f71913ea98e --> | 2026-12-08 | KB5135564 | 2610.5000.200.0 | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/systemtray.dll/6AE01416202000/systemtray.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SystemTray.pdb/FC75C96D15CA4706BB4BCB0DB963C34C1/SystemTray.pdb) |
 | aa258b...<!-- aa258b28f6c7afa5d74b2baf46f2d9d6a13777bdfa608d51043a4e696724fcb2 --> | 2026-11-10 | KB5132059 | 2609.4001.100.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/systemtray.dll/6AA9E54B202000/systemtray.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SystemTray.pdb/F48B85F4D73648BEB6F2F7E9387426491/SystemTray.pdb) |
 | e622b5...<!-- e622b5b97fc6acb40fd94646144522cd0d0b3656f75826153a8d9032273ba648 --> | 2026-10-13 | KB5127646 | 2607.29000.0.0 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/systemtray.dll/6A6A3946202000/systemtray.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SystemTray.pdb/21219FC0C4454E468E038A0A201890C61/SystemTray.pdb) |
 
@@ -24,7 +24,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| b0cb05...<!-- b0cb05b6db47ec4ec6efce0ae6d87da64021862836c58f00da0eb7cf4d08e626 --> | 2026-11-19 | KB5132265 | 2610.5000.200.0 | 10.0.28000.3620 | [🟢](https://msdl.microsoft.com/download/symbols/systemtray.dll/6AE013CB28b000/systemtray.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SystemTray.pdb/0CB9FF63B4A8468280E9A3CF824CAC561/SystemTray.pdb) |
+| b0cb05...<!-- b0cb05b6db47ec4ec6efce0ae6d87da64021862836c58f00da0eb7cf4d08e626 --> | 2026-12-08 | KB5135564 | 2610.5000.200.0 | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/systemtray.dll/6AE013CB28b000/systemtray.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SystemTray.pdb/0CB9FF63B4A8468280E9A3CF824CAC561/SystemTray.pdb) |
 | 699353...<!-- 699353faf43ac9ffc20d35aaf043995c3afe8c3f9ee11304469431f1401655c7 --> | 2026-11-10 | KB5132059 | 2609.4001.100.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/systemtray.dll/6AA9E55A28b000/systemtray.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SystemTray.pdb/A873A6988A2A4CB290971FD22D0CE4B81/SystemTray.pdb) |
 | 64b278...<!-- 64b278240ee5643d737f419b8b5d7da1ed7ce54657b0ec074c20a4d6f3ccf749 --> | 2026-10-26 | KB5134134 | 2607.29000.0.0 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/systemtray.dll/6A6A3AB529a000/systemtray.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SystemTray.pdb/8BCEB4501F994184A43A11E96CB4F3D01/SystemTray.pdb) |
 

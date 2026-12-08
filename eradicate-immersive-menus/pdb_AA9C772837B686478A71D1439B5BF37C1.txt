@@ -1,0 +1,1 @@
+1#shell32.dll#x86_3005929120_6922240#bool __stdcall ImmersiveContextMenuHelper::CanApplyOwnerDrawToMenu(struct HMENU__ *,struct HWND__ *)#6062384

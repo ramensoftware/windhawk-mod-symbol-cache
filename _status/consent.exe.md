@@ -6,7 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| e4a4d5...<!-- e4a4d5563f547c5ac639027b7905f6e1882985ed1013fa457a105374a4c2fd51 --> | 2026-11-19 | KB5132265 | 10.0.28000.3614 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/55ECF7D33c000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/1B5EC05F0019B9EFF3BB8E939A53C6F41/consent.pdb) |
+| e4a4d5...<!-- e4a4d5563f547c5ac639027b7905f6e1882985ed1013fa457a105374a4c2fd51 --> | 2026-12-08 | KB5135564 | 10.0.28000.3614 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/55ECF7D33c000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/1B5EC05F0019B9EFF3BB8E939A53C6F41/consent.pdb) |
 | 903aba...<!-- 903abafe37b98b166325b7bd33c0440d0a361e78ead67e812413ce9011636ba8 --> | 2026-11-10 | KB5132059 | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/F1162E263c000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/1D98A125DC00F3B89E9CECF008D75C1A1/consent.pdb) |
 | a8ab6e...<!-- a8ab6e1e87bab5bfb8a7395dfb3161bc2d702cf2344f823ac6b3d7c9582922dc --> | 2026-10-13 | KB5127646 | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/66A379FE3e000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/87B7007363452C351309BB7EAF18BFE81/consent.pdb) |
 
@@ -49,7 +49,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 459e1c...<!-- 459e1ce7a99df30ea3876d7c03df2c6b600f460a74dbd4b91e0d98936516c368 --> | 2026-11-19 | KB5132265 | 10.0.28000.3614 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/3499E02F39000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/E97D43D7E236FE40C9E58926CD9DC5A91/consent.pdb) |
+| 459e1c...<!-- 459e1ce7a99df30ea3876d7c03df2c6b600f460a74dbd4b91e0d98936516c368 --> | 2026-12-08 | KB5135564 | 10.0.28000.3614 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/3499E02F39000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/E97D43D7E236FE40C9E58926CD9DC5A91/consent.pdb) |
 | 5bc27f...<!-- 5bc27f43c17290dc4b391678e8ee561a45aa46f3a5a787c933e9fdadf892c04b --> | 2026-11-10 | KB5132059 | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/B681E97639000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/A4B89D67756071B7A0302E2448337F331/consent.pdb) |
 | 67901d...<!-- 67901ded3d84ce0040b110cbbe6364ddb8af433485af852ffd5294d130ee58fa --> | 2026-10-26 | KB5134134 | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/03EDED2F3b000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/226BD6DB3A3E68C1ABB01C44AD3B46FC1/consent.pdb) |
 

@@ -6,7 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 12bc79...<!-- 12bc7994d00b52b35884a8ec8bc8b284f6c778ac5ae5b9cfd93c29f31b8e8458 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/AA887F94d8000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/81DE173E5DEB24D08BEE3D0B1B79579B1/FveWiz.pdb) |
+| 12bc79...<!-- 12bc7994d00b52b35884a8ec8bc8b284f6c778ac5ae5b9cfd93c29f31b8e8458 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/AA887F94d8000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/81DE173E5DEB24D08BEE3D0B1B79579B1/FveWiz.pdb) |
 | e53626...<!-- e53626d458ac7a055e5df76a3b5b4c033ed361fbed0cc987cd523417515924dc --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/F31AF138d8000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/33F516A8F884260297408CC52C68BABC1/FveWiz.pdb) |
 | 0525cd...<!-- 0525cda5cf723ee059a90de93d896a1d7011c16ca4e32b9546f0ed0c9331ad45 --> | 2026-10-13 | KB5127646 |  | 10.0.28000.3086 | [🔴](https://msdl.microsoft.com/download/symbols/fvewiz.dll/4261FC22da000/fvewiz.dll) | ❓ |
 
@@ -48,7 +48,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 699ad0...<!-- 699ad0527583ee0a5191054161783440ca5c4797ccaf1e97a6355aee160f3c36 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/C90C6EEAd5000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/55A9A3EF9A5A0B8316320086BBF982E51/FveWiz.pdb) |
+| 699ad0...<!-- 699ad0527583ee0a5191054161783440ca5c4797ccaf1e97a6355aee160f3c36 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/C90C6EEAd5000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/55A9A3EF9A5A0B8316320086BBF982E51/FveWiz.pdb) |
 | 30fe76...<!-- 30fe764c51dea07fd5aa0f9e861ae97aaebb09843efa5c08fc09fefc6577d649 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/8C26F524d5000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/F27402C117FF833B54F89F373C330BE01/FveWiz.pdb) |
 | ad2e47...<!-- ad2e47f67911b7b29f9da7c69f76de75b4f5d8e697f43abd93c2f1cf2cf0a477 --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3086 | [🔴](https://msdl.microsoft.com/download/symbols/fvewiz.dll/D0F4D5A5d7000/fvewiz.dll) | ❓ |
 

@@ -1,0 +1,1 @@
+1#2126830422#1327104#public: long __cdecl CTrackingTooltip::Initialize(struct tagPOINT const *,unsigned short *)#929836#public: void __cdecl CTrackingTooltip::Update(struct tagPOINT const *,unsigned short *)#929964#protected: void __cdecl CTrackingTooltip::UpdateTooltipLocation(void)#930132

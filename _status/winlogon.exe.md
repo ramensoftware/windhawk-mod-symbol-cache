@@ -6,6 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| e4c4ab...<!-- e4c4abb41d8f77aed92742f2f033a8aaad81cab96795d318f9843917a16ad6c9 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/4EA69A9D1926264582960B3851E7BE571/winlogon.pdb) |
 | fe848a...<!-- fe848a81a404ac54763abcca7740552003f3c4d015bc0c78494ca28b3c25ac3f --> | 2026-11-19 | KB5132265 | 10.0.28000.3614 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/FDAEDAA1f2000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/BDCA495F704F33084FB3F0A41B6453521/winlogon.pdb) |
 | ab23ac...<!-- ab23ac186bd1535fa12cbed8bc0d6eb6e5cef2a7daffa3dcb8a44fdcb7b8c3c6 --> | 2026-11-10 | KB5132059 | 10.0.28000.3501 | 10.0.28000.3501 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/FF84610Ff3000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/672F317BF3B26823E498ADBC13D06E031/winlogon.pdb) |
 | 454618...<!-- 454618b7aa286741f571eb82c8c49c4b1bce77a6804e3d8161dfdb58c95240af --> | 2026-10-28 | KB5127653 | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/BD91FB80f3000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/67987FE9BB81129FE8DE80D273E6BA1E1/winlogon.pdb) |
@@ -58,6 +59,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 257af8...<!-- 257af85f9cf4770d2fc2e7f46199145dc380aab478f84b803431358c87b55952 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/DFD44A8D4AAAD217B3D9A09C968DBC9D1/winlogon.pdb) |
 | a8d8d4...<!-- a8d8d4792d7c65a97491a41d2c2dd92daddd38653dc6163c054392bedb8b8e21 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/03CA6512e9000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/0883A9693CA2D2143812356359052B3D1/winlogon.pdb) |
 | 775ba9...<!-- 775ba9bc1dfe9c8566197ba8da4446cef8d5ecabe83dedd658afab5cc51764a5 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/877B880204C696F9388B00EF439FE0501/winlogon.pdb) |
 | 2be73c...<!-- 2be73c759fef52daecf3abaabf16ea60a0311bec1a5aa0a681bf32fd9fe23515 --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/6E7017E8ea000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/24599E49FD27DC64421FF2C3DE67A27E1/winlogon.pdb) |

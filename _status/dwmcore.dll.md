@@ -6,6 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 2ae4de...<!-- 2ae4dec550bcbb7924f8c32ed32eb734d42d7e15d9c54537caeaff3e53e181e3 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/28730C187682A723FCF9CB5CA86E88E71/dwmcore.pdb) |
 | c88f0c...<!-- c88f0cd2a58aa93229c340360e0f820bc35763a9fef5a62d06209969129b55eb --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3620 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/CDC415840E84C3AAE8D61D25FB7168DF1/dwmcore.pdb) |
 | d9b108...<!-- d9b10835a223a1e97b0fe9ff83aa68a9aca464a888c9b85ffc73f24e65a3535a --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/A87DBD6E48D3B2F3AA51A3CA9DD31A4D1/dwmcore.pdb) |
 | 912e9e...<!-- 912e9e0cf85d77f1b38c82467a9933c20366825383426e559ea392ea7525be72 --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/8F968F8E67C3D3927B1F8C9490E8D77D1/dwmcore.pdb) |
@@ -59,6 +60,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 555f3a...<!-- 555f3ab5b46df2ddf45a6456eccab3757d969551d0697293b7c55170fe9ad216 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/D445B5172C6B9559F1360D70FC5CB0801/dwmcore.pdb) |
 | 7640a2...<!-- 7640a21488e6caf8c98e799138f872ffb5826f4a63490440a8472d44e25e7241 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3620 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/BF95427C3fb000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/9DFF182635D6A4A5073EC62E896176921/dwmcore.pdb) |
 | cbbe73...<!-- cbbe7339f2492959ae10b58c416adc4350dc09e73f8176fc7bc9e858a075d8bf --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/2A7E3F7AD967165599D5BE65E381DEA81/dwmcore.pdb) |
 | 523de6...<!-- 523de63fd83d342164feb946eb85119bf107a605331d53bf96f59ab596e46fc1 --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/B86987E33fc000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/E6F54E652EF28741B0A75989906BCF091/dwmcore.pdb) |

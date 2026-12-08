@@ -6,7 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 2ee340...<!-- 2ee340e5d41c6cd2a4282f837397735a6c2baacc76f95307966f1c178f5d7b89 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/370047E143000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/2385BB008B82328B307202C6D09090D51/timedate.pdb) |
+| 2ee340...<!-- 2ee340e5d41c6cd2a4282f837397735a6c2baacc76f95307966f1c178f5d7b89 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/370047E143000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/2385BB008B82328B307202C6D09090D51/timedate.pdb) |
 | ad58d9...<!-- ad58d9079ae3f26a7dea0d88fe5d04cc41a02ec5f40f7e417419233a93b7044e --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/AAD3EF7C43000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/51DB463E3C1B6294557FBB26D48E937F1/timedate.pdb) |
 | 286fc0...<!-- 286fc0db1a75acbcd3540781f8ae568982719667f9f4fc1b837a1906d50305ef --> | 2026-10-13 | KB5127646 | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/E5438C1F43000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/993D158B1A282DA1E975FD6A3A83DB8D1/timedate.pdb) |
 
@@ -49,7 +49,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| b00cb6...<!-- b00cb6434be82d54c1764ce3e68967a1e21b0a4426c7e199db99125b2dc1d1c7 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/69E21BF17e000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/16515C345F6DA6FC4DAE49B946BF05AD1/timedate.pdb) |
+| b00cb6...<!-- b00cb6434be82d54c1764ce3e68967a1e21b0a4426c7e199db99125b2dc1d1c7 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/69E21BF17e000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/16515C345F6DA6FC4DAE49B946BF05AD1/timedate.pdb) |
 | 82483d...<!-- 82483d96742df531521e5b358b15b4e0186acf030d0681217135c40f98dff22d --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/A5DE1565BD526E50C35D14899548A5B21/timedate.pdb) |
 | 8b17a9...<!-- 8b17a92eccf17dbfedfd461213a9cf5866d273f749bc7051717a5040c7084bac --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/D8596E0A7e000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/A2B30A104BA92AA81EBE360B30ACEE5E1/timedate.pdb) |
 | 1c22f0...<!-- 1c22f0d71aa2b55d881d3d23c0432a0895fa0f03944dd95db55c34a0380b878d --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/0B4DD4207c000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/42F2234EE2503A1E4B38F9C3E991EDFC1/timedate.pdb) |

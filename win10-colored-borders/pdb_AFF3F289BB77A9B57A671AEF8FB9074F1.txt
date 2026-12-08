@@ -1,0 +1,1 @@
+1#udwm.dll#arm64_1827343088_1425408#public: void __cdecl CGlassColorizationParameters::AdjustWindowColorization(union GpCC const *,float,struct TMILFlagsEnum<enum ColorizationFlags::FlagsEnum>)#247992

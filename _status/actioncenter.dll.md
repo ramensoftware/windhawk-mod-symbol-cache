@@ -6,7 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 31120c...<!-- 31120cb119cf55a20aaaf307b3afd42a93eace952404ea15e80db41cc2d54949 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/E4C548B052000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/FE534EB7BEA0C74AA47376C183BBDC781/ActionCenter.pdb) |
+| 31120c...<!-- 31120cb119cf55a20aaaf307b3afd42a93eace952404ea15e80db41cc2d54949 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/E4C548B052000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/FE534EB7BEA0C74AA47376C183BBDC781/ActionCenter.pdb) |
 | 67b6c8...<!-- 67b6c845131de8ac9bdafe97ca0b67e73f6020f96d3be0ec7bfd8a88ff614261 --> | 2026-11-10 | KB5132059 | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/A52C525B51000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/216DFBEDC2BE9FDE379207818D91640D1/ActionCenter.pdb) |
 | 9c6c3b...<!-- 9c6c3bdf7372b75e0481eef514200b4e6cef2d602ff022abbd4a49756f18a059 --> | 2026-10-13 | KB5127646 | 10.0.28000.2804 | 10.0.28000.2804 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/F743FD1552000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/9D802BD27AF2B507B36E319DCFBA28031/ActionCenter.pdb) |
 
@@ -46,7 +46,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 0c49b4...<!-- 0c49b40afdf638b5ad53637fd6fb19c78978ba8049da7bd10b3bf7674557f8b6 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/BC934DD952000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/DECFF69B6819C5E5DC6E67464F7D2E3A1/ActionCenter.pdb) |
+| 0c49b4...<!-- 0c49b40afdf638b5ad53637fd6fb19c78978ba8049da7bd10b3bf7674557f8b6 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/BC934DD952000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/DECFF69B6819C5E5DC6E67464F7D2E3A1/ActionCenter.pdb) |
 | 5d8997...<!-- 5d8997d4739f5cc7b0b791ba041b86317898bac4c6bfaf9879386a3c81666532 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/D539C24C52000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/B68C62D8244BC4EB233A727E15AEA4951/ActionCenter.pdb) |
 | a6ce49...<!-- a6ce49092249e00dcfce5271a1fd77a7f7de7640d8333c7722672878ce27954c --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/909B1EFC51000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/5DB17C16A38E227693CAAA887A44994C1/ActionCenter.pdb) |
 

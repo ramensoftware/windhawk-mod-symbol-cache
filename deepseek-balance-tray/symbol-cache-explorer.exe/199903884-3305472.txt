@@ -1,0 +1,1 @@
+1#199903884#3305472#private: unsigned int __cdecl ClockButton::UpdateTextStringsIfNecessary(bool *)#
