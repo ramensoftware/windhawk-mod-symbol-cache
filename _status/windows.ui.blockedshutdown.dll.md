@@ -110,12 +110,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 8b7b56...<!-- 8b7b56665edefbc7527afe245c38be150e06664a47d9bfba818a459629a16cc2 --> | 2026-10-23 | 9775f6a3...<!-- 9775f6a3-8aa9-43c2-a875-e0fed7c1e81c --> | 10.0.29695.1001 | 10.0.29695.1001 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/667D38A55f000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/0FDF399BB533733660F921ACC675DDC91/Windows.UI.BlockedShutdown.pdb) |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 352b3a...<!-- 352b3a301a3e2811a0df8c2a894f5c49f2d4424c48d712c31bca27d8d8d659bd --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/709C21EF5f000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/2E5A794D5AC0F2488CC99284A7B8D94A1/Windows.UI.BlockedShutdown.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -136,7 +130,6 @@
 | 748ba6...<!-- 748ba674907cc01c8596ae2945d9a5ab9eb4e5f50560d7498699baf498420d7b --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/D1C94B2E5f000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/8E6F493CC3469A6E3526B5560DE089251/Windows.UI.BlockedShutdown.pdb) |
 | 480c65...<!-- 480c6561a88ba634d5564ed8057808eb803e66eae46fad1ccb28a9f73167d889 --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 | 502d21...<!-- 502d21a61d64fc261c2355c3f6655f665d2c371224905d3f98ed497ef154368a --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/DCEAC3D35f000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/EBC9FDE3EAEC4DC6915423B76FB449CF1/Windows.UI.BlockedShutdown.pdb) |
-| d61181...<!-- d611819e898012af761c6e8be716faf1dbb3eee416672fe8f51ad2a62a7b509d --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/12306B3A5f000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/8C86AF266D4FCF508F8BE27540E2D64E1/Windows.UI.BlockedShutdown.pdb) |
 
 ### 10.0.26100
 
@@ -162,8 +155,6 @@
 | 4f64e1...<!-- 4f64e15a1c99bf39882c36defa48b3e3c078ae8e3c0420a404b3a1b2e753321b --> | 2026-10-23 | e40554cc...<!-- e40554cc-ac0b-4a07-b9a0-701d7893a07e --> |  | 10.0.26100.9756 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/B5F6D8C761000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/89221517A3E509D40C67FDD6B0C28E3D1/Windows.UI.BlockedShutdown.pdb) |
 | 58efd2...<!-- 58efd2a9f9400c517b67223ebddafcd17aa2960353e0a24333bfb2f1b49603ea --> | 2026-10-16 | b7cbe624...<!-- b7cbe624-ae0e-43a7-93e4-b56e624489ee --> |  | 10.0.26100.9750 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/A00D70E361000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/EBC1D74BF98D12E9C8703298C862C2961/Windows.UI.BlockedShutdown.pdb) |
 | 81e1a5...<!-- 81e1a5329ef49ec0a9c08437b8de6251a70851a3e2b8f4e1892118abe2182ec5 --> | 2026-10-16 | c3a9b208...<!-- c3a9b208-4ef4-47b9-a35d-c49436347474 --> |  | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/0D35D66B61000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/AAC451FD08656FF51B31E0CBBE8B303F1/Windows.UI.BlockedShutdown.pdb) |
-| f8f0a6...<!-- f8f0a6382bd6346b3f90221c562f2847c51301c42d0a5a4630e2e8a83f319dd2 --> | 2026-10-07 | 398e3bc2...<!-- 398e3bc2-9c3f-4d87-b40b-e54a46826056 --> |  | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/F6044ED961000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/57ED458B06DF14A5A095CC3B01A809BB1/Windows.UI.BlockedShutdown.pdb) |
-| 69c60c...<!-- 69c60c59591de1556cae3777f26b1fb4ae4b1baad90ce3cd356e4b0bd8ca7e7d --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> |  | 10.0.26100.9587 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/50591D1461000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/161A26A79D110D1B03993CDE8322DE301/Windows.UI.BlockedShutdown.pdb) |
 
 ### 10.0.22621
 

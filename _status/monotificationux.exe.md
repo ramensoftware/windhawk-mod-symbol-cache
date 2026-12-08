@@ -92,12 +92,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 7e43e0...<!-- 7e43e0602740a05a14eb78067b707430ba58c4422e90cdeff69b50211941fb2a --> | 2026-10-23 | 9775f6a3...<!-- 9775f6a3-8aa9-43c2-a875-e0fed7c1e81c --> | 1511.2610.2022.0 | 10.0.29695.1001 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/7F9C62E0b4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/B83A58E107698B9D25E145A7685E08341/MoNotificationUx.pdb) |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| b941f4...<!-- b941f4f4eafb2b69a9b09525e8cceae222c15d89d8ec67cf9aee5b4e896fd418 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 1511.2609.21022.0 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/E41805CFb4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/359B7A4B4EFB083905010AAFA5BCDFBB1/MoNotificationUx.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -123,7 +117,6 @@
 | 0ca633...<!-- 0ca633326b5a8785a3980b8fd51c540f149eeef5f8f99cbe22f9d79ab53bf8b8 --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/7F9C62E0b4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/B83A58E107698B9D25E145A7685E08341/MoNotificationUx.pdb) |
 | e859f5...<!-- e859f52da5878a24b6c3a3163e2888bd956cd5abd6bf9f594d426c533c76683d --> | 2026-10-16 | 87eb00ac...<!-- 87eb00ac-5c24-4a60-a005-a5bbf9f58b2f --> | 1511.2610.2022.0 | 10.0.28000.3272 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/7F9C62E0b4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/B83A58E107698B9D25E145A7685E08341/MoNotificationUx.pdb) |
 | 155100...<!-- 155100ce10b5ad9a8b17da4d51f0d11e36c31917e543d6cb6698d2ed372cf82e --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/7F9C62E0b4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/B83A58E107698B9D25E145A7685E08341/MoNotificationUx.pdb) |
-| 29a5e7...<!-- 29a5e7b15ed492a18fdbd69ff3b6995a7da402a00c27d7612c90911b4bf45d78 --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> | 1511.2609.16032.0 | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/72E1B8DEb4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/990B8C56859DCE463EFFF3C7766024561/MoNotificationUx.pdb) |
 
 ### 10.0.26100
 
@@ -153,8 +146,6 @@
 | 5d4e8a...<!-- 5d4e8a5009c15eb2f0f93061d622461fda947b700ace74f3646580f83f576070 --> | 2026-10-23 | e40554cc...<!-- e40554cc-ac0b-4a07-b9a0-701d7893a07e --> | 1511.2610.7122.0 | 10.0.26100.9756 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/8C184BE8b4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/E0350873386F1B0DF0E0F9F2941685B61/MoNotificationUx.pdb) |
 | 61f6ec...<!-- 61f6ec106930365cf6ed3025488fa55bf3f58c4b92e2f2e15d2f890505863c3f --> | 2026-10-16 | b7cbe624...<!-- b7cbe624-ae0e-43a7-93e4-b56e624489ee --> | 1511.2610.2022.0 | 10.0.26100.9750 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/7F9C62E0b4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/B83A58E107698B9D25E145A7685E08341/MoNotificationUx.pdb) |
 | b5e58c...<!-- b5e58c69f5c0bf558a007ec950964c0fe5d82c4f83023c3fa3c7a9ff94f9a8f8 --> | 2026-10-16 | c3a9b208...<!-- c3a9b208-4ef4-47b9-a35d-c49436347474 --> | 1511.2610.2022.0 | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/7F9C62E0b4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/B83A58E107698B9D25E145A7685E08341/MoNotificationUx.pdb) |
-| 05bb59...<!-- 05bb59203772fd8bb8c17fd1a8ae57aa050d96e7f25f15182cc559c498b3863f --> | 2026-10-07 | 398e3bc2...<!-- 398e3bc2-9c3f-4d87-b40b-e54a46826056 --> | 1511.2609.16032.0 | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/72E1B8DEb4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/990B8C56859DCE463EFFF3C7766024561/MoNotificationUx.pdb) |
-| 7e3128...<!-- 7e31289d39b2b84b22a1639714c982d36441eec5f61053b7eeb9bda0cbe6f129 --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> | 1511.2609.16032.0 | 10.0.26100.9587 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/72E1B8DEb4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/990B8C56859DCE463EFFF3C7766024561/MoNotificationUx.pdb) |
 
 ### 10.0.22621
 

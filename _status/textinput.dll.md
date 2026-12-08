@@ -82,13 +82,6 @@
 | 61dc4e...<!-- 61dc4e1d6cf5207331cc0bc15abaef101018b7852af4f5b616154ef2b51ad667 --> | 2026-11-20 | b9f10e04...<!-- b9f10e04-388a-4841-8524-e65fa8789060 --> | 2609.15001.0.0 | 10.0.29712.1000 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6AA9D72Ca71000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/F08724D2B64740C4B5F0BAE0459838B31/TextInput.pdb) |
 | 2d2265...<!-- 2d2265ece8d6fef79ca34e1b61e5674dcb755f4463ec730f7c483f5876d27a43 --> | 2026-11-20 | b9f10e04...<!-- b9f10e04-388a-4841-8524-e65fa8789060 --> | 2609.15001.0.0 | 10.0.29712.1000 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6AA9D6A5a71000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/5D2A477B81444F3E8DFB742D1144A8441/TextInput.pdb) |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| c0eed4...<!-- c0eed428e0d4a8b2941b81bbeeef03207351c5aacd80a4cb45ccf32228d6e5c4 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 2608.7000.100.0 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6A976E92a6d000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/A1251EBE6DD942DB86701B9C9764D4631/TextInput.pdb) |
-| 110369...<!-- 110369570b2cab57a998a1ab47799c495091ded59c5663194c4d275485aad966 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 2608.7000.100.0 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6A976F42a6d000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/38CD0A9002454980B17ABEDB903C8BAB1/TextInput.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |

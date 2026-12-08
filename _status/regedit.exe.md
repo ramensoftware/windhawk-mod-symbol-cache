@@ -109,12 +109,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 0698f6...<!-- 0698f67d1c507e4756ee77a0161ee4cbce78111e657eb79629a869b9817dc014 --> | 2026-10-23 | 9775f6a3...<!-- 9775f6a3-8aa9-43c2-a875-e0fed7c1e81c --> | 10.0.29695.1001 | 10.0.29695.1001 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/8D601EE6cd000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/E722772C9D54DA1293B99312FF4CAB2B1/regedit.pdb) |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| e69348...<!-- e69348ac1c82b18219be90eca5435cc0b575da4f6a39f78678ef24adb37d489e --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/C4ABE3CEcd000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/C625613753D32703A237DC7A85A68A571/regedit.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -150,7 +144,6 @@
 | 8404ae...<!-- 8404ae46d0a4b871d133189bcbcd95d2be36a80dd84ae643c0c799a849e61681 --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> | 10.0.26100.9739 | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/D0C483B8cf000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/F191AB427D01EDFA5B8F6C5E12C1DA241/regedit.pdb) |
 | aa181c...<!-- aa181c863d04de8fe133361f3f842b11230bedff6b1e84d475e0d40fc748c91c --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 10.0.26100.9596 | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/C8BB4073cf000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/182C9BDF6E9EE9732D8FFD580A347C5B1/regedit.pdb) |
 | 882dbd...<!-- 882dbd648a476d8b61616279f5e9adbe04544f25097068ac6e4d4c402b790b48 --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> | 10.0.26100.9807 | 10.0.26100.9807 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/5FF40B1Dcf000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/6BF23F4DDAA5954082C700619C2782F11/regedit.pdb) |
-| c859ef...<!-- c859efd873bf2f9df9cae6aa751baf0fc726d077ecda6de2cb850598c2829fe2 --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> | 10.0.26100.9492 | 10.0.26100.9492 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/18171E64cf000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/E915C4B8C7DF0B7006CF858A43EFD49F1/regedit.pdb) |
 
 ### 10.0.22621
 

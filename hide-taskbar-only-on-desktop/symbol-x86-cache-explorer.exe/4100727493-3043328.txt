@@ -1,1 +1,0 @@
-1#4100727493#3043328#private: int __cdecl CTray::RecomputeWorkArea(struct HMONITOR__ *,struct tagRECT *)##public: virtual void __cdecl CTray::RecomputeAllWorkareas(void)##struct CTrayStatic c_trayStatic#2222216

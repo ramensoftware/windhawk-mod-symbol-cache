@@ -113,12 +113,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | d37060...<!-- d37060ee568c76db4fb5fb51e70efd29cea338fcfbeb738724912b200a61dadd --> | 2026-10-23 | 9775f6a3...<!-- 9775f6a3-8aa9-43c2-a875-e0fed7c1e81c --> | 10.0.29695.1001 | 10.0.29695.1001 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/5AB5EF3276000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/DA54A8F0291C0AA96618694CD3E87FBB1/thumbcache.pdb) |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| d83b4e...<!-- d83b4ee112d530519eaf1e19dc26dba52235252d75c5ceaac1eec4161f02bb75 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/8AA353BF71000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/B28D432F5FCFAF7DB974D2483CE072871/thumbcache.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -142,7 +136,6 @@
 | d0cfa6...<!-- d0cfa6da744016718862ed486ee125bbc3e5ed3e6666715e3d5b9ba89245f5c7 --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/001B1C227b000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/DCF3DF24CFC3940A8C829924FFAED5DA1/thumbcache.pdb) |
 | 2b23ac...<!-- 2b23ac6416aaafd5cab31e549bff3984f05560dfe5882855217e913500481792 --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 | 2176cd...<!-- 2176cd480503986a8b569903f1c7a4e255d8666a3af798eb157b44df3b5baccd --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/6B83CCF27b000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/CA7234461C052282C89F17E0094EF3861/thumbcache.pdb) |
-| 7fb888...<!-- 7fb888362e5db5e1c62339c5ce41ad634bb3e6bf5b56e36c3578c8baec082320 --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/9C11A5537b000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/BBE5D22EA0B542415C3CE9AF24B368961/thumbcache.pdb) |
 
 ### 10.0.26100
 
@@ -169,7 +162,6 @@
 | 4ecb49...<!-- 4ecb49b0b69faf361f5d2461c6c78740c7fdb20ad0a8539afb9eb23c2db18c91 --> | 2026-10-23 | e40554cc...<!-- e40554cc-ac0b-4a07-b9a0-701d7893a07e --> |  | 10.0.26100.9756 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/AD90382C87000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/8FB42BF6DDA1C3AE699313F1963152FC1/thumbcache.pdb) |
 | 7f5f00...<!-- 7f5f006bfe2e1f9af98f120395ca60893935e4f7b79e40bfaf914e0e41f686db --> | 2026-10-16 | c3a9b208...<!-- c3a9b208-4ef4-47b9-a35d-c49436347474 --> |  | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/CEB97C9C7d000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/27A9FD531FE4E0D3D39AD05BC4AE5C611/thumbcache.pdb) |
 | 1a5918...<!-- 1a5918087e8d275ca0da52141802aeb896b94546161bc8e9e33b18ce00d70cbf --> | 2026-10-16 | b7cbe624...<!-- b7cbe624-ae0e-43a7-93e4-b56e624489ee --> | 10.0.26100.9616 | 10.0.26100.9616 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/4F49797F7d000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/8E76287EC9B5E074CB35870A5C41E2C01/thumbcache.pdb) |
-| a2e955...<!-- a2e955b6414727f30106790e77eac84a4e773e308f4b5be3abecfeed0ce97d8f --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> |  | 10.0.26100.9606 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/18CED7507d000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/AFF174EC608DF020D0E0B7AB8E9567461/thumbcache.pdb) |
 
 ### 10.0.22621
 

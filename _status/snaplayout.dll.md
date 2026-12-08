@@ -68,12 +68,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 1bf374...<!-- 1bf374231ea92f8511ae2de55cb48405641cb33bbc53cf24efe15877b55e910d --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 2609.8000.0.0 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6AA078F0d5000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/1564CEEFB883456FBC4191C5397C0A4F1/SnapLayout.pdb) |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 8b142d...<!-- 8b142d48d50838d64f873b6a770e603d54ebb6c0bbd6fda7d609f8efd726e38e --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 2608.8002.0.0 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6A775389d8000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/0218E04B9FE246A6B90376B64E7181941/SnapLayout.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |

@@ -110,12 +110,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | ff151a...<!-- ff151a4dae67c21e4ddd38497189554db099a70b8a4d8779e5f1af905dd3d6a0 --> | 2026-10-23 | 9775f6a3...<!-- 9775f6a3-8aa9-43c2-a875-e0fed7c1e81c --> | 10.0.29695.1001 | 10.0.29695.1001 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/5D97B72E3e000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/73E817653A28DD63186224E5B4683FC91/consent.pdb) |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| e5c6cb...<!-- e5c6cbb04ba451a7100d1175e451cfaf9081d8ed586134cec003e52c54d88966 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/A1962A603e000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/BB9A24F00D62BF9DE3A181AA834DA9941/consent.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -155,8 +149,6 @@
 | 026bb0...<!-- 026bb073005fef4423e74abe62da1c234fd3abc05cbcc19dd07451b5e1c45719 --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> | 10.0.26100.9807 | 10.0.26100.9807 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/C0BAEAB03b000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/4A53F92DD40A7E518985FC79F1A0DC1C1/consent.pdb) |
 | e39746...<!-- e3974694d4c326eb642b56f7723394091217e77dba2d8d7d07ad6e8ddb5e79ba --> | 2026-10-16 | b7cbe624...<!-- b7cbe624-ae0e-43a7-93e4-b56e624489ee --> | 10.0.26100.9750 | 10.0.26100.9750 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/A7BC16FD3b000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/2B81138953D87627F6C43077D3E68B921/consent.pdb) |
 | 75c505...<!-- 75c505aee8e0ea3a5fb707b2f5e117b9a0eea9579d0554d412504cade2faed46 --> | 2026-10-16 | c3a9b208...<!-- c3a9b208-4ef4-47b9-a35d-c49436347474 --> | 10.0.26100.9739 | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/3CF829973b000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/31028F65B3ED2517EEB887DEECBAD35E1/consent.pdb) |
-| 7a201d...<!-- 7a201df63a1a4a4af531a21108434432a86114773bdd087850c7be55cc08bdee --> | 2026-10-07 | 398e3bc2...<!-- 398e3bc2-9c3f-4d87-b40b-e54a46826056 --> | 10.0.26100.9596 | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/D6E708AE3b000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/9B15C2E2553F861025334BA58D249B591/consent.pdb) |
-| a29262...<!-- a29262d315afce79efd85ebdd10c649d20a31b9a9d840634a0fba0931ab75593 --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> | 10.0.26100.9587 | 10.0.26100.9587 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/8E125A893b000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/ED2A65CBC4B42C369D23552020AA990C1/consent.pdb) |
 
 ### 10.0.22621
 

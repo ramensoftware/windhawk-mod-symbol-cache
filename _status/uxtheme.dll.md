@@ -112,12 +112,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | b7baa0...<!-- b7baa08956d9d3b39fbed958ca933953ee3ebc786ff3d0c22728e1ce7d6929bc --> | 2026-10-23 | 9775f6a3...<!-- 9775f6a3-8aa9-43c2-a875-e0fed7c1e81c --> | 10.0.29695.1001 | 10.0.29695.1001 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/2F2F1031a6000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/B14A2CECF47D579BD2C6CF02313A80C51/uxtheme.pdb) |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| c75a94...<!-- c75a94887b2476231e0e4f8f6bb909a6e05904704cabd96ec79c6c1270d3cd44 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/06325CDCa6000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/71125BC36129C0AC097B5CFF0F9FA1811/uxtheme.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -141,8 +135,6 @@
 | 78b8c3...<!-- 78b8c332d613cee0314059b32bf4c2c8c4b136ba1a0722de3f6a57e6439ea211 --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 | a37005...<!-- a370057287f9d23302e2a037652b9c2fafc05bf20f9d804bc42547189bef6824 --> | 2026-10-16 | 87eb00ac...<!-- 87eb00ac-5c24-4a60-a005-a5bbf9f58b2f --> |  | 10.0.28000.3272 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/D8DAC648a8000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/334760532152AF0D9C056F421D684EDC1/uxtheme.pdb) |
 | 8f0472...<!-- 8f047233de9d53bf2b7383bf248a21284eefb367f4ba39aa221d4ac0011df319 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/AB85E09Ba8000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/B0A963888346A23D97BA2723119E1E131/uxtheme.pdb) |
-| fee7aa...<!-- fee7aaa4b18560324fef5035b34df8dafc7a515e8581dcf8f56a879b62b3b151 --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/EE3038CEa4000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/CDF6165598615E8D84AFE14453E1A9611/uxtheme.pdb) |
-| 9a272e...<!-- 9a272ebede0497765360ad05e4fe8fd53e7fc0b079cbf9650fc9d9ef87e84a53 --> | 2026-10-07 | 67693fb6...<!-- 67693fb6-2c1e-4edd-ac91-4b4997d13f6f --> |  | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/B394E2FCa4000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/13A6CB11F6D9214382EB80A42941BA601/uxtheme.pdb) |
 
 ### 10.0.26100
 
@@ -170,9 +162,6 @@
 | 36d08b...<!-- 36d08bd9e852476a919c2928ceca547a56fa83e8cb8230088630df0d70f1eafe --> | 2026-10-23 | e40554cc...<!-- e40554cc-ac0b-4a07-b9a0-701d7893a07e --> |  | 10.0.26100.9756 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/ACC1F87Caa000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/F87F700DA683EE819B847FFD65EFFC3F1/uxtheme.pdb) |
 | cd66db...<!-- cd66dbcda6b637232feee3ff55a1ddad72b134fe80fda9a628b48628bf4f0eb1 --> | 2026-10-16 | b7cbe624...<!-- b7cbe624-ae0e-43a7-93e4-b56e624489ee --> | 10.0.26100.9750 | 10.0.26100.9750 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/66429232aa000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/4F57A7ED1BAEA78432386DAD801397EE1/uxtheme.pdb) |
 | 10d8c5...<!-- 10d8c50c0ee7eb42410699d1d5ef570d9679e98f6b7b6002473a8efe309fd9a7 --> | 2026-10-16 | c3a9b208...<!-- c3a9b208-4ef4-47b9-a35d-c49436347474 --> |  | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/FDD513EAaa000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/9FB41F031F556735E7825E8D631DBFE71/uxtheme.pdb) |
-| ca49a8...<!-- ca49a893d846f311382314d314d6f1fd9594cce8a4f81584dee2e9a94ee2d318 --> | 2026-10-07 | 398e3bc2...<!-- 398e3bc2-9c3f-4d87-b40b-e54a46826056 --> | 10.0.26100.9616 | 10.0.26100.9616 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/0AF11DCFaa000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/37501B8CF406C3C214DB93ED19D58EC61/uxtheme.pdb) |
-| 73056a...<!-- 73056a720f8afc2bcb9be2b05f1a70f6a8b3d012b9440035618eb7bd3c03120a --> | 2026-10-07 | 398e3bc2...<!-- 398e3bc2-9c3f-4d87-b40b-e54a46826056 --> | 10.0.26100.9596 | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/28FB70D7aa000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/9D9DC6531BF91572D2BBC8622CAFE3E91/uxtheme.pdb) |
-| 53dc40...<!-- 53dc40b47af656d1dc673d2878d497090257df4904183c99bcb8a663cfec6f06 --> | 2026-10-07 | 02efa92f...<!-- 02efa92f-f60e-42c2-b154-9eefbab96752 --> |  | 10.0.26100.9587 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/105D730Eaa000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/0EB50C89447DFAF80E5CD07E008E90FE1/uxtheme.pdb) |
 
 ### 10.0.22621
 

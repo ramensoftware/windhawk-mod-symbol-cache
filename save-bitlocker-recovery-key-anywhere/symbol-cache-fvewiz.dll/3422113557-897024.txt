@@ -1,0 +1,1 @@
+1#3422113557#897024#public: long __cdecl CFveuipManagerWizardData::ValidateRecoveryPasswordPath(unsigned short const *,struct HWND__ *,bool *)#298324#public: long __cdecl CFveuipManagerWizardData::SaveToUSBDialog(struct HWND__ *)#294504#public: long __cdecl CFveuipManagerWizardData::IsNonBitLockerVolume(unsigned short const *)#274032

@@ -74,12 +74,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 2db150...<!-- 2db150e7c80a43b85bdfe44acb1b6928824b3f5a0025ba438b59604924d3e9d1 --> | 2026-10-23 | 9775f6a3...<!-- 9775f6a3-8aa9-43c2-a875-e0fed7c1e81c --> | 2608.25008.200.6000 | 10.0.29695.1001 | [🟢](https://msdl.microsoft.com/download/symbols/searchux.ui.dll/6AA059E9c01000/searchux.ui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SearchUx.UI.pdb/08571BE5F3574107BCCFDE8AE031E8A81/SearchUx.UI.pdb) |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 2a8b5d...<!-- 2a8b5d52f9c04db3e8c5af677be4a162f7c4007a1ac7f4bf7cc2420e5e848dda --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 2608.8006.0.6000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/searchux.ui.dll/6A77AC4Bc01000/searchux.ui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SearchUx.UI.pdb/1E0E0850BA674CB3ADBCF16EAE5DC5B91/SearchUx.UI.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |

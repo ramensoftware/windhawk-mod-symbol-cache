@@ -80,12 +80,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | ff715c...<!-- ff715cef1e24194694b8c62913549abc5e2423125bacdd9da3c01baa5ad89da3 --> | 2026-10-23 | 9775f6a3...<!-- 9775f6a3-8aa9-43c2-a875-e0fed7c1e81c --> | 10.0.29695.1001 | 10.0.29695.1001 | [❓](https://msdl.microsoft.com/download/symbols/dinput8.dll/98CE61C746000/dinput8.dll) | ❓ |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| cd0699...<!-- cd06992701eb1c732462b6e9fb3a090d1b75958fdc6af0f1e5bed87f1b3c952c --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 10.0.29683.1000 | 10.0.29683.1000 | [❓](https://msdl.microsoft.com/download/symbols/dinput8.dll/9BECA31E46000/dinput8.dll) | ❓ |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |

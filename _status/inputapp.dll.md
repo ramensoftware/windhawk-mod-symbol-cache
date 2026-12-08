@@ -82,13 +82,6 @@
 | 92565e...<!-- 92565eab39ecad1bf88c968c2a81b042444e8874a1833ea645dd3d7b4117fcb7 --> | 2026-11-20 | b9f10e04...<!-- b9f10e04-388a-4841-8524-e65fa8789060 --> | 2609.15001.0.0 | 10.0.29712.1000 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6AA9D79E154000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/84E93EA1AFBB40AEB3AD1DBD5534F9A81/InputApp.pdb) |
 | 259327...<!-- 2593271a891582af4e07dd73225ad35dc99b03dc97f0448953b0f2a860b6c656 --> | 2026-11-20 | b9f10e04...<!-- b9f10e04-388a-4841-8524-e65fa8789060 --> | 2609.15001.0.0 | 10.0.29712.1000 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6AA9D718154000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/54FE2EE38CAF4A519C2CBC62F6457E6D1/InputApp.pdb) |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 7147fe...<!-- 7147fe1b93abc815011a8aaf293282510960fdd93a0f652db7364a4797047e19 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 2608.7000.100.0 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6A976FF3153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/DB12B6DA07A145E4BFA0A2950CB8A7221/InputApp.pdb) |
-| 18952f...<!-- 18952f01f482653b30ba003d6dde064be22c93d931742f81c2603d1dd7a02c92 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 2608.7000.100.0 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6A976F8B153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/B18C6429A6D74382B3B9FD5B666F84F51/InputApp.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |

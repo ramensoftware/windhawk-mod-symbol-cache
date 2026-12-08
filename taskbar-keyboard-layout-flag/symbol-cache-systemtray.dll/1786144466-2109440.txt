@@ -1,1 +1,0 @@
-1#1786144466#2109440#public: __cdecl winrt::SystemTray::implementation::IconView::IconView(void)#240128#public: void __cdecl winrt::SystemTray::implementation::IconView::UpdateIcon(void)##public: void __cdecl winrt::SystemTray::implementation::IconView::OnPointerEntered(struct winrt::Windows::UI::Xaml::Input::PointerRoutedEventArgs const &)#

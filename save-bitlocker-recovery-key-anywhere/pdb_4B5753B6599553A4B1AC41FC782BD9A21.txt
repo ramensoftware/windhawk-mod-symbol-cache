@@ -1,0 +1,1 @@
+1#fvewiz.dll#arm64_579916761_884736#public: long __cdecl CFveuipManagerWizardData::ValidateRecoveryPasswordPath(unsigned short const *,struct HWND__ *,bool *)#297752#public: long __cdecl CFveuipManagerWizardData::SaveToUSBDialog(struct HWND__ *)#293568#public: long __cdecl CFveuipManagerWizardData::IsNonBitLockerVolume(unsigned short const *)#276520

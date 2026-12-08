@@ -80,12 +80,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 8705ec...<!-- 8705ec391550889222f07c434c71007a18d13baffbcdc8adda28c774fca81094 --> | 2026-10-23 | 9775f6a3...<!-- 9775f6a3-8aa9-43c2-a875-e0fed7c1e81c --> | 2608.26001.100.6000 | 10.0.29695.1001 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.view.dll/6A911933998000/taskbar.view.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.View.pdb/87BE3FA553F9428CAED26F82D4BCB0211/Taskbar.View.pdb) |
 
-### 10.0.29683
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 4ca02c...<!-- 4ca02cf99fc9fad5ce6cfc87347cbefe173321a573917eb85f6210d4ba70c1d0 --> | 2026-10-07 | 2fab9ee5...<!-- 2fab9ee5-66d1-4532-8592-f48a223edf69 --> | 2608.8002.0.6000 | 10.0.29683.1000 | [🟢](https://msdl.microsoft.com/download/symbols/taskbar.view.dll/6A775526994000/taskbar.view.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Taskbar.View.pdb/1AA6F171FD5346299D07F3D02FC223EE1/Taskbar.View.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |

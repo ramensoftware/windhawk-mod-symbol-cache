@@ -1,1 +1,0 @@
-1#3251237774#1474560#struct HWND__ * __stdcall DirectUI::GetHwndFromElement(class DirectUI::Element *)#981593
