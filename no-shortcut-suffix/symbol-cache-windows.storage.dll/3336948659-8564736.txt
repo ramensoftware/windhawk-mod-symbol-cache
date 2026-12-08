@@ -1,0 +1,1 @@
+1#3336948659#8564736#void __cdecl _BuildLinkName(unsigned short *,unsigned int,unsigned short const *,unsigned short const *,int)#2315084#void __cdecl LoadNameTemplate(enum TEMPLATE_TYPE,unsigned short *,unsigned long)#2150288#int __cdecl _GetNewLinkInfo(unsigned short const *,unsigned short const *,unsigned short const *,unsigned short *,unsigned int,int *,unsigned int)#2313820
