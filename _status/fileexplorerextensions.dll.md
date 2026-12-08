@@ -54,12 +54,6 @@
 
 ## x64 (insider preview builds)
 
-### 10.0.29716
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 1e1487...<!-- 1e14878e0ea6a3d17798ad786b94b492b5f59303ff574aeb5a8da554c6b2e6c7 --> | 2026-12-04 | fdca7fca...<!-- fdca7fca-92d0-46e8-a865-9cbff1777c5e --> | 2610.3001.0.0 | 10.0.29716.1001 | [🟢](https://msdl.microsoft.com/download/symbols/fileexplorerextensions.dll/6AC06C8A744000/fileexplorerextensions.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FileExplorerExtensions.pdb/70FCAC3459AA4C41AFD65D2A6D80F7FB1/FileExplorerExtensions.pdb) |
-
 ### 10.0.29712
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -70,8 +64,9 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 56ea35...<!-- 56ea3582272c3600773f79c82d37f3695ffb78a8e607c23b06306f192ded83b4 --> | 2026-12-04 | f83f95b6...<!-- f83f95b6-3f92-47c1-b9ef-ca12e925adc0 --> | 2125.23804.10.0 | 10.0.28000.7 | [🟢](https://msdl.microsoft.com/download/symbols/fileexplorerextensions.dll/68B1EF674ff000/fileexplorerextensions.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FileExplorerExtensions.pdb/35A4E30F5B494D52B6A63F005B23A6BD1/FileExplorerExtensions.pdb) |
-| 312938...<!-- 312938bd5b24835e94fcb4821caea74e46a8592c46c852a47efd4a61f96c6997 --> | 2026-12-04 | f83f95b6...<!-- f83f95b6-3f92-47c1-b9ef-ca12e925adc0 --> | 2125.23804.10.0 | 10.0.28000.7 | [🟢](https://msdl.microsoft.com/download/symbols/fileexplorerextensions.dll/68B1EDF04fc000/fileexplorerextensions.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FileExplorerExtensions.pdb/033F2B1C36F64FB3916E1217847C8BA81/FileExplorerExtensions.pdb) |
+| 1e1487...<!-- 1e14878e0ea6a3d17798ad786b94b492b5f59303ff574aeb5a8da554c6b2e6c7 --> | 2026-12-08 | 6a2c90b2...<!-- 6a2c90b2-3677-4dac-92bb-6460a9871eef --> | 2610.3001.0.0 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/fileexplorerextensions.dll/6AC06C8A744000/fileexplorerextensions.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FileExplorerExtensions.pdb/70FCAC3459AA4C41AFD65D2A6D80F7FB1/FileExplorerExtensions.pdb) |
+| 56ea35...<!-- 56ea3582272c3600773f79c82d37f3695ffb78a8e607c23b06306f192ded83b4 --> | 2026-12-08 | 6a2c90b2...<!-- 6a2c90b2-3677-4dac-92bb-6460a9871eef --> | 2125.23804.10.0 | 10.0.28000.1 | [🟢](https://msdl.microsoft.com/download/symbols/fileexplorerextensions.dll/68B1EF674ff000/fileexplorerextensions.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FileExplorerExtensions.pdb/35A4E30F5B494D52B6A63F005B23A6BD1/FileExplorerExtensions.pdb) |
+| 312938...<!-- 312938bd5b24835e94fcb4821caea74e46a8592c46c852a47efd4a61f96c6997 --> | 2026-12-08 | 6a2c90b2...<!-- 6a2c90b2-3677-4dac-92bb-6460a9871eef --> | 2125.23804.10.0 | 10.0.28000.1 | [🟢](https://msdl.microsoft.com/download/symbols/fileexplorerextensions.dll/68B1EDF04fc000/fileexplorerextensions.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FileExplorerExtensions.pdb/033F2B1C36F64FB3916E1217847C8BA81/FileExplorerExtensions.pdb) |
 | a62e82...<!-- a62e828ae467173bdb7774ca77fad76c27c9aae3398f280071e1696840c746b9 --> | 2026-11-20 | 89851b08...<!-- 89851b08-f15d-4997-bfc9-15f74b2d6dcc --> | 2610.12003.0.0 | 10.0.28000.3562 | [🟢](https://msdl.microsoft.com/download/symbols/fileexplorerextensions.dll/6ACD86E6783000/fileexplorerextensions.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FileExplorerExtensions.pdb/8F0AB4C9B3484092A5DB99EF9B5BB2791/FileExplorerExtensions.pdb) |
 | e6d041...<!-- e6d041497da5c341a678d14c2df6978ae7cd99d30baac55b3ba58d47959e8209 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 2609.8000.0.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/fileexplorerextensions.dll/6AA0939C63c000/fileexplorerextensions.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FileExplorerExtensions.pdb/08B80F96BB9C49BEBAB4C253F17FD5CB1/FileExplorerExtensions.pdb) |
 | c00b18...<!-- c00b189ad25273673bd5589f6794e70e50be416a02e0ec1d2a0718d31793aa12 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 2609.8000.0.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/fileexplorerextensions.dll/6AA08DB463c000/fileexplorerextensions.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FileExplorerExtensions.pdb/7426DFCDE8C3422D91EBCBF6B9554AFF1/FileExplorerExtensions.pdb) |

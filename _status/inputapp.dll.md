@@ -68,13 +68,6 @@
 
 ## x64 (insider preview builds)
 
-### 10.0.29716
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| de0145...<!-- de01458db23280edbd72947f82bbeb27895398c65661d6db23d41b05743f1e45 --> | 2026-12-04 | fdca7fca...<!-- fdca7fca-92d0-46e8-a865-9cbff1777c5e --> | 2609.28000.0.0 | 10.0.29716.1001 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6ABABCAC153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/E7ADFA875B3449CC8AB5A8140B32AF911/InputApp.pdb) |
-| 373703...<!-- 373703eacad29567d4902b5ce94d3327ec10fdb5d283845d49a1878ab92583ff --> | 2026-12-04 | fdca7fca...<!-- fdca7fca-92d0-46e8-a865-9cbff1777c5e --> | 2609.28000.0.0 | 10.0.29716.1001 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6ABABFDA153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/587B9911D1E240BA81D1300E4642F5EA1/InputApp.pdb) |
-
 ### 10.0.29712
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -86,9 +79,11 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| de0145...<!-- de01458db23280edbd72947f82bbeb27895398c65661d6db23d41b05743f1e45 --> | 2026-12-08 | 6a2c90b2...<!-- 6a2c90b2-3677-4dac-92bb-6460a9871eef --> | 2609.28000.0.0 | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6ABABCAC153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/E7ADFA875B3449CC8AB5A8140B32AF911/InputApp.pdb) |
+| 373703...<!-- 373703eacad29567d4902b5ce94d3327ec10fdb5d283845d49a1878ab92583ff --> | 2026-12-08 | 6a2c90b2...<!-- 6a2c90b2-3677-4dac-92bb-6460a9871eef --> | 2609.28000.0.0 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6ABABFDA153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/587B9911D1E240BA81D1300E4642F5EA1/InputApp.pdb) |
+| a69e8c...<!-- a69e8c950771246f793354772dad1389a193366830e72bb3cdc10bed1795c5cc --> | 2026-12-08 | 6a2c90b2...<!-- 6a2c90b2-3677-4dac-92bb-6460a9871eef --> | 2125.23400.0.0 | 10.0.28000.1 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/68A8C9C616d000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/25BBDA77D25D40B685F259555045E06F1/InputApp.pdb) |
+| 3643d6...<!-- 3643d6e2e9bab2af92c15461bc94f51300904035bbb868cbad70cf2b9018055d --> | 2026-12-08 | 6a2c90b2...<!-- 6a2c90b2-3677-4dac-92bb-6460a9871eef --> | 2125.23400.0.0 | 10.0.28000.1 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/68A8CA3216d000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/8B2486132CFB403A860651A188A347AD1/InputApp.pdb) |
 | 3aac09...<!-- 3aac097fc7b1a4cbee36c5d173143a2dcd5d3137b2a02633a13f44dbd7dca766 --> | 2026-12-04 | f83f95b6...<!-- f83f95b6-3f92-47c1-b9ef-ca12e925adc0 --> | 2610.5000.0.0 | 10.0.28000.3711 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6AC31BBB153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/481C91AE8277402B9742210364694A351/InputApp.pdb) |
-| a69e8c...<!-- a69e8c950771246f793354772dad1389a193366830e72bb3cdc10bed1795c5cc --> | 2026-12-04 | f83f95b6...<!-- f83f95b6-3f92-47c1-b9ef-ca12e925adc0 --> | 2125.23400.0.0 | 10.0.28000.7 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/68A8C9C616d000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/25BBDA77D25D40B685F259555045E06F1/InputApp.pdb) |
-| 3643d6...<!-- 3643d6e2e9bab2af92c15461bc94f51300904035bbb868cbad70cf2b9018055d --> | 2026-12-04 | f83f95b6...<!-- f83f95b6-3f92-47c1-b9ef-ca12e925adc0 --> | 2125.23400.0.0 | 10.0.28000.7 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/68A8CA3216d000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/8B2486132CFB403A860651A188A347AD1/InputApp.pdb) |
 | f86f59...<!-- f86f59ab43070e712505444bf7b59b411289ebfa586e5d245cd5c04203f0c598 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 2609.3001.0.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6A99F806153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/D938F6B1404747BBBD0BF95FAFE613581/InputApp.pdb) |
 | 3312d7...<!-- 3312d70217b54608ee61cd26feb3befbe4eaf9f0073b97c8fb1874395c1ff0ea --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 2609.3001.0.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6A99F491153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/98BE77F2C9E6468CA3228159CE0428001/InputApp.pdb) |
 | d33dfb...<!-- d33dfb67c52a0af70fcc8bf37ce54c98ed7f6a8a751e7a361eced569ee478d1e --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 2607.27000.0.0 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6A67826F153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/97382E2898574854BA4E54B4B748AE5A1/InputApp.pdb) |
