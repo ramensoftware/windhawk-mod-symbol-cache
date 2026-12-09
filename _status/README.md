@@ -14,6 +14,7 @@
 | [controlcenter.dll](controlcenter.dll.md) |
 | [d2d1.dll](d2d1.dll.md) |
 | [desktopswitcherdatamodel.dll](desktopswitcherdatamodel.dll.md) |
+| [devicesflowui.dll](devicesflowui.dll.md) |
 | [dinput8.dll](dinput8.dll.md) |
 | [dispbroker.desktop.dll](dispbroker.desktop.dll.md) |
 | [dui70.dll](dui70.dll.md) |
@@ -44,6 +45,7 @@
 | [securityhealthsso.dll](securityhealthsso.dll.md) |
 | [securityhealthssoudk.dll](securityhealthssoudk.dll.md) |
 | [securityhealthsystray.exe](securityhealthsystray.exe.md) |
+| [settingshandlers_devices.dll](settingshandlers_devices.dll.md) |
 | [shell32.dll](shell32.dll.md) |
 | [shlwapi.dll](shlwapi.dll.md) |
 | [snaplayout.dll](snaplayout.dll.md) |

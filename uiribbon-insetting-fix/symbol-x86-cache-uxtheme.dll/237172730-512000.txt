@@ -1,0 +1,1 @@
+1#237172730#512000#int __stdcall _GetNcBtnMetrics(struct _NCWNDMET *,struct _NCTHEMEMET const *,struct HICON__ *,int)#196240#_ClassicGetSystemMetrics@4#178160
