@@ -172,8 +172,8 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 3ee0eb...<!-- 3ee0ebfd243a327b4f7581f660679d3f30524cf451fbfeead8a222d12a4d23c5 --> | 2026-12-08 | 43f6843a...<!-- 43f6843a-47f1-4eb9-9f83-e667b975d395 --> | 10.0.19041.7291 | 10.0.19041.7291 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/5C652EB8cf000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/DBA9CEC5589435949466D9D28CC6912C1/FveWiz.pdb) |
-| f6ddad...<!-- f6ddad58e65360b5a272097d0822969a0c87b08915ff5b2a8c21ac579f988848 --> | 2026-12-08 | 43f6843a...<!-- 43f6843a-47f1-4eb9-9f83-e667b975d395 --> | 10.0.19041.1 | 10.0.19041.1 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/B6326D1Acc000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/BA2A6E1DFA2B641EC142542A76CB18E71/FveWiz.pdb) |
+| 3ee0eb...<!-- 3ee0ebfd243a327b4f7581f660679d3f30524cf451fbfeead8a222d12a4d23c5 --> | 2026-12-09 | f3793716...<!-- f3793716-8584-440d-9304-64ee1e643da5 --> | 10.0.19041.7291 | 10.0.19041.7291 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/5C652EB8cf000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/DBA9CEC5589435949466D9D28CC6912C1/FveWiz.pdb) |
+| f6ddad...<!-- f6ddad58e65360b5a272097d0822969a0c87b08915ff5b2a8c21ac579f988848 --> | 2026-12-09 | f3793716...<!-- f3793716-8584-440d-9304-64ee1e643da5 --> | 10.0.19041.1 | 10.0.19041.1 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/B6326D1Acc000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/BA2A6E1DFA2B641EC142542A76CB18E71/FveWiz.pdb) |
 
 ### 10.0.17763
 

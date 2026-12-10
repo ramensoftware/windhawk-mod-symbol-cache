@@ -25,7 +25,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| ac8719...<!-- ac87199aef08ac8eb6e4103fbef459390a0b0b736579fa5be728bcb2b5d2e3ae --> | 2026-11-13 | KB5136483 |  | 10.0.22621.7711 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/8FEA4E4C118000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/61DE70A3642B7667110AE831C449EBB81/rpcrt4.pdb) |
+| ac8719...<!-- ac87199aef08ac8eb6e4103fbef459390a0b0b736579fa5be728bcb2b5d2e3ae --> | 2026-11-13 | KB5136483 | 10.0.22621.7711 | 10.0.22621.7711 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/8FEA4E4C118000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/61DE70A3642B7667110AE831C449EBB81/rpcrt4.pdb) |
 | d435b7...<!-- d435b7eeb2375d07c2c7dbb6a61ae8079aa5f61e12c0b521fdd9054d29803a03 --> | 2026-10-26 | KB5134130 | 10.0.22621.7649 | 10.0.22621.7649 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/DF1AB2E5118000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/DDFD088166D22CE47BC8650B3180B7761/rpcrt4.pdb) |
 
 ### 10.0.19041
@@ -59,7 +59,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| e19156...<!-- e1915618aad3f8c58d7f56716934fa0e8f9fc44c409ead0f6b337b81b1e63f41 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/6B281A7B30C94B7DB4D7EE72FCE43CC31/rpcrt4.pdb) |
+| e19156...<!-- e1915618aad3f8c58d7f56716934fa0e8f9fc44c409ead0f6b337b81b1e63f41 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/E73A9503212000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/6B281A7B30C94B7DB4D7EE72FCE43CC31/rpcrt4.pdb) |
 | 376643...<!-- 376643d74c5bfbb2f9b486c712dd34fb1dce596c358187de08531159e3ebd8d4 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/BEB29882211000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/90564026964319B8778D120A35AB34011/rpcrt4.pdb) |
 | cacbf6...<!-- cacbf674baa203b00230fa161437f0d9eee3b00558815bf818853b6c798318bf --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/E34F2642B5A27C8C88B4B0A4A6BB0BFC1/rpcrt4.pdb) |
 | ff5c1c...<!-- ff5c1c3bc5ecc69fc22ab1b8d817dcc7c1730d20eb0b847d16aa81ac44ccc8f6 --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/E71E5B11210000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/D6DA583AE2C626CB864846F2ABAD1DFD1/rpcrt4.pdb) |
@@ -69,7 +69,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| f737fb...<!-- f737fb62488c2f29c7561a0d64be2d7e8deabdfdaa6995b793f123312e8152ee --> | 2026-12-08 | KB5135566 |  | 10.0.26100.10248 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/F23EC64BFCD427B768EEE86AD4832B161/rpcrt4.pdb) |
+| f737fb...<!-- f737fb62488c2f29c7561a0d64be2d7e8deabdfdaa6995b793f123312e8152ee --> | 2026-12-08 | KB5135566 |  | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/3A7CC61C204000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/F23EC64BFCD427B768EEE86AD4832B161/rpcrt4.pdb) |
 | 48b35b...<!-- 48b35b309ee98d88a7100e0d6a99baea9a9798794fa78b819a25af9eb6d69e91 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/A6CD2745204000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/06E367B3DE41140808A8C9E8E01666261/rpcrt4.pdb) |
 | e5309d...<!-- e5309dd573924320098acbb53703df2f00d9fef1112fb23d69a504b03dff812a --> | 2026-11-10 | KB5132061 | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/E6A3B491204000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/8BFEF6E7EEAC9044C1AE0D23CA243F2B1/rpcrt4.pdb) |
 | 7e8b83...<!-- 7e8b8328e82566afde5429211501985d0483d1f66d481173e7674c871525d6a9 --> | 2026-10-28 | KB5127936 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/8A1173F3204000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/B6CDEC646AF56897E6B702C7BC22F95E1/rpcrt4.pdb) |
@@ -86,7 +86,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 5120a0...<!-- 5120a01a5e641adf80b83edfe34797d3737cdc77f69242ab1821d5de4d3dbd08 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7940 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/76AF90AA0D78431E7F16EC22B2DB9FE81/rpcrt4.pdb) |
+| 5120a0...<!-- 5120a01a5e641adf80b83edfe34797d3737cdc77f69242ab1821d5de4d3dbd08 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/3A5DB08A125000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/76AF90AA0D78431E7F16EC22B2DB9FE81/rpcrt4.pdb) |
 | f33a6d...<!-- f33a6d18a36b6faaedf31b8db3b4adde5685dee904dd1d23de232c0f49cca8a8 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/E051A8D1125000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/2DDF14A08414F44C66A8C10AAE6338BE1/rpcrt4.pdb) |
 | a9bc57...<!-- a9bc57000574c5faff83087da44c2aa5a49ba700b3b2a00ac8669f197758ef14 --> | 2026-10-26 | KB5134125 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/1E894272125000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/54D0ADC92BFC6F7CC72617EB554FFC4B1/rpcrt4.pdb) |
 | 975e86...<!-- 975e867147c280f98c9cc198fc6d60b59a37e407e09dba5771c3f4d55d2b6ddc --> | 2026-10-13 | KB5126657 |  | 10.0.19041.7802 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/72FC85EFC657B5A0BD538A4D6D78EC671/rpcrt4.pdb) |
@@ -212,8 +212,8 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 7d09a9...<!-- 7d09a9515a830fc9412f60c430668b74d6c57f67c50c57c663f5a86bf747ecfe --> | 2026-12-08 | 43f6843a...<!-- 43f6843a-47f1-4eb9-9f83-e667b975d395 --> |  | 10.0.19041.7940 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/D6A753A390BF8E20BA08318F766008D11/rpcrt4.pdb) |
-| 084c53...<!-- 084c538d330db25678cb47f90d6300d7e0de3dc37ccb8777e358da02a1c61f52 --> | 2026-12-08 | 43f6843a...<!-- 43f6843a-47f1-4eb9-9f83-e667b975d395 --> | 10.0.19041.1 | 10.0.19041.1 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/95FB1254123000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/4D4E491AB018CC3A02F74B4940E3BB721/rpcrt4.pdb) |
+| 7d09a9...<!-- 7d09a9515a830fc9412f60c430668b74d6c57f67c50c57c663f5a86bf747ecfe --> | 2026-12-09 | f3793716...<!-- f3793716-8584-440d-9304-64ee1e643da5 --> |  | 10.0.19041.7940 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/D6A753A390BF8E20BA08318F766008D11/rpcrt4.pdb) |
+| 084c53...<!-- 084c538d330db25678cb47f90d6300d7e0de3dc37ccb8777e358da02a1c61f52 --> | 2026-12-09 | f3793716...<!-- f3793716-8584-440d-9304-64ee1e643da5 --> | 10.0.19041.1 | 10.0.19041.1 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/95FB1254123000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/4D4E491AB018CC3A02F74B4940E3BB721/rpcrt4.pdb) |
 | 029785...<!-- 0297858fc3e9a76c48f5f3b5e6d8a287443ac1f01d3d491a2d29001a0d529540 --> | 2026-11-23 | 3e1c83f7...<!-- 3e1c83f7-22f1-4abc-85d9-97d6ffd8d017 --> | 10.0.19041.7844 | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/2B88C0DC126000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/4866BAE8FB38A550B6D91664D5EEC8A21/rpcrt4.pdb) |
 | 643665...<!-- 6436656d36dd076b0e339999dd323b0308437eb9e1e744bb89a2cbb0aedeccd5 --> | 2026-10-26 | d397976e...<!-- d397976e-a38d-48a5-b3a0-7e6a0b3c2b27 --> | 10.0.19041.7811 | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/3D9E8ACC126000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/D91F868B61EDA847D4EFEB6A427FA5F31/rpcrt4.pdb) |
 | 9421e5...<!-- 9421e58a2d271f0e0b8c71b45fcb4fa19b922f192a0a3dda125653bc21407334 --> | 2026-10-26 | d397976e...<!-- d397976e-a38d-48a5-b3a0-7e6a0b3c2b27 --> |  | 10.0.19041.7801 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/3D9E8ACC126000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/D91F868B61EDA847D4EFEB6A427FA5F31/rpcrt4.pdb) |

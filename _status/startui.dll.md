@@ -6,7 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 751e48...<!-- 751e48ef176d2710cd0997f905c9c1b360d3b63937c4677b4453cfe80fc045f0 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/startui.dll/0E42E78C820000/startui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/AD761F65896AF85C3D0B711F8767AC001/StartUI.pdb) |
+| 751e48...<!-- 751e48ef176d2710cd0997f905c9c1b360d3b63937c4677b4453cfe80fc045f0 --> | 2026-12-08 | KB5134642 | 10.0.19041.7940 | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/startui.dll/0E42E78C820000/startui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/AD761F65896AF85C3D0B711F8767AC001/StartUI.pdb) |
 | b32759...<!-- b3275907f2c28e48b9cd197d1fd3096dc11425a13829db6a301c392d7ed4ec50 --> | 2026-11-13 | KB5136493 | 10.0.19041.7844 | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/startui.dll/49131DBB820000/startui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/D3AF28D9C1D4C77FB1E2F642DE76F5CC1/StartUI.pdb) |
 | bac618...<!-- bac618c9eee99fba7d1de36a8ab60f3215a68716c713cd9f8f4b1896060b8136 --> | 2026-10-26 | KB5134125 | 10.0.19041.7802 | 10.0.19041.7802 | [🟢](https://msdl.microsoft.com/download/symbols/startui.dll/39475076820000/startui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/5B8A374C433E6412F6A07837648D4D9F1/StartUI.pdb) |
 
@@ -29,7 +29,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 9b3337...<!-- 9b3337843fda8ee5412589e695ab4affc3250322f90c090ed99027d73fbe3425 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7940 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/26A99B7DBDB713C2592EF74A80E7A3301/StartUI.pdb) |
+| 9b3337...<!-- 9b3337843fda8ee5412589e695ab4affc3250322f90c090ed99027d73fbe3425 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/startui.dll/2E3305DCb86000/startui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/26A99B7DBDB713C2592EF74A80E7A3301/StartUI.pdb) |
 | 47f32c...<!-- 47f32c7babd60f786accee755475d9eae2691e7af64daf64ee04a9ccbe07bb48 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/startui.dll/4D1E314Cb86000/startui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/2A138ECCC87F67153E23C3B59CF3B7981/StartUI.pdb) |
 | 99d053...<!-- 99d053c684e3bb4cf2c96dc1c4222498bcc91a23297570996ac4c9b901be8ae8 --> | 2026-10-26 | KB5134125 |  | 10.0.19041.7802 | [🟢](https://msdl.microsoft.com/download/symbols/startui.dll/674DC675b86000/startui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/DDAB8BD5301258925192E6CCD3392D911/StartUI.pdb) |
 
@@ -45,8 +45,8 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 751e48...<!-- 751e48ef176d2710cd0997f905c9c1b360d3b63937c4677b4453cfe80fc045f0 --> | 2026-12-08 | 43f6843a...<!-- 43f6843a-47f1-4eb9-9f83-e667b975d395 --> |  | 10.0.19041.7940 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/AD761F65896AF85C3D0B711F8767AC001/StartUI.pdb) |
-| df4664...<!-- df4664eaff496465bfefc8180c1667d6228b22e77566b02cc53064253524463e --> | 2026-12-08 | 43f6843a...<!-- 43f6843a-47f1-4eb9-9f83-e667b975d395 --> | 10.0.19041.1 | 10.0.19041.1 | [🟢](https://msdl.microsoft.com/download/symbols/startui.dll/1B3DBEF375e000/startui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/7885110DCA9F111B65DEFB764A81F7861/StartUI.pdb) |
+| 751e48...<!-- 751e48ef176d2710cd0997f905c9c1b360d3b63937c4677b4453cfe80fc045f0 --> | 2026-12-09 | f3793716...<!-- f3793716-8584-440d-9304-64ee1e643da5 --> |  | 10.0.19041.7940 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/AD761F65896AF85C3D0B711F8767AC001/StartUI.pdb) |
+| df4664...<!-- df4664eaff496465bfefc8180c1667d6228b22e77566b02cc53064253524463e --> | 2026-12-09 | f3793716...<!-- f3793716-8584-440d-9304-64ee1e643da5 --> | 10.0.19041.1 | 10.0.19041.1 | [🟢](https://msdl.microsoft.com/download/symbols/startui.dll/1B3DBEF375e000/startui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/7885110DCA9F111B65DEFB764A81F7861/StartUI.pdb) |
 | b32759...<!-- b3275907f2c28e48b9cd197d1fd3096dc11425a13829db6a301c392d7ed4ec50 --> | 2026-11-23 | 3e1c83f7...<!-- 3e1c83f7-22f1-4abc-85d9-97d6ffd8d017 --> | 10.0.19041.7844 | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/startui.dll/49131DBB820000/startui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/D3AF28D9C1D4C77FB1E2F642DE76F5CC1/StartUI.pdb) |
 | bac618...<!-- bac618c9eee99fba7d1de36a8ab60f3215a68716c713cd9f8f4b1896060b8136 --> | 2026-10-26 | d397976e...<!-- d397976e-a38d-48a5-b3a0-7e6a0b3c2b27 --> | 10.0.19041.7802 | 10.0.19041.7802 | [🟢](https://msdl.microsoft.com/download/symbols/startui.dll/39475076820000/startui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartUI.pdb/5B8A374C433E6412F6A07837648D4D9F1/StartUI.pdb) |
 

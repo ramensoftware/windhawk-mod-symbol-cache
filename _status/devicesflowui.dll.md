@@ -169,8 +169,8 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| d12bb1...<!-- d12bb1e8b537e520a3ca4dc820b8c77091c3eebe952a82bad6bf39bb0b325249 --> | 2026-12-08 | 43f6843a...<!-- 43f6843a-47f1-4eb9-9f83-e667b975d395 --> | 10.0.19041.7663 | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/62EF617A1bc000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/7A60959EC3EA9BCCD920876EF4E4B0B41/DevicesFlowUI.pdb) |
-| 177288...<!-- 177288e840a9e88fa27685a4db8e198668cebe2ed7e3baa3bf04245e70c5e627 --> | 2026-12-08 | 43f6843a...<!-- 43f6843a-47f1-4eb9-9f83-e667b975d395 --> | 10.0.19041.1 | 10.0.19041.1 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/C88009311bb000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/13482966D22D1E1E6ED931F3A41B44541/DevicesFlowUI.pdb) |
+| d12bb1...<!-- d12bb1e8b537e520a3ca4dc820b8c77091c3eebe952a82bad6bf39bb0b325249 --> | 2026-12-09 | f3793716...<!-- f3793716-8584-440d-9304-64ee1e643da5 --> | 10.0.19041.7663 | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/62EF617A1bc000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/7A60959EC3EA9BCCD920876EF4E4B0B41/DevicesFlowUI.pdb) |
+| 177288...<!-- 177288e840a9e88fa27685a4db8e198668cebe2ed7e3baa3bf04245e70c5e627 --> | 2026-12-09 | f3793716...<!-- f3793716-8584-440d-9304-64ee1e643da5 --> | 10.0.19041.1 | 10.0.19041.1 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/C88009311bb000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/13482966D22D1E1E6ED931F3A41B44541/DevicesFlowUI.pdb) |
 
 ### 10.0.17763
 
