@@ -1,0 +1,1 @@
+1#1213659277#7999488#private: long __cdecl CDefView::_SearchOnTextFilter(void)#2206264#public: virtual long __cdecl CDefView::GetSearchText(unsigned short *,unsigned int)#532512#private: long __cdecl CDefView::_SetTextFilter(unsigned short const *,unsigned short const *,enum SET_TEXT_FILTER_FLAGS)#3460944#?_SetTextFilter@CDefView@@AEAAJPEBG0W4SET_TEXT_FILTER_FLAGS@@@Z#

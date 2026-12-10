@@ -1,0 +1,1 @@
+1;uxtheme.dll;arm64_3939489406_1257472;public: static int __cdecl CThemeMenu::OnDrawItem(struct HWND__ *,unsigned __int64,__int64,__int64 *);208704;public: static void __cdecl CThemeMenuMetrics::FlushAll(void);212168
