@@ -6,7 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 97d855...<!-- 97d8557b2517507e561c87017538ee5093bd607df5d50e67b789c4c5fa919963 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/98B3B6A91bc000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/5D548AFCA6C7D621F56D28D236BE0C6D1/audioses.pdb) |
+| 97d855...<!-- 97d8557b2517507e561c87017538ee5093bd607df5d50e67b789c4c5fa919963 --> | 2026-12-10 | KB5143578 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/98B3B6A91bc000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/5D548AFCA6C7D621F56D28D236BE0C6D1/audioses.pdb) |
 | 8d136b...<!-- 8d136b43a4db1b94fa97b73ac313394fbc3f08da4e4e9e50c259d525be24b07f --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/68D7AC911bc000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/949DEC02DD4C6665BB0C0FF0B687418C1/audioses.pdb) |
 | 32ddd8...<!-- 32ddd8da3a9279c6d06dbf9e1127cc28ade002463147c0d72613d2851cf77b73 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/2125AEC81bc000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/D4AE352465F07FB747AEC28FD5A7709E1/audioses.pdb) |
 | bd758f...<!-- bd758f32d1184a9218f16529854f69b47dd121804200dc66ce6bc288ab15e060 --> | 2026-10-13 | KB5127646 | 10.0.28000.3086 | 10.0.28000.3086 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/1D06E9031c2000/audioses.dll) | ❓ |
@@ -15,7 +15,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 7c686a...<!-- 7c686a94d68d046cd1f66d6f913cb18313b28a0348b22b0131d01bc90a560a52 --> | 2026-12-08 | KB5135566 |  | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/C195D7E71b4000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/AB19748DBC2ED4333495FE700874424E1/audioses.pdb) |
+| 7c686a...<!-- 7c686a94d68d046cd1f66d6f913cb18313b28a0348b22b0131d01bc90a560a52 --> | 2026-12-10 | KB5143579 | 10.0.26100.10248 | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/C195D7E71b4000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/AB19748DBC2ED4333495FE700874424E1/audioses.pdb) |
 | 335992...<!-- 3359925c8a9fb96901aa3643c3cc859cbad1cf64528d8a2fdaa24fede1c5a444 --> | 2026-11-19 | KB5132057 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/30BD4CE51b4000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/AE3B3456BD7ACF654CC1E8E66406C5441/audioses.pdb) |
 | 95af77...<!-- 95af7710ec1a13252283b3740a3efeeb7c014790f99dc9404d6aec426e5c6c4e --> | 2026-10-26 | KB5134133 | 10.0.26100.9549 | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/DEFD57C61ba000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/83AE08C210CB6CBCFE5E8C4FDD2B4E281/audioses.pdb) |
 
@@ -29,7 +29,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 873911...<!-- 873911e15d70db205e9ddc65aeca7d9d4ef177098a7099ae430874bbd142c3bd --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/356A5646182000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/DD96486E6EF33E8D1E74FBE33162C2871/audioses.pdb) |
+| 873911...<!-- 873911e15d70db205e9ddc65aeca7d9d4ef177098a7099ae430874bbd142c3bd --> | 2026-12-10 | KB5143583 | 10.0.19041.7940 | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/356A5646182000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/DD96486E6EF33E8D1E74FBE33162C2871/audioses.pdb) |
 | f6acff...<!-- f6acff8f6ba8175f2969148e5e882249ce636d0eb2738bf1366a98eb5d6b5619 --> | 2026-11-13 | KB5136493 | 10.0.19041.7811 | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/E491ED16181000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/B74B01BEA705395BAE408041D8ADB2631/audioses.pdb) |
 | 8091d2...<!-- 8091d26297770a26fcf8c474eb24053d94f8124e1e345ab77b3c6885d446d056 --> | 2026-10-13 | KB5126657 | 10.0.19041.7663 | 10.0.19041.7663 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/E491ED16181000/audioses.dll) | ❓ |
 
@@ -37,7 +37,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 68f47f...<!-- 68f47f7eacb18f77413e7a0a9a905960695c2f46c76c003c30a147610d18b798 --> | 2026-12-08 | KB5134640 |  | 10.0.17763.9623 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/39A8FC6D14a000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/C75D19F212285C59DC6D9277F02E4B101/audioses.pdb) |
+| 68f47f...<!-- 68f47f7eacb18f77413e7a0a9a905960695c2f46c76c003c30a147610d18b798 --> | 2026-12-10 | KB5143582 |  | 10.0.17763.9623 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/39A8FC6D14a000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/C75D19F212285C59DC6D9277F02E4B101/audioses.pdb) |
 | 504416...<!-- 504416f6bec1edcabed9427be07c66ae5cf61d952668776ea4c0dcd0916039e5 --> | 2026-11-13 | KB5136490 |  | 10.0.17763.9488 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/4E5784BE14a000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/7F5AEE3B9EEF8CA22BCC054A1FCF129D1/audioses.pdb) |
 | 1208cd...<!-- 1208cdef3c4f1b3704aa919a0af620db5a2b351c9713613157db6d32167658fa --> | 2026-11-10 | KB5131085 |  | 10.0.17763.9479 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/7F5AEE3B9EEF8CA22BCC054A1FCF129D1/audioses.pdb) |
 | 698e9d...<!-- 698e9d304f868759f67c4680ee62b1398c8f315ded75615a3c90c57daae33458 --> | 2026-10-26 | KB5134124 | 10.0.17763.9376 | 10.0.17763.9376 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/032BDBFA14a000/audioses.dll) | ❓ |
@@ -46,7 +46,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| aab1a8...<!-- aab1a8f8e85979936a360d1a11a8f10c05e32f794a11c9f353fa46936c82d0b5 --> | 2026-12-08 | KB5134786 | 10.0.14393.9685 | 10.0.14393.9685 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/6AEC3BE494000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/9A7026088BB64BEAB5B75A7075C4F4701/audioses.pdb) |
+| aab1a8...<!-- aab1a8f8e85979936a360d1a11a8f10c05e32f794a11c9f353fa46936c82d0b5 --> | 2026-12-10 | KB5143581 | 10.0.14393.9685 | 10.0.14393.9685 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/6AEC3BE494000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/9A7026088BB64BEAB5B75A7075C4F4701/audioses.pdb) |
 | d9b238...<!-- d9b23842cd2a5dadfdea88a67bba02c67400974347438a3fb104485d9f71bb87 --> | 2026-10-26 | KB5134123 | 10.0.14393.9611 | 10.0.14393.9611 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/6AC8DAC594000/audioses.dll) | ❓ |
 
 ## ARM64 (release builds)
@@ -55,7 +55,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 0bad7b...<!-- 0bad7bbe10ad9e34f69346c7a1121593b683a84e32e7a26897ff678b2ab6b256 --> | 2026-12-08 | KB5135564 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/CA0769B936e000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/CBDD328CAEEF8C307057CAC0461EFEED1/audioses.pdb) |
+| 0bad7b...<!-- 0bad7bbe10ad9e34f69346c7a1121593b683a84e32e7a26897ff678b2ab6b256 --> | 2026-12-10 | KB5143578 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/CA0769B936e000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/CBDD328CAEEF8C307057CAC0461EFEED1/audioses.pdb) |
 | d84754...<!-- d8475434537a167332c6211b0f22cf034cf9f411a7589a54499ecd4ec7220954 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/CF9E38DD36e000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/D0E77D119513D343E87EA025F8743CE31/audioses.pdb) |
 | ad2492...<!-- ad24928b005dc16bceaa7eff141dd0d68df0a64e213abdc45d10c160c40d1cb8 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/10D42BD536e000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/845BDA87359FE5758F83585EC3B102561/audioses.pdb) |
 | dcd5a1...<!-- dcd5a1be7ff6e04ce93895db53b10c33900786fe79082e8d111d38d227446f1e --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3086 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/0E261639375000/audioses.dll) | ❓ |
@@ -64,7 +64,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 4391cb...<!-- 4391cb5058b09549d571c62bca7fb9614ab64468ad47422e85ea7442c9483b39 --> | 2026-12-08 | KB5135566 |  | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/3560F221360000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/C350C823A32D984590EDD22FA6EEF3861/audioses.pdb) |
+| 4391cb...<!-- 4391cb5058b09549d571c62bca7fb9614ab64468ad47422e85ea7442c9483b39 --> | 2026-12-10 | KB5143579 |  | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/3560F221360000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/C350C823A32D984590EDD22FA6EEF3861/audioses.pdb) |
 | 23e535...<!-- 23e535f8610266101405eab0a0b85f9b8714ee7b950ef6baa5150dde4e5b2a56 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/6C2E2745360000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/366F2E9C25A12A79C0EFD661C755335B1/audioses.pdb) |
 | 3349e0...<!-- 3349e0a9a1a140e57e1492746b50f9351a07531c533d44fcee2b7ee70695aef0 --> | 2026-10-26 | KB5134133 |  | 10.0.26100.9549 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/36C4CD7F36a000/audioses.dll) | ❓ |
 
@@ -78,7 +78,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| cfaef7...<!-- cfaef7533786721ce96f3d0da85919d31c26a42cec750939fa7063cecccf7561 --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/194C10741a3000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/5F4C8BBFEB4A1634B2AA02B49001BA541/audioses.pdb) |
+| cfaef7...<!-- cfaef7533786721ce96f3d0da85919d31c26a42cec750939fa7063cecccf7561 --> | 2026-12-10 | KB5143583 |  | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/194C10741a3000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/5F4C8BBFEB4A1634B2AA02B49001BA541/audioses.pdb) |
 | 32e9b9...<!-- 32e9b93857cd90746ef7dcc21ca10171fd9f8605cf3c6bc1f6a100c10879d762 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/9553EB0C1a3000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/ECB1BFF84A69851A9DCD7F2DCAC9A3851/audioses.pdb) |
 
 ## x64 (insider preview builds)
@@ -123,8 +123,8 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 97d855...<!-- 97d8557b2517507e561c87017538ee5093bd607df5d50e67b789c4c5fa919963 --> | 2026-12-08 | 6a2c90b2...<!-- 6a2c90b2-3677-4dac-92bb-6460a9871eef --> |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/5D548AFCA6C7D621F56D28D236BE0C6D1/audioses.pdb) |
-| c64282...<!-- c64282470464ce299ecb7615dc12912b7178d326eff3265336bf3a462db11642 --> | 2026-12-08 | 6a2c90b2...<!-- 6a2c90b2-3677-4dac-92bb-6460a9871eef --> | 10.0.28000.1 | 10.0.28000.1 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/1F29D2A81bc000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/CA424E85942FC77E5851C217D1EF473D1/audioses.pdb) |
+| 97d855...<!-- 97d8557b2517507e561c87017538ee5093bd607df5d50e67b789c4c5fa919963 --> | 2026-12-10 | b1bf580f...<!-- b1bf580f-ed4c-45c5-a757-1feb512088de --> |  | 10.0.28000.3779 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/5D548AFCA6C7D621F56D28D236BE0C6D1/audioses.pdb) |
+| c64282...<!-- c64282470464ce299ecb7615dc12912b7178d326eff3265336bf3a462db11642 --> | 2026-12-10 | b1bf580f...<!-- b1bf580f-ed4c-45c5-a757-1feb512088de --> | 10.0.28000.1 | 10.0.28000.1 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/1F29D2A81bc000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/CA424E85942FC77E5851C217D1EF473D1/audioses.pdb) |
 | a0f591...<!-- a0f591bfeff347e919fde733840a9735ac4ce861126fa9eca25d160f1757e595 --> | 2026-12-04 | f83f95b6...<!-- f83f95b6-3f92-47c1-b9ef-ca12e925adc0 --> |  | 10.0.28000.3711 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/E7A1D45167666808286803E6D49F8E391/audioses.pdb) |
 | 457604...<!-- 457604dd0cd4112623a7c5b78c22a160746ef19fce6b12c9fd75dc6998e82324 --> | 2026-12-04 | 422c8f02...<!-- 422c8f02-0670-4a20-b4be-6df672ab86a9 --> |  | 10.0.28000.3571 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/07D46E001bc000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/8A6AFD75DC4C46D3BF7D17FC2602AF4B1/audioses.pdb) |
 | 240964...<!-- 2409644ffb80213e17e2825c0fc20d47ebac417f8cccaa99beedae0a66edee8f --> | 2026-12-04 | f83f95b6...<!-- f83f95b6-3f92-47c1-b9ef-ca12e925adc0 --> |  | 10.0.28000.3562 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/032715FC1bc000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/69A9CC862133A754BF64B7150F8B58A31/audioses.pdb) |
@@ -148,9 +148,9 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 7c686a...<!-- 7c686a94d68d046cd1f66d6f913cb18313b28a0348b22b0131d01bc90a560a52 --> | 2026-12-08 | 489a750b...<!-- 489a750b-7652-4317-8ce4-fdbc970d3adf --> |  | 10.0.26100.10248 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/AB19748DBC2ED4333495FE700874424E1/audioses.pdb) |
-| aa3fc3...<!-- aa3fc363b512df29c8af75bb1c311713b91d66244e76d078aeabc7225525609a --> | 2026-12-08 | 489a750b...<!-- 489a750b-7652-4317-8ce4-fdbc970d3adf --> | 10.0.26100.1591 | 10.0.26100.1591 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/E59C4C6A1b7000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/90AB61D9EE1A7ACAB5679528EF49B2D41/audioses.pdb) |
-| d7f5c6...<!-- d7f5c62d75093d221520da8bdd834d5665feace0fd4eec7b0ecd7e72ed20bc17 --> | 2026-12-08 | 489a750b...<!-- 489a750b-7652-4317-8ce4-fdbc970d3adf --> | 10.0.26100.1 | 10.0.26100.1 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/2165FB211ad000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/4B373B518D3EDF8D248AE4B3EE051E311/audioses.pdb) |
+| 7c686a...<!-- 7c686a94d68d046cd1f66d6f913cb18313b28a0348b22b0131d01bc90a560a52 --> | 2026-12-10 | 810a97df...<!-- 810a97df-5b81-4ff0-8835-3b70cb44e971 --> |  | 10.0.26100.10248 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/AB19748DBC2ED4333495FE700874424E1/audioses.pdb) |
+| aa3fc3...<!-- aa3fc363b512df29c8af75bb1c311713b91d66244e76d078aeabc7225525609a --> | 2026-12-10 | 810a97df...<!-- 810a97df-5b81-4ff0-8835-3b70cb44e971 --> | 10.0.26100.1591 | 10.0.26100.1591 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/E59C4C6A1b7000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/90AB61D9EE1A7ACAB5679528EF49B2D41/audioses.pdb) |
+| d7f5c6...<!-- d7f5c62d75093d221520da8bdd834d5665feace0fd4eec7b0ecd7e72ed20bc17 --> | 2026-12-10 | 810a97df...<!-- 810a97df-5b81-4ff0-8835-3b70cb44e971 --> | 10.0.26100.1 | 10.0.26100.1 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/2165FB211ad000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/4B373B518D3EDF8D248AE4B3EE051E311/audioses.pdb) |
 | ced45d...<!-- ced45db5cc2dd2f09024b5f01abb86d03644bb8119c67c973f2e13084e1ee4a7 --> | 2026-12-04 | 12b40fc3...<!-- 12b40fc3-4def-42c4-8bab-dc8a213a16e6 --> | 10.0.26100.10147 | 10.0.26100.10147 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/5D2768511b4000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/D74200E2C872C937C7A9842A76BC78E91/audioses.pdb) |
 | 640645...<!-- 640645702fd63fa8e3fc9e3b8b12824d4fa648f65bb254acf838aa49ec8ddf07 --> | 2026-12-04 | 1d105b27...<!-- 1d105b27-d647-4405-8feb-29ec5acd7f0d --> |  | 10.0.26100.10137 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/5F1DDF529226FDF2A4D1FDA52BF73BA11/audioses.pdb) |
 | 8c0dce...<!-- 8c0dce572730fa14028c6bce5b108873c171eebce73e39e5d83f3765b0ead783 --> | 2026-12-04 | 1d105b27...<!-- 1d105b27-d647-4405-8feb-29ec5acd7f0d --> |  | 10.0.26100.1746 | 🔴 | ❓ |

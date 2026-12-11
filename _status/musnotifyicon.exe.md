@@ -6,14 +6,14 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 9a949d...<!-- 9a949ddd7fb2d6fd13e6a9469f716786eb6df8a4bd23a182fed02a9944ee8ba8 --> | 2026-12-08 | KB5134642 | 10.0.19041.7844 | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/musnotifyicon.exe/3F8BEC53a0000/musnotifyicon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MusNotifyIcon.pdb/25F7EECB9A1F7DE4215630F1FA0CF5041/MusNotifyIcon.pdb) |
+| 9a949d...<!-- 9a949ddd7fb2d6fd13e6a9469f716786eb6df8a4bd23a182fed02a9944ee8ba8 --> | 2026-12-10 | KB5143583 | 10.0.19041.7844 | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/musnotifyicon.exe/3F8BEC53a0000/musnotifyicon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MusNotifyIcon.pdb/25F7EECB9A1F7DE4215630F1FA0CF5041/MusNotifyIcon.pdb) |
 | 7ccb2b...<!-- 7ccb2bf2d47431665f372c1871d137eca7a7c79dd16ef256c78bad3b28c828b2 --> | 2026-10-26 | KB5134125 | 10.0.19041.7663 | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/musnotifyicon.exe/9E43F68Ea0000/musnotifyicon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MusNotifyIcon.pdb/27161708B57B7FA004F5FA2F76C69FED1/MusNotifyIcon.pdb) |
 
 ### 10.0.17763
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 66e55a...<!-- 66e55a185c11473a660d97ce922b48a993c830da93514844966a059c81015aee --> | 2026-12-08 | KB5134640 | 10.0.17763.9376 | 10.0.17763.9376 | [🟢](https://msdl.microsoft.com/download/symbols/musnotifyicon.exe/A85874615f000/musnotifyicon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MusNotifyIcon.pdb/9296FF90D7FCAB5DB1780567631F7FB51/MusNotifyIcon.pdb) |
+| 66e55a...<!-- 66e55a185c11473a660d97ce922b48a993c830da93514844966a059c81015aee --> | 2026-12-10 | KB5143582 | 10.0.17763.9376 | 10.0.17763.9376 | [🟢](https://msdl.microsoft.com/download/symbols/musnotifyicon.exe/A85874615f000/musnotifyicon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MusNotifyIcon.pdb/9296FF90D7FCAB5DB1780567631F7FB51/MusNotifyIcon.pdb) |
 
 ## ARM64 (release builds)
 
@@ -21,7 +21,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 6ad908...<!-- 6ad9086bf17b9a959af65e19f9cf728d1d0abc92a8f26ee8471b12018f12b7bc --> | 2026-12-08 | KB5134642 |  | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/musnotifyicon.exe/8D97A3DCa7000/musnotifyicon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MusNotifyIcon.pdb/33454C666CE35EBAB04D3BFE7CA3C8041/MusNotifyIcon.pdb) |
+| 6ad908...<!-- 6ad9086bf17b9a959af65e19f9cf728d1d0abc92a8f26ee8471b12018f12b7bc --> | 2026-12-10 | KB5143583 |  | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/musnotifyicon.exe/8D97A3DCa7000/musnotifyicon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MusNotifyIcon.pdb/33454C666CE35EBAB04D3BFE7CA3C8041/MusNotifyIcon.pdb) |
 | b3b347...<!-- b3b347184916f2aa701ba7c99d5ccd7f421cafac3d3646848dbf6982098e95dd --> | 2026-10-26 | KB5134125 | 10.0.19041.7663 | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/musnotifyicon.exe/CB3314F3a7000/musnotifyicon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MusNotifyIcon.pdb/50E2FFC62841D40D28B8EC0FB905BDFA1/MusNotifyIcon.pdb) |
 
 ## x64 (insider preview builds)
