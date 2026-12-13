@@ -13,7 +13,6 @@
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 3d4314...<!-- 3d431451a684cef774e5ed60a42dc678582ce012ade8f3284a13e0ed27341ecc --> | 2026-12-10 | KB5143583 | 10.0.19041.7811 | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/pnidui.dll/ABBEBC1A219000/pnidui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/pnidui.pdb/96CF81FDAA6A823B3E2DF48EFB279D331/pnidui.pdb) |
-| 663daf...<!-- 663daf252ab8b03d50da9f59255c18fdaa5aef2feaf5d2400f0294d6df34f403 --> | 2026-10-13 | KB5126657 | 10.0.19041.7663 | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/pnidui.dll/CC2D6BBC219000/pnidui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/pnidui.pdb/101E192C23FC5237B64C8B678B1946E61/pnidui.pdb) |
 
 ### 10.0.17763
 
@@ -40,7 +39,6 @@
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 56c9c4...<!-- 56c9c4e93ab94d114fbdf22cd2fc5078dbd076db2aac23f2c7e2b82d39370792 --> | 2026-12-10 | KB5143583 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/pnidui.dll/50890FBD21e000/pnidui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/pnidui.pdb/87771F336D93794C6F33688458B070E01/pnidui.pdb) |
-| 5f3f35...<!-- 5f3f3553aea1a429a0b0378cddfc10088b11e615fbdf00d54b86c8b56c3dac05 --> | 2026-10-13 | KB5126657 |  | 10.0.19041.7663 | [🟢](https://msdl.microsoft.com/download/symbols/pnidui.dll/797CA01721e000/pnidui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/pnidui.pdb/1E52C612D15E0F6AA77F64A5A34095E81/pnidui.pdb) |
 
 ## x64 (insider preview builds)
 

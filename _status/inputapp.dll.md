@@ -10,8 +10,6 @@
 | 373703...<!-- 373703eacad29567d4902b5ce94d3327ec10fdb5d283845d49a1878ab92583ff --> | 2026-12-11 | KB5143901 | 2609.28000.0.0 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6ABABFDA153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/587B9911D1E240BA81D1300E4642F5EA1/InputApp.pdb) |
 | f86f59...<!-- f86f59ab43070e712505444bf7b59b411289ebfa586e5d245cd5c04203f0c598 --> | 2026-11-10 | KB5132059 | 2609.3001.0.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6A99F806153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/D938F6B1404747BBBD0BF95FAFE613581/InputApp.pdb) |
 | 3312d7...<!-- 3312d70217b54608ee61cd26feb3befbe4eaf9f0073b97c8fb1874395c1ff0ea --> | 2026-11-10 | KB5132059 | 2609.3001.0.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6A99F491153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/98BE77F2C9E6468CA3228159CE0428001/InputApp.pdb) |
-| d33dfb...<!-- d33dfb67c52a0af70fcc8bf37ce54c98ed7f6a8a751e7a361eced569ee478d1e --> | 2026-10-13 | KB5127646 | 2607.27000.0.0 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6A67826F153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/97382E2898574854BA4E54B4B748AE5A1/InputApp.pdb) |
-| 340b3f...<!-- 340b3f1833112e3db70ff26f2a6fdb533f30bbe80afadf1b3db57647e080561a --> | 2026-10-13 | KB5127646 | 2607.27000.0.0 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/inputapp.dll/6A677FA4153000/inputapp.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputApp.pdb/FC43E0EFE47F4DFB8DCC9CAF255EB9DD1/InputApp.pdb) |
 
 ### 10.0.26100
 

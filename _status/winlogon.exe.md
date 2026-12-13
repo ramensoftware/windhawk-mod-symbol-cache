@@ -10,7 +10,6 @@
 | fe848a...<!-- fe848a81a404ac54763abcca7740552003f3c4d015bc0c78494ca28b3c25ac3f --> | 2026-11-19 | KB5132265 | 10.0.28000.3614 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/FDAEDAA1f2000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/BDCA495F704F33084FB3F0A41B6453521/winlogon.pdb) |
 | ab23ac...<!-- ab23ac186bd1535fa12cbed8bc0d6eb6e5cef2a7daffa3dcb8a44fdcb7b8c3c6 --> | 2026-11-10 | KB5132059 | 10.0.28000.3501 | 10.0.28000.3501 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/FF84610Ff3000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/672F317BF3B26823E498ADBC13D06E031/winlogon.pdb) |
 | 454618...<!-- 454618b7aa286741f571eb82c8c49c4b1bce77a6804e3d8161dfdb58c95240af --> | 2026-10-28 | KB5127653 | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/BD91FB80f3000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/67987FE9BB81129FE8DE80D273E6BA1E1/winlogon.pdb) |
-| 1e50ca...<!-- 1e50cab91e791c4eb22d71c4e3c69c184b62932a8797e79cbd242419fe63a7d1 --> | 2026-10-13 | KB5127646 | 10.0.28000.3231 | 10.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/414B00F3f5000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/0B11EFA185051533EA402197BFBDC4071/winlogon.pdb) |
 
 ### 10.0.26100
 
@@ -36,7 +35,6 @@
 | 0897cd...<!-- 0897cde96b9b0fb70ca8e8d43132824ae430006a03c8ad30098a64d04f9cf825 --> | 2026-12-10 | KB5143583 | 10.0.19041.7940 | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/FD79D64Aee000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/FCB6F19E42F74782A8FD5E6EBD7E5A0A1/winlogon.pdb) |
 | 970986...<!-- 970986c4d141427347d82770f3e42e41a81b478e24f6b5e9873bfa337482c677 --> | 2026-11-13 | KB5136493 | 10.0.19041.7844 | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/FAE93EC6ee000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/052E7D064054CB0BB897437F83FC72C31/winlogon.pdb) |
 | 9357e0...<!-- 9357e0b4f861ab6c9195b4a106eb33330b52f3ba79a2d1b9be20c4a2eba91106 --> | 2026-10-26 | KB5134125 | 10.0.19041.7811 | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/6AF0BDC9ed000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/C296951CA571E7844E856468CF6B30DB1/winlogon.pdb) |
-| edf757...<!-- edf75701a7b3bfad862bbed206bb090d2f3a7f736bdf74ce0595fc984522a77f --> | 2026-10-13 | KB5126657 | 10.0.19041.7802 | 10.0.19041.7802 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/0012592Ded000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/34CF273E40D8F49D98E3A9404A400B121/winlogon.pdb) |
 
 ### 10.0.17763
 
@@ -90,7 +88,6 @@
 | 95ed27...<!-- 95ed278dabf6d18cb4bde7bcb189a54357b78cf0132bfc0e0da01adb8e302535 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7850 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/DBFFA4FFde000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/4ABE4312E9633A893CC61EF58FD9811B1/winlogon.pdb) |
 | 00fc5e...<!-- 00fc5e6349b1e2e15f0bc3c669ba6ce64e18d75ab53bf93b6c7517ce23540a55 --> | 2026-11-10 | KB5131096 |  | 10.0.19041.7844 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/4CFF1FE8B41D40C647D9A518872FF7DF1/winlogon.pdb) |
 | addba0...<!-- addba0f74e03141e9c0e48b876ddb34c2f8b56d303058cb7416382d04356d97b --> | 2026-10-26 | KB5134125 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.exe/7333A841dc000/winlogon.exe) | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/6F4FBA5A3A163DE12F7204863DD6C9321/winlogon.pdb) |
-| d4e52d...<!-- d4e52d2121c183f8b217d66c5fdc37a2cec21b47b5f892b77de5300ef9d3862d --> | 2026-10-13 | KB5126657 |  | 10.0.19041.7802 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/winlogon.pdb/0A80B4FC358744DAD09D37B3A45EF9351/winlogon.pdb) |
 
 ## x64 (insider preview builds)
 

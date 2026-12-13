@@ -9,7 +9,6 @@
 | 97d855...<!-- 97d8557b2517507e561c87017538ee5093bd607df5d50e67b789c4c5fa919963 --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/98B3B6A91bc000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/5D548AFCA6C7D621F56D28D236BE0C6D1/audioses.pdb) |
 | 8d136b...<!-- 8d136b43a4db1b94fa97b73ac313394fbc3f08da4e4e9e50c259d525be24b07f --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/68D7AC911bc000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/949DEC02DD4C6665BB0C0FF0B687418C1/audioses.pdb) |
 | 32ddd8...<!-- 32ddd8da3a9279c6d06dbf9e1127cc28ade002463147c0d72613d2851cf77b73 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/2125AEC81bc000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/D4AE352465F07FB747AEC28FD5A7709E1/audioses.pdb) |
-| bd758f...<!-- bd758f32d1184a9218f16529854f69b47dd121804200dc66ce6bc288ab15e060 --> | 2026-10-13 | KB5127646 | 10.0.28000.3086 | 10.0.28000.3086 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/1D06E9031c2000/audioses.dll) | ❓ |
 
 ### 10.0.26100
 
@@ -31,7 +30,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 873911...<!-- 873911e15d70db205e9ddc65aeca7d9d4ef177098a7099ae430874bbd142c3bd --> | 2026-12-10 | KB5143583 | 10.0.19041.7940 | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/356A5646182000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/DD96486E6EF33E8D1E74FBE33162C2871/audioses.pdb) |
 | f6acff...<!-- f6acff8f6ba8175f2969148e5e882249ce636d0eb2738bf1366a98eb5d6b5619 --> | 2026-11-13 | KB5136493 | 10.0.19041.7811 | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/E491ED16181000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/B74B01BEA705395BAE408041D8ADB2631/audioses.pdb) |
-| 8091d2...<!-- 8091d26297770a26fcf8c474eb24053d94f8124e1e345ab77b3c6885d446d056 --> | 2026-10-13 | KB5126657 | 10.0.19041.7663 | 10.0.19041.7663 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/E491ED16181000/audioses.dll) | ❓ |
 
 ### 10.0.17763
 

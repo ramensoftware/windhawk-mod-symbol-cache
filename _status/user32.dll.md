@@ -7,14 +7,12 @@
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | f59c86...<!-- f59c86cf23eb81f0896c3c7a0a36bc12c0475702efc22c1262d2063784f9b1b2 --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/BB14652435000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/050894A8128FDFE3F3BD0221E87890CD1/user32.pdb) |
-| 03a4e6...<!-- 03a4e6f83b2f70483eba95acbd63e1058e4126d81a52a44735a39bd0c5c279c3 --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/C98D043D1db000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/DC993661A3BC3F21F038E4F9326DBCA71/user32.pdb) |
+| 03a4e6...<!-- 03a4e6f83b2f70483eba95acbd63e1058e4126d81a52a44735a39bd0c5c279c3 --> | 2026-12-11 | KB5143901 | 10.0.28000.3779 | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/C98D043D1db000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/DC993661A3BC3F21F038E4F9326DBCA71/user32.pdb) |
 | cf3ad3...<!-- cf3ad3a7d00cc6d8603640d6582eb46ba3e552489bc2cf22b50299b9ed518dcb --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/FBF8B96835000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/9C47882366BC62C18DD59FC5AAACD8691/user32.pdb) |
 | 77d48a...<!-- 77d48a4164a8f5a8c87b04534f0c79f9d335c19ba01f2c572dee8c0592caa71d --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/CCD5C9151da000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/33DC202E4F330706371DFACFCEBDBA451/user32.pdb) |
 | 3e30b5...<!-- 3e30b53bebd1301814a09e250319011189740ca3786f6649a1d308b8b4f57c9e --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/1E7B72B0F1F84B58C4EC222DBCECCD7D1/user32.pdb) |
 | e57c09...<!-- e57c09583f7910e9d7fcbf8b08ddf52d491effccf243abf697d9f7cacfe8c128 --> | 2026-11-10 | KB5132059 | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/39F7FC611d9000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/2A4E2B37BA24FEB9F2784BA1E3C154821/user32.pdb) |
 | 61b8a2...<!-- 61b8a26d93460710b5a7458420cd1ddf654706d95b088ac05adfed21a7d24635 --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/DB0E15390954E29DCE277B17E7D3B9111/user32.pdb) |
-| ef7876...<!-- ef787660a130186d72f8fd28068155d215518b5063ce1c28d3ff67e6443e2dda --> | 2026-10-13 | KB5127646 |  | 10.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/5187BEBD36000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/39AA3E6657A018A43444049BB37E7AC01/user32.pdb) |
-| d94f11...<!-- d94f11c4422e127272ef431cad8c4c0b4b37675bd46abe7e9c3f2fde961fa664 --> | 2026-10-13 | KB5127646 | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/04F258DC1d0000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/3730B80869F1404A07E866F2C904908D1/user32.pdb) |
 
 ### 10.0.26100
 
@@ -106,7 +104,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 80d88e...<!-- 80d88ecc05e3c6e45938bf2ef6e252fd324ac62abd914094e8fd1f22d664eed0 --> | 2026-12-10 | KB5143583 |  | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/8ED73C881a2000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/87A0D77F48834A405F83EE3D6A7126CB1/user32.pdb) |
 | a95b03...<!-- a95b0396e2fae54d338a8f9b00dbe1a5f67bfab0afb26d1820b6e961e436c8d1 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/C1C9FE321a2000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/661E56BDBF5EEA0438A13A257494F6F81/user32.pdb) |
-| 44e6a7...<!-- 44e6a73f8e7b40ffec7178a457e694d184217ef4aed708c83a27355fef1ed499 --> | 2026-10-13 | KB5126657 |  | 10.0.19041.7802 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/A70026377498994419BBDA404D4E43551/user32.pdb) |
 
 ## x64 (insider preview builds)
 
