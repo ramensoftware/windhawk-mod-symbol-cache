@@ -1,0 +1,1 @@
+1#1571621304#3211264#const TrayUI::`vftable'{for `ITrayComponentHost'}#1913824#public: void __cdecl TrayUI::_Hide(void)#908156#public: virtual void __cdecl TrayUI::Unhide(enum TrayCommon::TrayUnhideFlags,enum TrayCommon::UnhideRequest)#514816#public: virtual __int64 __cdecl TrayUI::WndProc(struct HWND__ *,unsigned int,unsigned __int64,__int64,bool *)#515568
