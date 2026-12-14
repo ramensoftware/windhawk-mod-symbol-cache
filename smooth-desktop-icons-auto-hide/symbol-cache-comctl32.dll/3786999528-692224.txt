@@ -1,0 +1,1 @@
+1#3786999528#692224#public: int __cdecl CLVThemesManager::DrawCustomTheme(struct LVDRAWITEM *)#

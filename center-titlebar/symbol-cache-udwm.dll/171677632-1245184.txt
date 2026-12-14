@@ -1,0 +1,1 @@
+1#171677632#1245184#private: long __cdecl CDWriteText::CreateTextLayout(void)#409948

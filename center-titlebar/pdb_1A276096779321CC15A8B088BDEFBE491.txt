@@ -1,0 +1,1 @@
+1#udwm.dll#x86_454917658_839680#private: long __cdecl CDWriteText::CreateTextLayout(void)#
