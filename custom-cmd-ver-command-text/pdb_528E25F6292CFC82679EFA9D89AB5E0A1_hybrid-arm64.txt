@@ -1,0 +1,1 @@
+1;cmd.exe;arm64_3381809520_823296;void __cdecl PrintPrompt(void);62232

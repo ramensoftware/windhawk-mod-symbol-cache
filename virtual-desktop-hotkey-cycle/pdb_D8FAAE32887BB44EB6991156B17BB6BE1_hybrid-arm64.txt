@@ -1,0 +1,1 @@
+1;twinui.pcshell.dll;arm64_3863155246_22261760;public: virtual long __cdecl CVirtualDesktopCollection::GetAdjacentVirtualDesktop(struct IVirtualDesktop *,unsigned int,struct _GUID const &,void * *);5515776

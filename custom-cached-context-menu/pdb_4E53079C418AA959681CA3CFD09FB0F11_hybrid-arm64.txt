@@ -1,0 +1,1 @@
+1;explorerframe.dll;arm64_1427081708_6643712;private: bool __cdecl CNscTree::ShouldShowMiniMenu(struct _TREEITEM *);2001776

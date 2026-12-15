@@ -1,0 +1,1 @@
+1#1412248393#356352#long __cdecl ActivateBanner(bool)#38976

@@ -1,0 +1,1 @@
+1;explorerframe.dll;arm64_1427081708_6643712;bool __cdecl CanShowModernNavBar(void);2231504;public: static bool __cdecl CachedExplorerExtensionState::IsModernNavBarAvailable(void);;public: virtual long __cdecl CNavBar::Load(struct IStream *);327744

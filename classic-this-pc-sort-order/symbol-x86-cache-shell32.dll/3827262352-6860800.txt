@@ -1,0 +1,1 @@
+1#3827262352#6860800#public: virtual long __stdcall CDrivesViewCallback::ShouldShow(struct IShellFolder *,struct _ITEMIDLIST_ABSOLUTE const *,struct _ITEMID_CHILD const *)#5160560#_CLSID_ControlPanel#411568#_CLSID_ControlPanelCategory#265612

@@ -1,0 +1,1 @@
+1#2050230311#1327104#public: static enum NCAREA_FLAGS __cdecl CTopLevelWindow::GetCurrentStyle(class CWindowData const *,bool)#72056#public: bool __cdecl CWindowData::IsImmersiveWindow(void)const #57840#public: bool __cdecl CWindowData::IsGhostWindow(struct HWND__ * *)const #453808

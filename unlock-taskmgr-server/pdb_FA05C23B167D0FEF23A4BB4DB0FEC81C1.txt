@@ -1,0 +1,1 @@
+1#taskmgr.exe#x86-64_159065000_6062080#public: bool __cdecl RunTimeSettings::IsServer(void)#307504

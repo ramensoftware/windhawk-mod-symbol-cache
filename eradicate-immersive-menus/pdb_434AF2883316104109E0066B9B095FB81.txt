@@ -1,0 +1,1 @@
+1#narrator.exe#x86-64_3138097321_1167360#bool __cdecl ImmersiveContextMenuHelper::CanApplyOwnerDrawToMenu(struct HMENU__ *,struct HWND__ *)#596900

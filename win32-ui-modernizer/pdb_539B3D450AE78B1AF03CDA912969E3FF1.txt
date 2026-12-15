@@ -1,0 +1,1 @@
+1#monotificationux.exe#arm64_977041897_823296#bool __cdecl ImmersiveContextMenuHelper::CanApplyOwnerDrawToMenu(struct HMENU__ *,struct HWND__ *)#

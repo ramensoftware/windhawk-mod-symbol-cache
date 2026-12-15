@@ -1,0 +1,1 @@
+1#systemtray.dll#arm64_1794825493_2641920#public: __cdecl winrt::SystemTray::implementation::IconView::IconView(void)#267048#private: void __cdecl winrt::SystemTray::implementation::IconView::OnTappedHandler(struct winrt::Windows::Foundation::IInspectable const &,struct winrt::Windows::UI::Xaml::Input::TappedRoutedEventArgs)#300000

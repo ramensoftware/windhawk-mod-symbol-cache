@@ -1,0 +1,1 @@
+1#2717881383#5775360#public: bool __cdecl RunTimeSettings::IsServer(void)#191408

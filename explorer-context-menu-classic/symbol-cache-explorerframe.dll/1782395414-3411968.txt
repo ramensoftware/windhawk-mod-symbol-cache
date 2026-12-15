@@ -1,0 +1,1 @@
+1#1782395414#3411968#private: bool __cdecl CNscTree::ShouldShowMiniMenu(struct _TREEITEM *)#2179460

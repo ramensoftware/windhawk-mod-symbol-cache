@@ -1,0 +1,1 @@
+1#windows.storage.dll#x86_396129696_7651328#public: long __thiscall CObjectArray::AddItemsFromKeySkip(struct HKEY__ *,unsigned short const *,unsigned long,struct _GUID const &)#1179760

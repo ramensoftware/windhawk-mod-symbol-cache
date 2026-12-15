@@ -1,0 +1,1 @@
+1#146035049#6955008#void __stdcall _DrvPrshtDrawItem(struct DRIVEPROPSHEETPAGE const *,struct tagDRAWITEMSTRUCT const *)#3888253#_DrawPie@20#5272865

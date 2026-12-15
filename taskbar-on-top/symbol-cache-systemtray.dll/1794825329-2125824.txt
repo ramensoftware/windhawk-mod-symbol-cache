@@ -1,0 +1,1 @@
+1#1794825329#2125824#public: __cdecl winrt::SystemTray::implementation::IconView::IconView(void)#252628#public: void __cdecl winrt::SystemTray::implementation::TextIconContent::ShowContextMenu(void)#689692#public: void __cdecl winrt::SystemTray::implementation::DateTimeIconContent::ShowContextMenu(void)#196492

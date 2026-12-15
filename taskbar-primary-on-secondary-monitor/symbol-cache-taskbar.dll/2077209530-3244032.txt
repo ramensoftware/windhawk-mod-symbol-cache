@@ -1,0 +1,1 @@
+1#2077209530#3244032#public: long __cdecl TrayUI::_SetStuckMonitor(struct HMONITOR__ *)#350944#public: void __cdecl TrayUI::_SetStuckMonitor(struct HMONITOR__ *)#

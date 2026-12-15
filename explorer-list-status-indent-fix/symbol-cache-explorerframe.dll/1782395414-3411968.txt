@@ -1,0 +1,1 @@
+1#1782395414#3411968#public: virtual int __cdecl UIProperty::HasVisibleContent(void)#357008#public: static struct DirectUI::PropertyInfo const * __cdecl UIBase::VisibleMinSizeProp(void)#1113264

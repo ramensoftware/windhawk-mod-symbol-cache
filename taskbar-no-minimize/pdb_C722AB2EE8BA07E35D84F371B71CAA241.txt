@@ -1,0 +1,1 @@
+1#taskbar.dll#arm64_2211194309_3665920#public: virtual long __cdecl CTaskBand::SwitchTo(struct ITaskItem *,int)#244048

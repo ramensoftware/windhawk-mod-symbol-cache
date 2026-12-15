@@ -1,0 +1,1 @@
+1#shell32.dll#x86_146035049_6955008#private: long __thiscall CDragDropHelper::_AddInfoToWindow(void)#3527678#GetDragImageMsg##private: static long __stdcall CListViewHost::s_ListViewSubclassWndProc(struct HWND__ *,unsigned int,unsigned int,long,unsigned int,unsigned long)#1308768

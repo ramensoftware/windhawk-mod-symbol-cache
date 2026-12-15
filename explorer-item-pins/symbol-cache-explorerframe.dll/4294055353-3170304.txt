@@ -1,0 +1,1 @@
+1#4294055353#3170304#public: virtual void __cdecl UIImage::Paint(struct HDC__ *,struct tagRECT const *,struct tagRECT const *,struct tagRECT *,struct tagRECT *)#132720

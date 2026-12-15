@@ -1,0 +1,1 @@
+1#2289306009#2260992#public: long __thiscall DirectUI::DUIXmlParser::_InitializeTables(void)#334261

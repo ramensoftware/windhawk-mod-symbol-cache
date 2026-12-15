@@ -49,6 +49,12 @@
 
 ## x64 (insider preview builds)
 
+### 10.0.29728
+
+| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
+| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 990975...<!-- 990975253702bf0392fe92b1bca920c392b852ce333a72d17733a6d4e206eb2d --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 2610.2001.0.0 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6ABFC45Ad5000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/B859F6F27EEC4813B4BCB0C53FAFE8691/SnapLayout.pdb) |
+
 ### 10.0.29712
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -65,8 +71,8 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 990975...<!-- 990975253702bf0392fe92b1bca920c392b852ce333a72d17733a6d4e206eb2d --> | 2026-12-12 | 0fcd94fe...<!-- 0fcd94fe-c49d-491e-973c-15c50760d735 --> | 2610.2001.0.0 | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6ABFC45Ad5000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/B859F6F27EEC4813B4BCB0C53FAFE8691/SnapLayout.pdb) |
-| 4afab5...<!-- 4afab5eee0932a0f4e6d0d351fa54dc94c4c66cef0eb8a2862a3e2eeb79e1954 --> | 2026-12-12 | 0fcd94fe...<!-- 0fcd94fe-c49d-491e-973c-15c50760d735 --> | 2125.19800.0.0 | 10.0.28000.1 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/68793E99db000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/E550FB67477441EE96BE18E0ABEA4D591/SnapLayout.pdb) |
+| 2bc9b3...<!-- 2bc9b333478a9f1f10b9ad62f10fe8de53afdb811908fb766e449b9f738bd1f6 --> | 2026-12-14 | b4f18b97...<!-- b4f18b97-d8bf-4fa8-8c3a-61ba03d4929c --> | 2611.6002.0.0 | 10.0.28000.3805 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6AEE72C3e3000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/14ACFEEC44D94CBAB4AD26486E18A4E91/SnapLayout.pdb) |
+| 4afab5...<!-- 4afab5eee0932a0f4e6d0d351fa54dc94c4c66cef0eb8a2862a3e2eeb79e1954 --> | 2026-12-14 | b4f18b97...<!-- b4f18b97-d8bf-4fa8-8c3a-61ba03d4929c --> | 2125.19800.0.0 | 10.0.28000.7 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/68793E99db000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/E550FB67477441EE96BE18E0ABEA4D591/SnapLayout.pdb) |
 | f14cff...<!-- f14cfff0c4fcb2b75e12192e52b3c8c64659044abfe66b5f89ea7b157f4d6538 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 2609.12000.0.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6AA4E29Cd5000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/648603EAD61049A39AA6849999F11BD71/SnapLayout.pdb) |
 | 547d98...<!-- 547d98153623e93d2831d7be403242e0b0d7e755a8a3140bfe2f57cda4ac1954 --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 2608.3000.0.0 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6A70F564d8000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/AF5E138E62054BE18584482DAD776AE81/SnapLayout.pdb) |
 
@@ -74,12 +80,12 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| aa3783...<!-- aa37838f6bc66aaaa176f54904d2b6e5f1b5652b2dffbcdb1a34c2bef6b7b3f7 --> | 2026-12-14 | 1c84fb64...<!-- 1c84fb64-e6c3-4c4e-81c9-9ee4e3790eb3 --> | 2611.13002.0.0 | 10.0.26100.10270 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6AF79BBBe3000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/4A521094898847B9B634C7BC89ED29AC1/SnapLayout.pdb) |
+| 1d8863...<!-- 1d8863ac3b745f2a705c6b40075a762f3697593bb3e20b922f941cd9902d05ec --> | 2026-12-14 | 1c84fb64...<!-- 1c84fb64-e6c3-4c4e-81c9-9ee4e3790eb3 --> | 2124.23206.0.0 | 10.0.26100.1746 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/66C3AD31cf000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/0040671598054C9092D084B6A43462E51/SnapLayout.pdb) |
+| 593fb6...<!-- 593fb6b21e1685ce9fe111af02797cd8a6aceed7bc441436fb7b2c6e3aa07377 --> | 2026-12-14 | 1c84fb64...<!-- 1c84fb64-e6c3-4c4e-81c9-9ee4e3790eb3 --> | 2024.8604.0.0 | 10.0.26100.6 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/66035A76d9000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/A0F8B964542F4B7ABC86A7C9259FFC771/SnapLayout.pdb) |
 | 539468...<!-- 539468e697c2427ac01d04e9443b7bbc5b1223e50431decda7f5c04b4274f5ee --> | 2026-12-12 | bab760b5...<!-- bab760b5-2105-4bd9-ab02-ea89b4f03f2e --> | 2610.28001.0.0 | 10.0.26100.10248 | [🔴](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6AE267C8d9000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/A43A13365EA14DC08D9395DD0FF718B21/SnapLayout.pdb) |
 | e3197f...<!-- e3197f7699a9b82f8a57a36ad63396e73e87116424ca2ddd682a34cf6aca6a8c --> | 2026-12-12 | bab760b5...<!-- bab760b5-2105-4bd9-ab02-ea89b4f03f2e --> | 2124.19908.0.0 | 10.0.26100.1591 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/66982DA6d0000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/10556621776F4F5EB52EDF090D0DEA1E1/SnapLayout.pdb) |
-| 593fb6...<!-- 593fb6b21e1685ce9fe111af02797cd8a6aceed7bc441436fb7b2c6e3aa07377 --> | 2026-12-12 | bab760b5...<!-- bab760b5-2105-4bd9-ab02-ea89b4f03f2e --> | 2024.8604.0.0 | 10.0.26100.1 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/66035A76d9000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/A0F8B964542F4B7ABC86A7C9259FFC771/SnapLayout.pdb) |
 | 37dee9...<!-- 37dee9c2d173f0b9e2209b8208700637a5cc84a3b873c02b60210fcd107d9251 --> | 2026-12-10 | 3765a692...<!-- 3765a692-3205-48c4-835a-d24ae96af4ab --> | 2608.26000.0.0 | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6A8F5682d8000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/1651B500A0874215AFCBEA2B473672A51/SnapLayout.pdb) |
-| 2bc9b3...<!-- 2bc9b333478a9f1f10b9ad62f10fe8de53afdb811908fb766e449b9f738bd1f6 --> | 2026-12-04 | 1d105b27...<!-- 1d105b27-d647-4405-8feb-29ec5acd7f0d --> | 2611.6002.0.0 | 10.0.26100.10137 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6AEE72C3e3000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/14ACFEEC44D94CBAB4AD26486E18A4E91/SnapLayout.pdb) |
-| 1d8863...<!-- 1d8863ac3b745f2a705c6b40075a762f3697593bb3e20b922f941cd9902d05ec --> | 2026-12-04 | 1d105b27...<!-- 1d105b27-d647-4405-8feb-29ec5acd7f0d --> | 2124.23206.0.0 | 10.0.26100.1746 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/66C3AD31cf000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/0040671598054C9092D084B6A43462E51/SnapLayout.pdb) |
 | 1864ff...<!-- 1864ff7a2fa640b95732d7cb2fad1e69cd0c8d36161c026f8d4eb139869c2586 --> | 2026-11-20 | 8259d05f...<!-- 8259d05f-2b07-4260-8188-f0f0d2523c7a --> | 2610.29000.0.0 | 10.0.26100.10022 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6AE387D8d9000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/201364260F154DC1BDD06589F4137C851/SnapLayout.pdb) |
 
 ### 10.0.22621

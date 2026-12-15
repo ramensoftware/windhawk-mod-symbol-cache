@@ -63,6 +63,12 @@
 
 ## x64 (insider preview builds)
 
+### 10.0.29728
+
+| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
+| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| ed1942...<!-- ed19420db2c6cc55bedf928e7d31030a92343f9192cb0311ad78db410bc029cb --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/AFE5921212d000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/9CDD298BEDBF315B0E242FCE8567B53B1/taskbarcpl.pdb) |
+
 ### 10.0.29716
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -103,11 +109,11 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| ba98aa...<!-- ba98aae6d47b453664f3a586eec40bde8289cd3b316b259c5a03681fb2f07a41 --> | 2026-12-14 | b4f18b97...<!-- b4f18b97-d8bf-4fa8-8c3a-61ba03d4929c --> |  | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/99EA0B6E12e000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/D36B180EC006E645D5AA7516F9373F501/taskbarcpl.pdb) |
+| d7514f...<!-- d7514f3c31b47ea785d043635ca96fefb99f3b3780b805b4e18a85a66898cf47 --> | 2026-12-14 | b4f18b97...<!-- b4f18b97-d8bf-4fa8-8c3a-61ba03d4929c --> | 10.0.28000.7 | 10.0.28000.7 | [🔴](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/1881AC5A12f000/taskbarcpl.dll) | ❓ |
 | a7dbb9...<!-- a7dbb93e82f2fd0b5e65a1f9bf20ef2b30d14b0083eab301081b33e7079d5c33 --> | 2026-12-12 | 0fcd94fe...<!-- 0fcd94fe-c49d-491e-973c-15c50760d735 --> |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/B5B61C2812e000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/FC1D90ED656794956E369D0673E6B4481/taskbarcpl.pdb) |
 | 36712f...<!-- 36712fc2084596588ee380915f656c7fc719c932592728a33835ba35797b3da4 --> | 2026-12-12 | 0fcd94fe...<!-- 0fcd94fe-c49d-491e-973c-15c50760d735 --> | 10.0.28000.1 | 10.0.28000.1 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/981C98B712f000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/F2125D6364210990BBD41A0B9DA006B41/taskbarcpl.pdb) |
-| ba98aa...<!-- ba98aae6d47b453664f3a586eec40bde8289cd3b316b259c5a03681fb2f07a41 --> | 2026-12-04 | f83f95b6...<!-- f83f95b6-3f92-47c1-b9ef-ca12e925adc0 --> |  | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/99EA0B6E12e000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/D36B180EC006E645D5AA7516F9373F501/taskbarcpl.pdb) |
 | 625bb1...<!-- 625bb14f29fe2fa145394b05943a0e8ade7d57ffc34f395d5290ec111b228b80 --> | 2026-12-04 | 422c8f02...<!-- 422c8f02-0670-4a20-b4be-6df672ab86a9 --> | 10.0.28000.2912 | 10.0.28000.2912 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/EECC97A912e000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/9F4126B3B967722FB5B2E8966C630CFA1/taskbarcpl.pdb) |
-| d7514f...<!-- d7514f3c31b47ea785d043635ca96fefb99f3b3780b805b4e18a85a66898cf47 --> | 2026-12-04 | f83f95b6...<!-- f83f95b6-3f92-47c1-b9ef-ca12e925adc0 --> | 10.0.28000.7 | 10.0.28000.7 | [🔴](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/1881AC5A12f000/taskbarcpl.dll) | ❓ |
 | 52d064...<!-- 52d064ec11f36d0a249085f83e981efd1dfa250ae7db6e978c0026495e15ac6f --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> |  | 10.0.28000.1896 | [🔴](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/36A9D1DE12f000/taskbarcpl.dll) | ❓ |
 | c81905...<!-- c819055eb082128a7d0c6ccabbff961ef12a5e4563da89e7bfbc6710ecdf5752 --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
 
@@ -115,13 +121,13 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
+| 3a7037...<!-- 3a7037bf37f3e77edbab28a97c142efa7966bdd55796a72e0bff778946cd26fd --> | 2026-12-14 | 1c84fb64...<!-- 1c84fb64-e6c3-4c4e-81c9-9ee4e3790eb3 --> |  | 10.0.26100.8941 | 🔴 | [🟡](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/00FB227CAB6A36A3B510D9E960CA77E71/taskbarcpl.pdb) |
+| 57e71c...<!-- 57e71c937562e3e06188cc652f8e7cd9909f3953f3084f1c3e65f38612139bf1 --> | 2026-12-14 | 1c84fb64...<!-- 1c84fb64-e6c3-4c4e-81c9-9ee4e3790eb3 --> |  | 10.0.26100.1746 | 🔴 | ❓ |
+| f03f33...<!-- f03f338384948472318908bb1735e66a5c2fa2f6476f445fed0eaedfb83aa5a9 --> | 2026-12-14 | 1c84fb64...<!-- 1c84fb64-e6c3-4c4e-81c9-9ee4e3790eb3 --> | 10.0.26100.6 | 10.0.26100.6 | [🔴](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/06A38DA110a000/taskbarcpl.dll) | ❓ |
 | f78fcf...<!-- f78fcf5f3b0df61c13efffdf3ebdedc4792d68f734fbf089dd0ba5dc610e1634 --> | 2026-12-12 | bab760b5...<!-- bab760b5-2105-4bd9-ab02-ea89b4f03f2e --> | 10.0.26100.8115 | 10.0.26100.8115 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/D316012812e000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/468D974A7C6AEEC75C79ED265D8C02A91/taskbarcpl.pdb) |
 | a949a2...<!-- a949a25d62ad195611df6ea690fddb5a5c2e37b0d404b3cb0555ab1b6f5c1689 --> | 2026-12-12 | bab760b5...<!-- bab760b5-2105-4bd9-ab02-ea89b4f03f2e --> | 10.0.26100.1150 | 10.0.26100.1150 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/7433800610a000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/2033AD7821883B5A1A5292B64A49D4961/taskbarcpl.pdb) |
 | d973cb...<!-- d973cb708ca0d8d4df9d5a472b6a7657d1e8a4f9b0f93d18637c9dcd36618205 --> | 2026-12-12 | bab760b5...<!-- bab760b5-2105-4bd9-ab02-ea89b4f03f2e --> | 10.0.26100.1 | 10.0.26100.1 | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/1404B60210a000/taskbarcpl.dll) | [🟢](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/B93FEFE9A9689630AF4BB8EF2FB5FAF51/taskbarcpl.pdb) |
 | 2589e5...<!-- 2589e5a6027b8947ed59e7fa410505806fbd4f2df2d9610b233b944ceb651f96 --> | 2026-12-04 | 12b40fc3...<!-- 12b40fc3-4def-42c4-8bab-dc8a213a16e6 --> |  | 10.0.26100.8951 | 🔴 | ❓ |
-| 3a7037...<!-- 3a7037bf37f3e77edbab28a97c142efa7966bdd55796a72e0bff778946cd26fd --> | 2026-12-04 | 1d105b27...<!-- 1d105b27-d647-4405-8feb-29ec5acd7f0d --> |  | 10.0.26100.8941 | 🔴 | [🟡](https://msdl.microsoft.com/download/symbols/taskbarcpl.pdb/00FB227CAB6A36A3B510D9E960CA77E71/taskbarcpl.pdb) |
-| 57e71c...<!-- 57e71c937562e3e06188cc652f8e7cd9909f3953f3084f1c3e65f38612139bf1 --> | 2026-12-04 | 1d105b27...<!-- 1d105b27-d647-4405-8feb-29ec5acd7f0d --> |  | 10.0.26100.1746 | 🔴 | ❓ |
-| f03f33...<!-- f03f338384948472318908bb1735e66a5c2fa2f6476f445fed0eaedfb83aa5a9 --> | 2026-12-04 | 1d105b27...<!-- 1d105b27-d647-4405-8feb-29ec5acd7f0d --> | 10.0.26100.6 | 10.0.26100.6 | [🔴](https://msdl.microsoft.com/download/symbols/taskbarcpl.dll/06A38DA110a000/taskbarcpl.dll) | ❓ |
 
 ### 10.0.22621
 

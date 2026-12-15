@@ -1,0 +1,1 @@
+1#1663772496#851968#void __cdecl AddSystemImageIcon(struct _IMAGELIST *,enum SHSTOCKICONID)##AddSystemImageIcon#

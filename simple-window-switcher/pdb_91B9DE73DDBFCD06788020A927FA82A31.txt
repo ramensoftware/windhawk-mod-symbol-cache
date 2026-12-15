@@ -1,0 +1,1 @@
+1#explorer.exe#arm64_3328881001_3362816#protected: void __cdecl CTray::_RaiseDesktop(enum RAISEDESKTOPFLAGS)#164128#protected: void __cdecl CTray::HandlePTPTap(enum SETTING_IDENTIFIER)#714072

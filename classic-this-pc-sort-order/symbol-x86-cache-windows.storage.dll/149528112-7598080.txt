@@ -1,0 +1,1 @@
+1#149528112#7598080#public: virtual long __stdcall CRegFolder::Initialize(struct REGITEMSINFO const *)#1797840#public: virtual long __stdcall CDesktopFolder::ShouldShow(struct IShellFolder *,struct _ITEMIDLIST_ABSOLUTE const *,struct _ITEMID_CHILD const *)#1816496

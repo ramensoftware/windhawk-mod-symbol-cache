@@ -1,0 +1,1 @@
+1#2050230311#1327104#private: enum CORNER_STYLE __cdecl CTopLevelWindow::GetEffectiveCornerStyle(void)#76748

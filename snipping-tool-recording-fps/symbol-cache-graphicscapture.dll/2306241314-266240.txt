@@ -1,0 +1,1 @@
+1#2306241314#266240#public: virtual int __cdecl winrt::impl::produce<struct winrt::Windows::Graphics::Capture::implementation::Direct3D11CaptureFramePool,struct winrt::Windows::Graphics::Capture::IDirect3D11CaptureFramePool>::CreateCaptureSession(void *,void * *)#62304

@@ -1,0 +1,1 @@
+1#taskmgr.exe#arm64_3342776458_6565888#bool __cdecl ImmersiveContextMenuHelper::CanApplyOwnerDrawToMenu(struct HMENU__ *,struct HWND__ *)#868768

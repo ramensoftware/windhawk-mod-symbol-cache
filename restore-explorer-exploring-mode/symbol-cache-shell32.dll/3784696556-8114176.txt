@@ -1,0 +1,1 @@
+1#3784696556#8114176#private: long __cdecl CDUISizerElement::_WriteVisibleToPropBag(int)#306896

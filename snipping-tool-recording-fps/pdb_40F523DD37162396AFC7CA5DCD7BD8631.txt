@@ -1,0 +1,1 @@
+1#graphicscapture.dll#arm64_1537061349_176128#public: virtual int __cdecl winrt::impl::produce<struct winrt::Windows::Graphics::Capture::implementation::Direct3D11CaptureFramePool,struct winrt::Windows::Graphics::Capture::IDirect3D11CaptureFramePool>::CreateCaptureSession(void *,void * *)#83184

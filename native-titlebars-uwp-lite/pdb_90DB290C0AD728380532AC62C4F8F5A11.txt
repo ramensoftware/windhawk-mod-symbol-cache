@@ -1,0 +1,1 @@
+1#udwm.dll#arm64_1759483151_1417216#public: static enum NCAREA_FLAGS __cdecl CTopLevelWindow::GetCurrentStyle(class CWindowData const *,bool)#818192#public: bool __cdecl CWindowData::IsImmersiveWindow(void)const #381744#public: bool __cdecl CWindowData::IsGhostWindow(struct HWND__ * *)const #238560

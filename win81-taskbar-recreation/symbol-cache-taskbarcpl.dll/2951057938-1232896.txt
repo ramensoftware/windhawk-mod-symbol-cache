@@ -1,0 +1,1 @@
+1#2951057938#1232896#protected: virtual bool __cdecl CTaskbarCniCplPage::OnButtonPressed(class DirectUI::Button *)#13024#protected: virtual void __cdecl CTaskbarCniCplPage::OnCancel(void)#13264#protected: virtual bool __cdecl CTaskbarCniCplPage::OnComboboxSelectionChange(class DirectUI::Combobox *)#13568

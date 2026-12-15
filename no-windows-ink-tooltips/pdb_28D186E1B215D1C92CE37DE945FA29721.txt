@@ -1,0 +1,1 @@
+1#udwm.dll#x86-64_2050230311_1327104#public: long __cdecl CTrackingTooltip::Initialize(struct tagPOINT const *,unsigned short *)#895672#public: void __cdecl CTrackingTooltip::Update(struct tagPOINT const *,unsigned short *)#895784#protected: void __cdecl CTrackingTooltip::UpdateTooltipLocation(void)#895932

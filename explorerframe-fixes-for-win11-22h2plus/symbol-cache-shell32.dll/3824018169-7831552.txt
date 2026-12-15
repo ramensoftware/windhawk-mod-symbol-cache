@@ -1,0 +1,1 @@
+1#3824018169#7831552#public: virtual long __cdecl CListViewHost::CreateControl(struct HWND__ *,struct IListControlHost *,struct IViewSettings *)#1610496

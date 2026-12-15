@@ -1,0 +1,1 @@
+1#4294055353#3170304#private: long __cdecl CShellBrowser::_MayTranslateAccelerator(struct tagMSG *,int)#628328

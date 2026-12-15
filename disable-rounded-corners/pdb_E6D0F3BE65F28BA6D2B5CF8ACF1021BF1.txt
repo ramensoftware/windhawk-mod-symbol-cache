@@ -1,0 +1,1 @@
+1#udwm.dll#arm64_2755966681_1454080#private: enum CORNER_STYLE __cdecl CTopLevelWindow::GetEffectiveCornerStyle(void)#370032

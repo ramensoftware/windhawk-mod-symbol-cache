@@ -1,0 +1,1 @@
+1#3211233951#3448832#protected: void __cdecl CInternetToolbar::_ShowBandCommon(struct tagBANDSAVE *,class CBandItemData *,int)#102068

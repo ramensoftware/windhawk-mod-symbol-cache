@@ -1,0 +1,1 @@
+1#taskmgr.exe#arm64_1686566811_6819840#public: long __cdecl WdcDataMonitor::CreateImageListWithResizedImage(void)#1124696#public: long __cdecl WdcDataMonitor::AddResizedIconToImageList(struct HICON__ *,int *)#1122744

@@ -1,0 +1,1 @@
+1#2464773746#2613248#public: int __cdecl CListGroup::GetGroupRect(struct tagRECT *)const #988096#private: void __cdecl CListGroup::_PaintHeader(unsigned long,struct tagNMLVCUSTOMDRAW *)#857680#public: int __cdecl CListGroup::HeaderHeight(void)const #672600#private: void __cdecl CListGroup::_PaintCollapse(struct tagNMLVCUSTOMDRAW *)#1384740

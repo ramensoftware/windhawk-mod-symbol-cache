@@ -1,0 +1,1 @@
+1#winlogon.exe#x86-64_3929721337_1032192#int g_fShutdownResolverDisabled##WluiInformLogonUI#740496#WluiGetShutdownResolverInfo#741168

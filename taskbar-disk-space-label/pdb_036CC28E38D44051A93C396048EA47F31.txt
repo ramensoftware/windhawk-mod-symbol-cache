@@ -1,0 +1,1 @@
+1#taskbar.view.dll#arm64_1794879319_13795328#public: __cdecl winrt::SystemTray::implementation::IconView::IconView(void)#

@@ -1,0 +1,1 @@
+1#comctl32.dll#x86_2289306009_2260992#public: int __thiscall CListGroup::GetGroupRect(struct tagRECT *)const #377126#private: void __thiscall CListGroup::_PaintHeader(unsigned long,struct tagNMLVCUSTOMDRAW *)#392765#public: int __thiscall CListGroup::HeaderHeight(void)const #391459#private: void __thiscall CListGroup::_PaintCollapse(struct tagNMLVCUSTOMDRAW *)#1242944

@@ -1,0 +1,1 @@
+1#2216311551#393216#unsigned short * __stdcall CmdGetBrandingString(unsigned short const *,int)#185484#int __stdcall CmdPutChars(unsigned short const *,int)#56608#void __stdcall PrintPrompt(void)#186986#int __stdcall PutMsg(unsigned int,int,unsigned int,char * *)#40796#int __stdcall Init(unsigned short * *,int)#46778

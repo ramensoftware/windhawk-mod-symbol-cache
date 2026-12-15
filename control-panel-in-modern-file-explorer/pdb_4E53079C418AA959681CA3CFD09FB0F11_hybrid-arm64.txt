@@ -1,0 +1,1 @@
+1;explorerframe.dll;arm64_1427081708_6643712;bool __cdecl IsControlPanel(struct IShellItem *);617384;bool __cdecl UseSeparateProcess(struct IShellItem *);2235832;void __cdecl CopyPropertyFromItemToPropStore(struct _tagpropertykey const &,struct IShellItem2 *,struct IPropertyStore *);2111728

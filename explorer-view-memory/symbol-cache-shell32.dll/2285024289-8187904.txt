@@ -1,0 +1,1 @@
+1#2285024289#8187904#public: virtual long __cdecl CDefView::UIActivate(unsigned int)#642672#long __cdecl CDefView::UIActivate(unsigned int)##private: void __cdecl CDefView::_SwitchToViewModeAndIconSize(enum FOLDERVIEWMODE,int)#3119448#void __cdecl CDefView::_SwitchToViewModeAndIconSize(enum FOLDERVIEWMODE,int)#

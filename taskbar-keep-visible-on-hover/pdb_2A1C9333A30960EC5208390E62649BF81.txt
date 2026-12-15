@@ -1,0 +1,1 @@
+1#taskbar.dll#arm64_977301756_3719168#public: void __cdecl TrayUI::_SetAutoHideTimer(void)#219296#public: void __cdecl TrayUI::_Hide(void)#211376#const CSecondaryTray::`vftable'{for `ISecondaryTray'}#2143080#public: virtual struct HWND__ * __cdecl CSecondaryTray::GetTrayWindow(void)#1462176#private: void __cdecl CSecondaryTray::_AutoHide(bool)#1467840

@@ -1,0 +1,1 @@
+1#taskbar.dll#arm64_1812690508_3706880#public: long __cdecl TrayUI::_SetStuckMonitor(struct HMONITOR__ *)#201656#public: void __cdecl TrayUI::_SetStuckMonitor(struct HMONITOR__ *)#
