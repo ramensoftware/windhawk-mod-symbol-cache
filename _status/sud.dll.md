@@ -131,8 +131,6 @@
 | 22c48e...<!-- 22c48e763f61bd002f3c628a86337bbfe8e3963a782d81e62bdf621180ce89d1 --> | 2026-10-23 | 5486793c...<!-- 5486793c-ef16-4f21-b397-f0321a833424 --> |  | 10.0.28000.3302 | [🔴](https://msdl.microsoft.com/download/symbols/sud.dll/FEAA02A330000/sud.dll) | ❓ |
 | 171aab...<!-- 171aabc6d7b8af9decedcb75883933b2ec4780953ba764fefaff85be1130c4db --> | 2026-10-23 | 22561d30...<!-- 22561d30-8f96-4955-af88-941862e1a719 --> |  | 10.0.28000.3292 | [🔴](https://msdl.microsoft.com/download/symbols/sud.dll/73FADB9D30000/sud.dll) | ❓ |
 | f08c5d...<!-- f08c5db6ebe920df6c22d5d3017262d0dddb784e46f78a05dcffc34cc46bbfd9 --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | [🔴](https://msdl.microsoft.com/download/symbols/sud.dll/2881793230000/sud.dll) | ❓ |
-| a37739...<!-- a377393c7617b14c61782396b3eb9816c1b88c495529bea5861d612b8c5ece18 --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
-| d9069c...<!-- d9069cc24f21598c303adcf05cd3bae46cf2980ae1c5c3c4ee89b1263903937b --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3172 | [🔴](https://msdl.microsoft.com/download/symbols/sud.dll/6F7BE8BA30000/sud.dll) | ❓ |
 
 ### 10.0.26100
 
@@ -154,7 +152,6 @@
 | 582d33...<!-- 582d33f937fe94dbb2e0b28bb11c0b1d965b1debceddca5431f6012ad649da08 --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> |  | 10.0.26100.9756 | [🟢](https://msdl.microsoft.com/download/symbols/sud.dll/8BA8D26B2f000/sud.dll) | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/EB44AA5745CE37BA1307BE767FB563B71/sud.pdb) |
 | 10fcdd...<!-- 10fcdd51c303cdfb84a3a3cf68ef962a5f89f3261865223fdf8dcae47e83088f --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> |  | 10.0.26100.9750 | [🟢](https://msdl.microsoft.com/download/symbols/sud.dll/BF07DC4B2f000/sud.dll) | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/B6B236CA874CF4429D9B441761FF85991/sud.pdb) |
 | f61efd...<!-- f61efd5596dbea4445dcd4532daaedfee271ff8828306d60ea6ff3d5a80bb6eb --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> |  | 10.0.26100.9807 | [🔴](https://msdl.microsoft.com/download/symbols/sud.dll/7F8C7E4B2f000/sud.dll) | ❓ |
-| b62cb3...<!-- b62cb3a11edff325992bddd0294a7c3f9f0ca9421613106d0fd884f899d546cf --> | 2026-10-16 | c3a9b208...<!-- c3a9b208-4ef4-47b9-a35d-c49436347474 --> |  | 10.0.26100.9739 | [🔴](https://msdl.microsoft.com/download/symbols/sud.dll/3DBC98392f000/sud.dll) | ❓ |
 
 ### 10.0.22621
 

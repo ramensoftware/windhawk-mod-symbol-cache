@@ -120,8 +120,6 @@
 | 8274a1...<!-- 8274a106b988425dace0be85ee8be62952b977df6c096d41a59b05885d291e05 --> | 2026-10-23 | 5486793c...<!-- 5486793c-ef16-4f21-b397-f0321a833424 --> |  | 10.0.28000.3302 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthsso.dll/224502D5ea000/securityhealthsso.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSSO.pdb/1C2A3E00E578314863EA356E25ADBF6C1/SecurityHealthSSO.pdb) |
 | e252f9...<!-- e252f95ece167b30e673da2785fa741616e6eddbf20c5d49a04c306b06ffa99a --> | 2026-10-23 | 22561d30...<!-- 22561d30-8f96-4955-af88-941862e1a719 --> |  | 10.0.28000.3292 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthsso.dll/15A3A73Dea000/securityhealthsso.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSSO.pdb/D61446E9EBCB39727F9B020053CD36EA1/SecurityHealthSSO.pdb) |
 | 235d15...<!-- 235d15ddca26efef09feb4cf442d27580bfb231b094a3a8cf5263e50c5875e70 --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | 🔴 | ❓ |
-| 62a0eb...<!-- 62a0eb63e8c67b7074310da5535f9d34e00f581b5883d549e108396dd1e25cce --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
-| 24c748...<!-- 24c74884a57296d3a67036fa64267b15d1af5122c5814f0e9c62506d45acd08e --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthsso.dll/910CC38Eea000/securityhealthsso.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSSO.pdb/B8973ECBAA8BFDF64D5B2B54B4CC6DFE1/SecurityHealthSSO.pdb) |
 
 ### 10.0.26100
 

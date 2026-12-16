@@ -140,9 +140,6 @@
 | 99760b...<!-- 99760b12871604f075677ae33d4b560e64f4edbea8cff330156b8535404b68d1 --> | 2026-10-23 | 5486793c...<!-- 5486793c-ef16-4f21-b397-f0321a833424 --> |  | 10.0.28000.3302 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/49E565DA43000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/6DCFFEBB19233AAC62E569AC3F3A54C41/authui.pdb) |
 | 0e1201...<!-- 0e12019de0fc693961ab8acabcf747dcd4712b103990dff568f0300c7af0fa31 --> | 2026-10-23 | 22561d30...<!-- 22561d30-8f96-4955-af88-941862e1a719 --> |  | 10.0.28000.3292 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/4621FBB143000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/5D0BBA62762914F6AF60FC9066DC46211/authui.pdb) |
 | aadff0...<!-- aadff0992ea766c8459658a52bcb3500d86390763ad249bfa0e10b6f43fb15b8 --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/49886D6F43000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/1663287DD5D16C83E3AD0B2751E56BCE1/authui.pdb) |
-| 44f11d...<!-- 44f11d87276d997f3cf42bc6ba8ce189ffa028f9ac0886808e859957a51a9411 --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
-| 7d54a2...<!-- 7d54a2ff1ef7bf025bdff0703553d84dd0a4bcd292ef89c065a0df87cab53868 --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3262 | 🔴 | ❓ |
-| 12a4b0...<!-- 12a4b055de3ece93c02448da41dd268c975c2ab6db5be85191f69f862ea0ea5d --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3172 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/CB84994B43000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/F98B5A67272F09EC9F445970E11BC4D91/authui.pdb) |
 
 ### 10.0.26100
 
@@ -168,8 +165,6 @@
 | 5ae9db...<!-- 5ae9dbed0759b7161ac0eb9ac80386c0cf86fb5a34b7e0b4fe2094dd0ce49237 --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> |  | 10.0.26100.9807 | 🔴 | ❓ |
 | 8330eb...<!-- 8330ebb9ab628d2365aaec963813a658afce9b657124a3fe1a5a871afc77bd3b --> | 2026-10-23 | d63ae637...<!-- d63ae637-0511-4ee2-a034-5ee555b16788 --> | 10.0.26100.9767 | 10.0.26100.9767 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/F246667E43000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/7DF99AB7721065E1A5F5A046EC522CF21/authui.pdb) |
 | ac61eb...<!-- ac61eb6549c34e2e90455b80f7bdf05e6203a32b4c3bbc9080fa7c462e30fabc --> | 2026-10-23 | e40554cc...<!-- e40554cc-ac0b-4a07-b9a0-701d7893a07e --> |  | 10.0.26100.9756 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/8934947143000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/D3B66A4958B9D107C83B525C350AFBE91/authui.pdb) |
-| 65b544...<!-- 65b544405d581121caac0799e99dad0c6f743210c2c40e5e6b05d9ee517226e4 --> | 2026-10-16 | b7cbe624...<!-- b7cbe624-ae0e-43a7-93e4-b56e624489ee --> | 10.0.26100.9750 | 10.0.26100.9750 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/8496C60743000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/65F295FECEC27243A81A9B26B5CA0F821/authui.pdb) |
-| 3d1a6c...<!-- 3d1a6c747215d0680616ed0d5640d61692cf5decad0a16f34ff07bff311c5b47 --> | 2026-10-16 | c3a9b208...<!-- c3a9b208-4ef4-47b9-a35d-c49436347474 --> |  | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/authui.dll/BF6CDEBB43000/authui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/authui.pdb/74A4A61502FA263E1385A354DFAC39081/authui.pdb) |
 
 ### 10.0.22621
 

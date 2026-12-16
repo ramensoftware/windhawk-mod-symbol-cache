@@ -1,1 +1,0 @@
-1#taskbar.dll#x86-64_4177174496_3223552#const TrayUI::`vftable'{for `ITrayComponentHost'}#1937328#public: void __cdecl TrayUI::_Hide(void)#472664#public: virtual void __cdecl TrayUI::Unhide(enum TrayCommon::TrayUnhideFlags,enum TrayCommon::UnhideRequest)#469472#public: virtual __int64 __cdecl TrayUI::WndProc(struct HWND__ *,unsigned int,unsigned __int64,__int64,bool *)#97792

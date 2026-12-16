@@ -130,8 +130,6 @@
 | ee0530...<!-- ee05305adf44cfb6ca6db92f25e2f179b18519968e4b623e8d7b12eaf73ba41c --> | 2026-10-23 | 5486793c...<!-- 5486793c-ef16-4f21-b397-f0321a833424 --> | 10.0.28000.3302 | 10.0.28000.3302 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/B2CF31B9d0000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/F3EF0687F8D42EB3680F7767CAAA22841/regedit.pdb) |
 | df9a8b...<!-- df9a8bb726f4e728a2c59bca9def4f2db3b9ee2bf2a8c4d950643c716c7a5c8a --> | 2026-10-23 | 22561d30...<!-- 22561d30-8f96-4955-af88-941862e1a719 --> |  | 10.0.28000.3292 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/6F74F232d0000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/37C4402356D3830A66C4A7B7945F43241/regedit.pdb) |
 | 311bee...<!-- 311bee243f194761d2ebb182ab77092be0c2aecd3b00309ff65f333bd05bfa71 --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> | 10.0.28000.3032 | 10.0.28000.3032 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/9B732673d0000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/C7B10EBBC9009F65699A9059C4E2CA521/regedit.pdb) |
-| 40421f...<!-- 40421ffb274c87ef7eefbf3e62a45b399849e493ab2c2e7ca42a027750fe803f --> | 2026-10-16 | fc519353...<!-- fc519353-e665-48ed-9f00-6c8473ad43a0 --> |  | 10.0.28000.3351 | 🔴 | ❓ |
-| eaab0d...<!-- eaab0df1b2b5135a7837a56d97f2c51cf69b4675bc37effa2f69c526d06e8c0d --> | 2026-10-16 | fc27c714...<!-- fc27c714-c711-4a26-808c-b5073c5186a7 --> |  | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/89203355d0000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/6DD4C340A5F937E211C3CD4CB89404041/regedit.pdb) |
 
 ### 10.0.26100
 
