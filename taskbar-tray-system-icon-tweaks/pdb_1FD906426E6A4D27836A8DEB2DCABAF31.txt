@@ -1,0 +1,1 @@
+1#systemtray.dll#arm64_1782772300_2711552#public: __cdecl winrt::SystemTray::implementation::IconView::IconView(void)#258448#private: static void __cdecl winrt::SystemTray::implementation::SystemTrayFrame::ConfigureWrapGridColumns(struct winrt::Windows::UI::Xaml::DependencyObject const &,unsigned int,double)#649920

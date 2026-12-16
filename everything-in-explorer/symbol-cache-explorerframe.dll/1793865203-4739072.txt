@@ -1,0 +1,1 @@
+1#1793865203#4739072#public: virtual long __cdecl CSearchBox::SetSearchText(unsigned short const *,enum tagSBSST_FLAGS)#178912#?SetSearchText@CSearchBox@@UEAAJPEBGW4tagSBSST_FLAGS@@@Z#

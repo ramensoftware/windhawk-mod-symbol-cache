@@ -1,0 +1,1 @@
+1#windows.storage.dll#x86_1687117368_7385088#private: unsigned int __cdecl CViewSettings::_GetMinimumColumnWidth(unsigned int)##unsigned int __cdecl CViewSettings::_GetMinimumColumnWidth(unsigned int)##private: unsigned int __thiscall CViewSettings::_GetMinimumColumnWidth(unsigned int)#2062481#unsigned int __thiscall CViewSettings::_GetMinimumColumnWidth(unsigned int)#

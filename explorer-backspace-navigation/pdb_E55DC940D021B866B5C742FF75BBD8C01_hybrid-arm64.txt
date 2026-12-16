@@ -1,0 +1,1 @@
+1;explorerframe.dll;arm64_3886964900_6217728;private: long __cdecl CShellBrowser::_MayTranslateAccelerator(struct tagMSG *,int);311680

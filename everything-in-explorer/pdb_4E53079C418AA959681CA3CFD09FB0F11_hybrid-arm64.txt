@@ -1,0 +1,1 @@
+1;explorerframe.dll;arm64_1427081708_6643712;public: virtual long __cdecl CSearchBox::SetSearchText(unsigned short const *,enum tagSBSST_FLAGS);489120;?SetSearchText@CSearchBox@@UEAAJPEBGW4tagSBSST_FLAGS@@@Z;

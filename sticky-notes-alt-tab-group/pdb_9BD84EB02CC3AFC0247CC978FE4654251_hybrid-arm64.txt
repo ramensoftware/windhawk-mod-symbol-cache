@@ -1,0 +1,1 @@
+1;desktopswitcherdatamodel.dll;arm64_80670450_770048;public: virtual long __cdecl WindowThumbnailFactoryBase::get_SourceSize(struct Windows::Foundation::Size *);37248;public: virtual long __cdecl WindowThumbnailFactoryBase::get_Bounds(struct Windows::Foundation::Rect *);127120

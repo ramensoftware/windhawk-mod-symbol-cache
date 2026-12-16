@@ -1,0 +1,1 @@
+1#4240265679#671744#private: void __cdecl DuVisual::xrDrawFull(struct PaintInfo *)#8992
