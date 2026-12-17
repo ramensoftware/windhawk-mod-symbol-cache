@@ -1,1 +1,1 @@
-1#1782772035#2093056#public: __cdecl winrt::SystemTray::implementation::IconView::IconView(void)#232772
+1#1782772035#2093056#public: __cdecl winrt::SystemTray::implementation::IconView::IconView(void)#232772#private: static void __cdecl winrt::SystemTray::implementation::SystemTrayFrame::ConfigureWrapGridColumns(struct winrt::Windows::UI::Xaml::DependencyObject const &,unsigned int,double)#589824
