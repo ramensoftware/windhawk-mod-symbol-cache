@@ -1,0 +1,1 @@
+1#explorer.exe#x86-64_2425388881_3407872#private: int __cdecl CTray::RecomputeWorkArea(struct HMONITOR__ *,struct tagRECT *)#28664#public: virtual void __cdecl CTray::RecomputeAllWorkareas(void)#535968#struct CTrayStatic c_trayStatic#2600576

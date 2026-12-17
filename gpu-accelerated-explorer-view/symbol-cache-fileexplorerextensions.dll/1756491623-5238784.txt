@@ -1,0 +1,1 @@
+1#1756491623#5238784#public: void __cdecl winrt::FileExplorerExtensions::implementation::CommandBarItemVM::IsEnabled(bool)#112272#public: bool __cdecl winrt::FileExplorerExtensions::implementation::CommandBarItemVM::IsEnabled(void)const #113584#public: struct winrt::hstring __cdecl winrt::FileExplorerExtensions::implementation::CommandBarItemVM::Id(void)const #574832

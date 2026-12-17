@@ -1,0 +1,1 @@
+1#3066250234#6860800#bool __stdcall ImmersiveContextMenuHelper::CanApplyOwnerDrawToMenu(struct HMENU__ *,struct HWND__ *)#5992928

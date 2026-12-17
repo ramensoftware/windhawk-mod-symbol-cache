@@ -1,0 +1,1 @@
+1#2776125666#3448832#public: void __cdecl UIMarqueeSelector::StartMarquee(struct tagPOINT,class DirectUI::Element *,enum INITIALSELECTION,enum CLICKBUTTON,enum __MIDL___MIDL_itf_itemsview_0000_0004_0001,class UIItem *)#748228#public: void __cdecl UIMarqueeSelector::EndMarquee(void)#749276

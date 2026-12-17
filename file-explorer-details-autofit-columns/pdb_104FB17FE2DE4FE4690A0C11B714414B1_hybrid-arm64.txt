@@ -1,0 +1,1 @@
+1;explorerframe.dll;arm64_2807870386_6893568;public: virtual long __cdecl CBrowserHost::Refresh(long);1610576;public: virtual long __thiscall CBrowserHost::Refresh(long);
