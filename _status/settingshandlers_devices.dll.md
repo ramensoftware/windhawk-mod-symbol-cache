@@ -129,7 +129,6 @@
 | 98b259...<!-- 98b259935d4eb42efb3256a77e86bcc63c60f9d5814da0ca02fb475682e39936 --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> |  | 10.0.28000.3231 | [🔴](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/D31BFABAec000/settingshandlers_devices.dll) | ❓ |
 | 877591...<!-- 8775916e8417a8e7fe45462b6ae98ff9df7075081fa883f6e5b7a05a09042d68 --> | 2026-10-23 | 5486793c...<!-- 5486793c-ef16-4f21-b397-f0321a833424 --> |  | 10.0.28000.3302 | [🔴](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/BCD97AF2e4000/settingshandlers_devices.dll) | ❓ |
 | 7b26b6...<!-- 7b26b6afe7485492f5b44c3bce15ed3586876bcc764e5e53a5e89ee57283e35c --> | 2026-10-23 | 22561d30...<!-- 22561d30-8f96-4955-af88-941862e1a719 --> |  | 10.0.28000.3292 | [🔴](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/679E75F1e4000/settingshandlers_devices.dll) | ❓ |
-| 40ef1b...<!-- 40ef1be36c793ae9a645afa24dd516c784d89280d7dc628275c0e5007f6844df --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> | 10.0.28000.3032 | 10.0.28000.3032 | [🔴](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/D14DF9B9e8000/settingshandlers_devices.dll) | ❓ |
 
 ### 10.0.26100
 

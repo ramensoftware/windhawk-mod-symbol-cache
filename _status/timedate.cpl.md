@@ -133,7 +133,6 @@
 | 286fc0...<!-- 286fc0db1a75acbcd3540781f8ae568982719667f9f4fc1b837a1906d50305ef --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/E5438C1F43000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/993D158B1A282DA1E975FD6A3A83DB8D1/timedate.pdb) |
 | 8fc327...<!-- 8fc327768ab2dd24c07764ac38c527b7f6dd83d6858c2e4b02c31208ef405290 --> | 2026-10-23 | 5486793c...<!-- 5486793c-ef16-4f21-b397-f0321a833424 --> |  | 10.0.28000.3302 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/766F133F43000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/5D7A7FC36648FD3644EB63018EA7353F1/timedate.pdb) |
 | 8278e8...<!-- 8278e85263888bf632d80b5055ea65a9acec97fd370fa7b5b1ee04661be0fba0 --> | 2026-10-23 | 22561d30...<!-- 22561d30-8f96-4955-af88-941862e1a719 --> |  | 10.0.28000.3292 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/077B28AF43000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/CEE3301CD41F2C2BEC49D32D0E57152C1/timedate.pdb) |
-| 722073...<!-- 7220738cfdb83b4a3fca65b04a672b3fa203e3506d8298ad33c5bbf84e7055b5 --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/B1B7735143000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/6A5A05F70119666C89E1E26FEBE9B25A1/timedate.pdb) |
 
 ### 10.0.26100
 

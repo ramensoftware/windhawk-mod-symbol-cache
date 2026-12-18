@@ -122,7 +122,6 @@
 | 308cae...<!-- 308caeee4c0706a8ab67c5e0aa0ac21926239711c5017561be97e0c9dfbb01f3 --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 10.0.28000.2804 | 10.0.28000.2804 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/41F3FE9270000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/3576505AD3843B138C980A8CAC1913751/cmd.pdb) |
 | 17d10d...<!-- 17d10d1a479383593706a9546469914cfbdb392c6b67913558d3741ba70d85a4 --> | 2026-10-23 | 5486793c...<!-- 5486793c-ef16-4f21-b397-f0321a833424 --> | 10.0.28000.3302 | 10.0.28000.3302 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/447CA2226e000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/DA61B028388C3156503DF9A32899E6C51/cmd.pdb) |
 | ff5679...<!-- ff5679226267d8f7b97a5fedb533efd43d66503b0cb6254928398f1bb5f5ff86 --> | 2026-10-23 | 22561d30...<!-- 22561d30-8f96-4955-af88-941862e1a719 --> | 10.0.28000.3292 | 10.0.28000.3292 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/D754CE4E6e000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/2841B947405EF7A890CF4920104026FF1/cmd.pdb) |
-| 243ecc...<!-- 243ecc11962beea09dfb7c8a8e9fcd38b08a9f88336f822377b6613ae401501c --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> | 10.0.28000.3181 | 10.0.28000.3181 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/2AF2C26D6e000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/28FF96DC0F16071DEB7B551B30E1B2F11/cmd.pdb) |
 
 ### 10.0.26100
 

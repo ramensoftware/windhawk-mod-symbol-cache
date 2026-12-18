@@ -132,7 +132,6 @@
 | 5c8c26...<!-- 5c8c26a5ae1b9fa96e1538d08d381692b8e222827156c26f664d6bd096f99aad --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> |  | 10.0.28000.2804 | [🔴](https://msdl.microsoft.com/download/symbols/graphicscapture.dll/C098B91E43000/graphicscapture.dll) | ❓ |
 | c87e84...<!-- c87e8491e1f1a76a8fbf17632882b3d16705c6231a64d20b8184955c90c57282 --> | 2026-10-23 | 5486793c...<!-- 5486793c-ef16-4f21-b397-f0321a833424 --> |  | 10.0.28000.3302 | [🔴](https://msdl.microsoft.com/download/symbols/graphicscapture.dll/AC89D14942000/graphicscapture.dll) | ❓ |
 | a73ca7...<!-- a73ca726e0226f1e8399240bd2c4355178f70163b0a8451c1db5f0ea242200a5 --> | 2026-10-23 | 22561d30...<!-- 22561d30-8f96-4955-af88-941862e1a719 --> |  | 10.0.28000.3292 | [🔴](https://msdl.microsoft.com/download/symbols/graphicscapture.dll/F17A804342000/graphicscapture.dll) | ❓ |
-| 0dd978...<!-- 0dd9786073fb3788de5c2fcda97e145a6504d2142586b6c491b39685b624cca5 --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | [🔴](https://msdl.microsoft.com/download/symbols/graphicscapture.dll/E627DD6640000/graphicscapture.dll) | ❓ |
 
 ### 10.0.26100
 

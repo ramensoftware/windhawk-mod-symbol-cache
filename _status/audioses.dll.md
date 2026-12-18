@@ -144,7 +144,6 @@
 | bd758f...<!-- bd758f32d1184a9218f16529854f69b47dd121804200dc66ce6bc288ab15e060 --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 10.0.28000.3086 | 10.0.28000.3086 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/1D06E9031c2000/audioses.dll) | ❓ |
 | 733125...<!-- 7331256de45ee9920d240f68d55e0b7a1ad7f37813eb702957689cde8f39c3d5 --> | 2026-10-23 | 5486793c...<!-- 5486793c-ef16-4f21-b397-f0321a833424 --> |  | 10.0.28000.3302 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/B0707C941bb000/audioses.dll) | ❓ |
 | 88343b...<!-- 88343beb3b1587a7664de72c7dd1579ee15be7ff9646c169187ad132fe239dcf --> | 2026-10-23 | 22561d30...<!-- 22561d30-8f96-4955-af88-941862e1a719 --> |  | 10.0.28000.3292 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/62E453D61bc000/audioses.dll) | ❓ |
-| 910c27...<!-- 910c27f6cf3ffd3429cc5b8e78b552dc11ddb868a036ead401874c80269edf70 --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | [🔴](https://msdl.microsoft.com/download/symbols/audioses.dll/B98F70A91bf000/audioses.dll) | ❓ |
 
 ### 10.0.26100
 

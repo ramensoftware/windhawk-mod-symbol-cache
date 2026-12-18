@@ -140,7 +140,6 @@
 | b8616f...<!-- b8616f540e81f7f8492898611fb19148006aa6662449d8626040c481fcd8153f --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 10.0.28000.3086 | 10.0.28000.3086 | [🔴](https://msdl.microsoft.com/download/symbols/inputswitch.dll/6A340763d5000/inputswitch.dll) | ❓ |
 | 47aba2...<!-- 47aba2ad410d948c0e4b2c7da7142c915176d88a4d9c5303b4fe895542425a55 --> | 2026-10-23 | 5486793c...<!-- 5486793c-ef16-4f21-b397-f0321a833424 --> |  | 10.0.28000.3302 | [🔴](https://msdl.microsoft.com/download/symbols/inputswitch.dll/F9DAEEE2d6000/inputswitch.dll) | ❓ |
 | 28e8c8...<!-- 28e8c894c9f1fa44057805e4fc5cce773adf79ce1440171f694c4eca989d6de1 --> | 2026-10-23 | 22561d30...<!-- 22561d30-8f96-4955-af88-941862e1a719 --> |  | 10.0.28000.3292 | [🔴](https://msdl.microsoft.com/download/symbols/inputswitch.dll/C3546482d6000/inputswitch.dll) | ❓ |
-| 665bb0...<!-- 665bb094b882797f2bead0a06139ed0a1cbd4d86cf8276f447aa7b2836baa73b --> | 2026-10-18 | 10188b6c...<!-- 10188b6c-6fec-4be3-b7e8-744c398e9a35 --> |  | 10.0.28000.3181 | [🔴](https://msdl.microsoft.com/download/symbols/inputswitch.dll/0E77F76Dd6000/inputswitch.dll) | ❓ |
 
 ### 10.0.26100
 
