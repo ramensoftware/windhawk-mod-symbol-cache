@@ -51,7 +51,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| f27dd2...<!-- f27dd24d1d10a20997ab7f1302b756a10f273f049458bdc10001d982d9ab5fcb --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/museuxdocked.dll/B162746319000/museuxdocked.dll) | [🟢](https://msdl.microsoft.com/download/symbols/MuseUxDocked.pdb/A911267D8DF116EA9B63EAC6E5CD31AB1/MuseUxDocked.pdb) |
+| f27dd2...<!-- f27dd24d1d10a20997ab7f1302b756a10f273f049458bdc10001d982d9ab5fcb --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/museuxdocked.dll/B162746319000/museuxdocked.dll) | [🟢](https://msdl.microsoft.com/download/symbols/MuseUxDocked.pdb/A911267D8DF116EA9B63EAC6E5CD31AB1/MuseUxDocked.pdb) |
 
 ### 10.0.29716
 

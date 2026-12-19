@@ -71,7 +71,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 4777f6...<!-- 4777f6e29fc1ca4d505fed06af253120e6f156d4985913645b077dfcc57cd463 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/sndvol.exe/D1F718F548000/sndvol.exe) | [🟢](https://msdl.microsoft.com/download/symbols/SndVol.pdb/0704687696DD1EA10ED884D63EB2D3E81/SndVol.pdb) |
+| 4777f6...<!-- 4777f6e29fc1ca4d505fed06af253120e6f156d4985913645b077dfcc57cd463 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/sndvol.exe/D1F718F548000/sndvol.exe) | [🟢](https://msdl.microsoft.com/download/symbols/SndVol.pdb/0704687696DD1EA10ED884D63EB2D3E81/SndVol.pdb) |
 
 ### 10.0.29716
 

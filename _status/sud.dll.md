@@ -77,7 +77,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 7b5aa3...<!-- 7b5aa3e8b1c853f36f04d9fa4558f03568bf2af0b62f73ae104c3d964e8b6291 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/sud.dll/AE3FFE412d000/sud.dll) | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/AB24753F3655A6D13A05BAE9E7A528BE1/sud.pdb) |
+| 7b5aa3...<!-- 7b5aa3e8b1c853f36f04d9fa4558f03568bf2af0b62f73ae104c3d964e8b6291 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/sud.dll/AE3FFE412d000/sud.dll) | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/AB24753F3655A6D13A05BAE9E7A528BE1/sud.pdb) |
 
 ### 10.0.29716
 

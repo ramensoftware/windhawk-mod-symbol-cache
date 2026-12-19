@@ -191,7 +191,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| d9c082...<!-- d9c082a41f13d239e1141a86211cabea61782417d8bd25abd4594ae5843cedf5 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 5.82 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/F18A2D69bd000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32v582.pdb/1BA3346838069A19673A1113F5B99DD21/comctl32v582.pdb) |
+| d9c082...<!-- d9c082a41f13d239e1141a86211cabea61782417d8bd25abd4594ae5843cedf5 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 5.82 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/F18A2D69bd000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32v582.pdb/1BA3346838069A19673A1113F5B99DD21/comctl32v582.pdb) |
 
 ### 10.0.29716
 
@@ -344,7 +344,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 064228...<!-- 064228b20dd98834d5426eed3ab78c938336b5afa13f9d530665245ed8dc114b --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 6.10 | 6.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/92E9767227e000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/FA8D9B74946D86DD49A3990F6F7FCA801/comctl32.pdb) |
+| 064228...<!-- 064228b20dd98834d5426eed3ab78c938336b5afa13f9d530665245ed8dc114b --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 6.10 | 6.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/92E9767227e000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/FA8D9B74946D86DD49A3990F6F7FCA801/comctl32.pdb) |
 
 ### 6.0.29716
 

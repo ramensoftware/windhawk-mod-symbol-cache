@@ -67,7 +67,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 9263e6...<!-- 9263e6cf3fd0bc913303f7379f754e097a11afbe8d0a5fa3a67b0e9580aee1d2 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthsystray.exe/4F2A7D312f000/securityhealthsystray.exe) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSystray.pdb/B4CC3C207DD85C2C9539FF6C4636D51F1/SecurityHealthSystray.pdb) |
+| 9263e6...<!-- 9263e6cf3fd0bc913303f7379f754e097a11afbe8d0a5fa3a67b0e9580aee1d2 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthsystray.exe/4F2A7D312f000/securityhealthsystray.exe) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSystray.pdb/B4CC3C207DD85C2C9539FF6C4636D51F1/SecurityHealthSystray.pdb) |
 
 ### 10.0.29716
 

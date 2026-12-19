@@ -85,7 +85,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| e8f2e3...<!-- e8f2e3fbc125104f8f1f14e2082c3578d3143d4a6646d6496ed7fdf92515bda1 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/13D110F31bd000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/801A029ECD493742535091CD23BA7B391/audioses.pdb) |
+| e8f2e3...<!-- e8f2e3fbc125104f8f1f14e2082c3578d3143d4a6646d6496ed7fdf92515bda1 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/audioses.dll/13D110F31bd000/audioses.dll) | [🟢](https://msdl.microsoft.com/download/symbols/audioses.pdb/801A029ECD493742535091CD23BA7B391/audioses.pdb) |
 
 ### 10.0.29716
 

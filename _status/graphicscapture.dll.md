@@ -75,7 +75,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| cc96fe...<!-- cc96fef107b5f464cb8aafebd0a4b77fedbe53f69438a090db04817b3ab20735 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/graphicscapture.dll/AC66921742000/graphicscapture.dll) | [🟢](https://msdl.microsoft.com/download/symbols/GraphicsCapture.pdb/2DC32AFCDC46714B155DF09976777BED1/GraphicsCapture.pdb) |
+| cc96fe...<!-- cc96fef107b5f464cb8aafebd0a4b77fedbe53f69438a090db04817b3ab20735 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/graphicscapture.dll/AC66921742000/graphicscapture.dll) | [🟢](https://msdl.microsoft.com/download/symbols/GraphicsCapture.pdb/2DC32AFCDC46714B155DF09976777BED1/GraphicsCapture.pdb) |
 
 ### 10.0.29716
 

@@ -73,7 +73,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| f22691...<!-- f22691c30e844a27709728c2176dd2ed60457db18595d96bf56405e69161da79 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/6201CF5B198000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/D8AFB64BA948236FFF6C17EA231C4CFA1/windows.ui.fileexplorer.pdb) |
+| f22691...<!-- f22691c30e844a27709728c2176dd2ed60457db18595d96bf56405e69161da79 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/6201CF5B198000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/D8AFB64BA948236FFF6C17EA231C4CFA1/windows.ui.fileexplorer.pdb) |
 
 ### 10.0.29716
 

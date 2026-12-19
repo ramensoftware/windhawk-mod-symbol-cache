@@ -55,7 +55,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 459e6a...<!-- 459e6af8eea5d89add5be618e14bb2c40448177d9281dd5a68633bba4c461dff --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 2610.6004.0.0 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/startmenu.dll/6AC56B4A4b8000/startmenu.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartMenu.pdb/393BE6F0DC7C44538CA933BB330725B41/StartMenu.pdb) |
+| 459e6a...<!-- 459e6af8eea5d89add5be618e14bb2c40448177d9281dd5a68633bba4c461dff --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 2610.6004.0.0 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/startmenu.dll/6AC56B4A4b8000/startmenu.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartMenu.pdb/393BE6F0DC7C44538CA933BB330725B41/StartMenu.pdb) |
 
 ### 10.0.29712
 

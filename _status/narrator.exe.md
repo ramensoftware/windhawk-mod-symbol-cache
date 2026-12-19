@@ -85,7 +85,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 627af2...<!-- 627af202849459daf18fba4089a1d751bec40e633a12359894d6042f70914a39 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/BB0B90A911d000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/434AF2883316104109E0066B9B095FB81/Narrator.pdb) |
+| 627af2...<!-- 627af202849459daf18fba4089a1d751bec40e633a12359894d6042f70914a39 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/BB0B90A911d000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/434AF2883316104109E0066B9B095FB81/Narrator.pdb) |
 
 ### 10.0.29716
 

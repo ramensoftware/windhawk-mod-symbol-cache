@@ -91,7 +91,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| a9317f...<!-- a9317f03d965ec15fb06612d76673729dc0a76a540fe7c33c2f23f1f63a63062 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 7.0.29728.1002 | 7.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/069D55CDf4000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/0B83B791E6918383D4AFC1190C3903CF1/propsys.pdb) |
+| a9317f...<!-- a9317f03d965ec15fb06612d76673729dc0a76a540fe7c33c2f23f1f63a63062 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 7.0.29728.1002 | 7.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/069D55CDf4000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/0B83B791E6918383D4AFC1190C3903CF1/propsys.pdb) |
 
 ### 7.0.29716
 

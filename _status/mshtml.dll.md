@@ -95,7 +95,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 20dac0...<!-- 20dac048bf67555e8497bf75152fdd27c75e59406d15b9ce854655778c35d318 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 11.00.29728.1002 | 11.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.dll/9927F11B16d8000/mshtml.dll) | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.pdb/F57710080F030D692D98C1B2EF8C6C811/mshtml.pdb) |
+| 20dac0...<!-- 20dac048bf67555e8497bf75152fdd27c75e59406d15b9ce854655778c35d318 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 11.00.29728.1002 | 11.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.dll/9927F11B16d8000/mshtml.dll) | [🟢](https://msdl.microsoft.com/download/symbols/mshtml.pdb/F57710080F030D692D98C1B2EF8C6C811/mshtml.pdb) |
 
 ### 11.0.29716
 

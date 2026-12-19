@@ -77,7 +77,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 09f30d...<!-- 09f30d0aaccf0cf262923a3d059acaec66a8de46ec4977428b663f999f70a385 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/3AC56B9Ed4000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/82ACE0378EBBDE5B376418924B51C6811/FveWiz.pdb) |
+| 09f30d...<!-- 09f30d0aaccf0cf262923a3d059acaec66a8de46ec4977428b663f999f70a385 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/3AC56B9Ed4000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/82ACE0378EBBDE5B376418924B51C6811/FveWiz.pdb) |
 
 ### 10.0.29716
 

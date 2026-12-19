@@ -85,7 +85,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 2776c2...<!-- 2776c287ad6c0b963b447d9604fde5a15634df5dfc000caf75872c139e48e0ef --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/B20435BC1a1000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/57DC9869AAF300E70CB43DC87BE844311/DUI70.pdb) |
+| 2776c2...<!-- 2776c287ad6c0b963b447d9604fde5a15634df5dfc000caf75872c139e48e0ef --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/B20435BC1a1000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/57DC9869AAF300E70CB43DC87BE844311/DUI70.pdb) |
 
 ### 10.0.29716
 

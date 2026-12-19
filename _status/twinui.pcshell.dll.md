@@ -89,7 +89,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 7922c5...<!-- 7922c5bedbbc30bb91bfd51d7dee62e804ffd8aa044e9f6f5490a12d8f9acb83 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.dll/232A3DCE9b9000/twinui.pcshell.dll) | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/9AE600C440BC7548FF9685F5B4BB8E8A1/twinui.pcshell.pdb) |
+| 7922c5...<!-- 7922c5bedbbc30bb91bfd51d7dee62e804ffd8aa044e9f6f5490a12d8f9acb83 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.dll/232A3DCE9b9000/twinui.pcshell.dll) | [🟢](https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/9AE600C440BC7548FF9685F5B4BB8E8A1/twinui.pcshell.pdb) |
 
 ### 10.0.29716
 

@@ -78,7 +78,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 61ace1...<!-- 61ace189e8c808c380d182c25d4526c090425dac4662ed1828747b1e309c4b24 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/cbdhsvc.dll/AE743E19d7000/cbdhsvc.dll) | [🟢](https://msdl.microsoft.com/download/symbols/CBDHSvc.pdb/8A3B90DCBFDBDF6E4F045F2F8B5C09521/CBDHSvc.pdb) |
+| 61ace1...<!-- 61ace189e8c808c380d182c25d4526c090425dac4662ed1828747b1e309c4b24 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/cbdhsvc.dll/AE743E19d7000/cbdhsvc.dll) | [🟢](https://msdl.microsoft.com/download/symbols/CBDHSvc.pdb/8A3B90DCBFDBDF6E4F045F2F8B5C09521/CBDHSvc.pdb) |
 
 ### 10.0.29716
 

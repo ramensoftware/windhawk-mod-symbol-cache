@@ -53,7 +53,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 990975...<!-- 990975253702bf0392fe92b1bca920c392b852ce333a72d17733a6d4e206eb2d --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 2610.2001.0.0 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6ABFC45Ad5000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/B859F6F27EEC4813B4BCB0C53FAFE8691/SnapLayout.pdb) |
+| 990975...<!-- 990975253702bf0392fe92b1bca920c392b852ce333a72d17733a6d4e206eb2d --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 2610.2001.0.0 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/snaplayout.dll/6ABFC45Ad5000/snaplayout.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SnapLayout.pdb/B859F6F27EEC4813B4BCB0C53FAFE8691/SnapLayout.pdb) |
 
 ### 10.0.29712
 

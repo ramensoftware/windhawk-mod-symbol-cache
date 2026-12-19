@@ -84,7 +84,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| c68b4a...<!-- c68b4a735684908c1be29e454bd54fa871de20c043950c200b7b9e269b0c912d --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/uxinit.dll/58E0643836000/uxinit.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UXInit.pdb/3974A672B4A70A614A9155133DFE547F1/UXInit.pdb) |
+| c68b4a...<!-- c68b4a735684908c1be29e454bd54fa871de20c043950c200b7b9e269b0c912d --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/uxinit.dll/58E0643836000/uxinit.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UXInit.pdb/3974A672B4A70A614A9155133DFE547F1/UXInit.pdb) |
 
 ### 10.0.29716
 

@@ -111,7 +111,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 3aa280...<!-- 3aa280e589a13371fbf095544f0c5fe5792676c030b3867e0c1444ccd82fabea --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/5C1C49351d5000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/567B363A42308C0C67B04A8A44FDD0431/user32.pdb) |
+| 3aa280...<!-- 3aa280e589a13371fbf095544f0c5fe5792676c030b3867e0c1444ccd82fabea --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/user32.dll/5C1C49351d5000/user32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/user32.pdb/567B363A42308C0C67B04A8A44FDD0431/user32.pdb) |
 
 ### 10.0.29716
 

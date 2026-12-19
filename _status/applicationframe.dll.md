@@ -80,7 +80,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| dbdf4c...<!-- dbdf4ca36993dbe508bd7aea0be7f0fd3293607e42f0b148f2c00ab3936ff20f --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/applicationframe.dll/9B062265ae000/applicationframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/9F87191E7AB674A92A2384EAC668B9031/ApplicationFrame.pdb) |
+| dbdf4c...<!-- dbdf4ca36993dbe508bd7aea0be7f0fd3293607e42f0b148f2c00ab3936ff20f --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/applicationframe.dll/9B062265ae000/applicationframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/9F87191E7AB674A92A2384EAC668B9031/ApplicationFrame.pdb) |
 
 ### 10.0.29716
 

@@ -81,7 +81,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| bff7b2...<!-- bff7b2ff9608154639c4bd59fc6cff44b1220792adfdcd95823905841dc09f4e --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/73FB46245f000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/8D16036E9E29308D29A07339BF3026C71/Windows.UI.BlockedShutdown.pdb) |
+| bff7b2...<!-- bff7b2ff9608154639c4bd59fc6cff44b1220792adfdcd95823905841dc09f4e --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.blockedshutdown.dll/73FB46245f000/windows.ui.blockedshutdown.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.UI.BlockedShutdown.pdb/8D16036E9E29308D29A07339BF3026C71/Windows.UI.BlockedShutdown.pdb) |
 
 ### 10.0.29716
 

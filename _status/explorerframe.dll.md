@@ -94,7 +94,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 0df989...<!-- 0df9897ade461d32f0f801941ea7b9a78aac9f03e36a125aa7c70093221336fc --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/FFF215B9306000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/841382EF016EE8F46656817D484FE1E01/ExplorerFrame.pdb) |
+| 0df989...<!-- 0df9897ade461d32f0f801941ea7b9a78aac9f03e36a125aa7c70093221336fc --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/FFF215B9306000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/841382EF016EE8F46656817D484FE1E01/ExplorerFrame.pdb) |
 
 ### 10.0.29716
 

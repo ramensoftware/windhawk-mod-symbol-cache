@@ -79,7 +79,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 9f3048...<!-- 9f3048bb7c4305c03e9cedae9eb8a6e87488d05a5a0d36bd8d96dac82a287053 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/C330072D44000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/3A99D865064A1A7D8D9E3D445125DF7B1/timedate.pdb) |
+| 9f3048...<!-- 9f3048bb7c4305c03e9cedae9eb8a6e87488d05a5a0d36bd8d96dac82a287053 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/C330072D44000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/3A99D865064A1A7D8D9E3D445125DF7B1/timedate.pdb) |
 
 ### 10.0.29716
 

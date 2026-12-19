@@ -75,7 +75,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 22441c...<!-- 22441ccf4c8d90ac1853ed4fc8cc5f44190d34c68074271fc0f41a38785e7f53 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/notepad.exe/542D334957000/notepad.exe) | [🟢](https://msdl.microsoft.com/download/symbols/notepad.pdb/23830DE51731CF5EBDA976CE1B2E4BFE1/notepad.pdb) |
+| 22441c...<!-- 22441ccf4c8d90ac1853ed4fc8cc5f44190d34c68074271fc0f41a38785e7f53 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/notepad.exe/542D334957000/notepad.exe) | [🟢](https://msdl.microsoft.com/download/symbols/notepad.pdb/23830DE51731CF5EBDA976CE1B2E4BFE1/notepad.pdb) |
 
 ### 10.0.29716
 

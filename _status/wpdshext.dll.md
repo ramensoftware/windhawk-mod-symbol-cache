@@ -82,7 +82,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 709a1f...<!-- 709a1f287f82bf87c13a72abec10f3c283c670f97cdc1ce4e397169e4d4f2d01 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/wpdshext.dll/69C73255a7000/wpdshext.dll) | [🟢](https://msdl.microsoft.com/download/symbols/wpdshext.pdb/8E59474F8A0D1874CAC34813A3E4F7601/wpdshext.pdb) |
+| 709a1f...<!-- 709a1f287f82bf87c13a72abec10f3c283c670f97cdc1ce4e397169e4d4f2d01 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/wpdshext.dll/69C73255a7000/wpdshext.dll) | [🟢](https://msdl.microsoft.com/download/symbols/wpdshext.pdb/8E59474F8A0D1874CAC34813A3E4F7601/wpdshext.pdb) |
 
 ### 10.0.29716
 

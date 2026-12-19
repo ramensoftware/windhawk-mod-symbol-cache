@@ -41,7 +41,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 854589...<!-- 854589458bdfe91bb7cf4c6d417839e455d329d031864c3a045ef6d4a7ab74fc --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> |  | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/8A9A87DC418000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/28107FDCF4AB2C1FD83871B92EFC88AF1/ControlCenter.pdb) |
+| 854589...<!-- 854589458bdfe91bb7cf4c6d417839e455d329d031864c3a045ef6d4a7ab74fc --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> |  | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/8A9A87DC418000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/28107FDCF4AB2C1FD83871B92EFC88AF1/ControlCenter.pdb) |
 
 ### 10.0.29716
 

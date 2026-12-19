@@ -94,7 +94,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 3683c1...<!-- 3683c193c28d423db806f8acf133b9a043fb73e0c65e44fa456d6508c4465aad --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/DEBF06BF111000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/24B4E8EC4B204E7F510D8D06CD1E8CE71/rpcrt4.pdb) |
+| 3683c1...<!-- 3683c193c28d423db806f8acf133b9a043fb73e0c65e44fa456d6508c4465aad --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.dll/DEBF06BF111000/rpcrt4.dll) | [🟢](https://msdl.microsoft.com/download/symbols/rpcrt4.pdb/24B4E8EC4B204E7F510D8D06CD1E8CE71/rpcrt4.pdb) |
 
 ### 10.0.29716
 

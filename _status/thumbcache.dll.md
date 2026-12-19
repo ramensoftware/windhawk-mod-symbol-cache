@@ -82,7 +82,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 45a529...<!-- 45a529b30d0198fd394726756d64ef4f36aa97d3e3152f2cbb7b0d1fcd5b2647 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/8EA3914C81000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/46C1E2959C2FD2A9C4B13F52C944D7321/thumbcache.pdb) |
+| 45a529...<!-- 45a529b30d0198fd394726756d64ef4f36aa97d3e3152f2cbb7b0d1fcd5b2647 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.dll/8EA3914C81000/thumbcache.dll) | [🟢](https://msdl.microsoft.com/download/symbols/thumbcache.pdb/46C1E2959C2FD2A9C4B13F52C944D7321/thumbcache.pdb) |
 
 ### 10.0.29716
 

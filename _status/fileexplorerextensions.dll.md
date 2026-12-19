@@ -57,7 +57,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 1e1487...<!-- 1e14878e0ea6a3d17798ad786b94b492b5f59303ff574aeb5a8da554c6b2e6c7 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 2610.3001.0.0 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/fileexplorerextensions.dll/6AC06C8A744000/fileexplorerextensions.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FileExplorerExtensions.pdb/70FCAC3459AA4C41AFD65D2A6D80F7FB1/FileExplorerExtensions.pdb) |
+| 1e1487...<!-- 1e14878e0ea6a3d17798ad786b94b492b5f59303ff574aeb5a8da554c6b2e6c7 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 2610.3001.0.0 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/fileexplorerextensions.dll/6AC06C8A744000/fileexplorerextensions.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FileExplorerExtensions.pdb/70FCAC3459AA4C41AFD65D2A6D80F7FB1/FileExplorerExtensions.pdb) |
 
 ### 10.0.29712
 

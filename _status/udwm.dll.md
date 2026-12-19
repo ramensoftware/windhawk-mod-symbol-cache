@@ -91,7 +91,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 46d092...<!-- 46d09216cbf77476921b8de5c90b664ca945ef64d158f8d008e2608eb148d7d3 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/udwm.dll/7A340827144000/udwm.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/28D186E1B215D1C92CE37DE945FA29721/uDWM.pdb) |
+| 46d092...<!-- 46d09216cbf77476921b8de5c90b664ca945ef64d158f8d008e2608eb148d7d3 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/udwm.dll/7A340827144000/udwm.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uDWM.pdb/28D186E1B215D1C92CE37DE945FA29721/uDWM.pdb) |
 
 ### 10.0.29716
 

@@ -51,7 +51,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| a9dfa1...<!-- a9dfa1aaf94c55323fc84ecdf8a1db426203fba5294447fc00b9645a72dae251 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/841543AA18000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/AD2432C0E41C7FEC46587EF5CC19C4151/SecurityHealthSsoUdk.pdb) |
+| a9dfa1...<!-- a9dfa1aaf94c55323fc84ecdf8a1db426203fba5294447fc00b9645a72dae251 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/841543AA18000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/AD2432C0E41C7FEC46587EF5CC19C4151/SecurityHealthSsoUdk.pdb) |
 
 ### 10.0.29716
 

@@ -75,7 +75,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 34df0b...<!-- 34df0b2f49fac72a9fd105f6c98cc8fbf320fc6f535979ef9ef61a732d77c923 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/EFC6176B32000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/8F5319B78F3BF3438938DDD1475345A41/winbrand.pdb) |
+| 34df0b...<!-- 34df0b2f49fac72a9fd105f6c98cc8fbf320fc6f535979ef9ef61a732d77c923 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.dll/EFC6176B32000/winbrand.dll) | [🟢](https://msdl.microsoft.com/download/symbols/winbrand.pdb/8F5319B78F3BF3438938DDD1475345A41/winbrand.pdb) |
 
 ### 10.0.29716
 

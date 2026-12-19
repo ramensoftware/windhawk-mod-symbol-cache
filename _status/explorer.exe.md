@@ -96,7 +96,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 9b97ef...<!-- 9b97ef911c3ba67426b47021544ea05f5a87b9425337707e0b09e0e767206259 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/94A2D0E2321000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/B3679F633A381B14C5E5DB67C21EBF1F1/explorer.pdb) |
+| 9b97ef...<!-- 9b97ef911c3ba67426b47021544ea05f5a87b9425337707e0b09e0e767206259 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/94A2D0E2321000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/B3679F633A381B14C5E5DB67C21EBF1F1/explorer.pdb) |
 
 ### 10.0.29716
 

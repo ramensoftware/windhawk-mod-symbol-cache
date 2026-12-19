@@ -55,7 +55,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 823998...<!-- 82399837d287629b168eff7392001daca554eeb4ac6b6bb72df5c46609d26a3f --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/windows.internal.hardwareconfirmator.dll/73D1BDBE9c000/windows.internal.hardwareconfirmator.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Internal.HardwareConfirmator.pdb/66540C08B0E78CC4C9CB9C5A381991C71/Windows.Internal.HardwareConfirmator.pdb) |
+| 823998...<!-- 82399837d287629b168eff7392001daca554eeb4ac6b6bb72df5c46609d26a3f --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/windows.internal.hardwareconfirmator.dll/73D1BDBE9c000/windows.internal.hardwareconfirmator.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Internal.HardwareConfirmator.pdb/66540C08B0E78CC4C9CB9C5A381991C71/Windows.Internal.HardwareConfirmator.pdb) |
 
 ### 10.0.29716
 

@@ -73,7 +73,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| e789ca...<!-- e789ca7aa27aa0a84280cd0746b0e7c29f9fa7e9f6538a9ffaee1b5ebba8c990 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/FCD5C0BD50000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/179512FDE575E5A7DB817935FABE7DF21/ActionCenter.pdb) |
+| e789ca...<!-- e789ca7aa27aa0a84280cd0746b0e7c29f9fa7e9f6538a9ffaee1b5ebba8c990 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/FCD5C0BD50000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/179512FDE575E5A7DB817935FABE7DF21/ActionCenter.pdb) |
 
 ### 10.0.29716
 

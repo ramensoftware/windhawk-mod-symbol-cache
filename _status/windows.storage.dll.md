@@ -95,7 +95,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| d00391...<!-- d003917963ea7cb46ea6abe7e66550fc2d3f3af02498538318748225dfe178b6 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/05DDBF668d1000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/DAA957109BFF38C413CA89E2F8609F4A1/Windows.Storage.pdb) |
+| d00391...<!-- d003917963ea7cb46ea6abe7e66550fc2d3f3af02498538318748225dfe178b6 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/windows.storage.dll/05DDBF668d1000/windows.storage.dll) | [🟢](https://msdl.microsoft.com/download/symbols/Windows.Storage.pdb/DAA957109BFF38C413CA89E2F8609F4A1/Windows.Storage.pdb) |
 
 ### 10.0.29716
 

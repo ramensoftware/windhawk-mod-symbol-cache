@@ -80,7 +80,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 67ba7f...<!-- 67ba7f60dc71fa2e9e21e32778158bfc9a4022189dff857c76438f1a44afac36 --> | 2026-12-14 | 42a1a4a4...<!-- 42a1a4a4-a2f4-4f6d-9a54-487eb243b641 --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/87EDA22C291000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/89B41C056F6DE6A294542A4DC465B0CF1/DevicesFlowUI.pdb) |
+| 67ba7f...<!-- 67ba7f60dc71fa2e9e21e32778158bfc9a4022189dff857c76438f1a44afac36 --> | 2026-12-18 | 6853776c...<!-- 6853776c-8167-4c70-ac0f-fabcd1bdadba --> | 10.0.29728.1002 | 10.0.29728.1002 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/87EDA22C291000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/89B41C056F6DE6A294542A4DC465B0CF1/DevicesFlowUI.pdb) |
 
 ### 10.0.29716
 
