@@ -1,0 +1,1 @@
+1#windows.ui.fileexplorer.dll#x86-64_931767183_2084864#public: virtual long __cdecl winrt::WindowsUdk::UI::Shell::implementation::FileExplorerSearchController::SetText(unsigned short const *,enum SSCTEXTFLAGS)#27328

@@ -1,0 +1,1 @@
+1#3137165522#2027520#public: virtual long __cdecl winrt::WindowsUdk::UI::Shell::implementation::FileExplorerSearchController::SetText(unsigned short const *,enum SSCTEXTFLAGS)#34336
