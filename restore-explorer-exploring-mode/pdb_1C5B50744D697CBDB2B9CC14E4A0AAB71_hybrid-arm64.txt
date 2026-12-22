@@ -1,0 +1,1 @@
+1;shell32.dll;arm64_1215697869_16150528;private: long __cdecl CDUISizerElement::_WriteVisibleToPropBag(int);

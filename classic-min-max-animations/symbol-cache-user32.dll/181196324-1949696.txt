@@ -1,0 +1,1 @@
+1#181196324#1949696#GetWindowBordersForDpi#56372#struct tagWND * __cdecl ValidateHwnd(struct HWND__ *)#81664#_HasCaptionIcon#746588

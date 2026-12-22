@@ -1,0 +1,1 @@
+1#shell32.dll#x86-64_1297064330_8114176#long __cdecl SetDwmColorizationColor(unsigned long,enum DWMPGLASSATTRIBUTE,int)#2374812#unsigned long __cdecl StartMenuColor::ApplyLuminanceCap(unsigned long)#2288760#protected: void __cdecl CDesktopBrowser::_SetDWMAndImmersiveColor(unsigned long)#5128700

@@ -1,0 +1,1 @@
+1#1085657437#3407872#bool __cdecl CanShowModernNavBar(void)#1455024#public: static bool __cdecl CachedExplorerExtensionState::IsModernNavBarAvailable(void)##public: virtual long __cdecl CNavBar::Load(struct IStream *)#1121504

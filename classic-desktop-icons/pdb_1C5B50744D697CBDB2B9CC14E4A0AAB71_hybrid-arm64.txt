@@ -1,0 +1,1 @@
+1;shell32.dll;arm64_1215697869_16150528;protected: long __cdecl CDesktopBrowser::SetDesktopWorkAreas(struct HWND__ *,struct tagRECT *);1427784

@@ -1,0 +1,1 @@
+1;user32.dll;arm64_390828972_2818048;struct HFONT__ * __cdecl GetMessageBoxFontForDpi(unsigned int);120528

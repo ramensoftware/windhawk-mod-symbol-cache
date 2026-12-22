@@ -1,0 +1,1 @@
+1;propsys.dll;arm64_521800025_1961984;public: virtual long __cdecl CMemPropStore::Write(unsigned short const *,struct tagVARIANT *);189728
