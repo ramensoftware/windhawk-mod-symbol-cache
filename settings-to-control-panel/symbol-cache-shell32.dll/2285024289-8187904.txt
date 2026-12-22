@@ -1,1 +1,1 @@
-1#2285024289#8187904#bool __cdecl CDevicesAndPrintersFolder::_HandleContextMenu(struct HMENU__ *,unsigned int)##private: bool __cdecl COpenControlPanel::_MapLegacyName(unsigned short const *,unsigned short *,unsigned int,bool *)#3339888
+1#2285024289#8187904#bool __cdecl CDevicesAndPrintersFolder::_HandleContextMenu(struct HMENU__ *,unsigned int)##private: bool __cdecl COpenControlPanel::_MapLegacyName(unsigned short const *,unsigned short *,unsigned int,bool *)#3339888#int __cdecl CPL_CheckLegacyMappings(struct CPLEXECINFO *,enum _MAPPEDCPLTYPE *)#2607804
