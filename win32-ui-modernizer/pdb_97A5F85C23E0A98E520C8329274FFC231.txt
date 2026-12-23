@@ -1,1 +1,0 @@
-1#windows.storage.dll#x86_4208520210_7528448#public: virtual long __stdcall CDefImageRenderer::Draw(struct HDC__ *,struct tagRECT const *)#5341744#private: int __thiscall CDefImageRenderer::_GetOverlayIndex(void)#5363890
