@@ -25,7 +25,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 672df6...<!-- 672df6d1d9a1c23ac1afc4d8500d77b4a7b1f7cdb5f68b50fe7b4c9659a1686d --> | 2026-11-13 | KB5136483 |  | 10.0.22621.7711 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/AFA2D3602c0000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/9BAC7BEE01E1D1CEE4BFEF4EEB354F431/ExplorerFrame.pdb) |
+| 672df6...<!-- 672df6d1d9a1c23ac1afc4d8500d77b4a7b1f7cdb5f68b50fe7b4c9659a1686d --> | 2026-11-13 | KB5136483 | 10.0.22621.7711 | 10.0.22621.7711 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/AFA2D3602c0000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/9BAC7BEE01E1D1CEE4BFEF4EEB354F431/ExplorerFrame.pdb) |
 | b1326f...<!-- b1326f6a84f8e5b0413779561cf9d9b678fbae9e6a9f797d0b6cd5cd9e596c64 --> | 2026-10-26 | KB5134130 |  | 10.0.22621.7376 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/86AE28062c0000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/D3F3667277683200F68FF5BE3C4187951/ExplorerFrame.pdb) |
 
 ### 10.0.19041
