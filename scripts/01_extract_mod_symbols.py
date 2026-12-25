@@ -195,6 +195,7 @@ MOD_PATCHES: dict[str, list[tuple[str, str]]] = {
 SYMBOL_MODULES_SKIP: list[str] = [
     'chrome.dll',
     'msedge.dll',
+    'terminalapp.dll',
 ]
 
 SYMBOL_MODULES_SKIP_PER_MOD: dict[str, list[str]] = {
