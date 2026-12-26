@@ -1,0 +1,1 @@
+1#1833509965#2605056#public: virtual struct tagSIZE __cdecl ItemRowLayout::_SelfLayoutUpdateDesiredSize(int,int,class DirectUI::Surface *)#96112#public: virtual void __cdecl ItemRowLayout::_SelfLayoutDoLayout(int,int)#510688#public: enum VIRTUALDIRECTION __cdecl ItemLayout::GetVirtualDirection(void)#865778#const UIMarqueeSelector::`vftable'{for `DirectUI::Element'}#2001824

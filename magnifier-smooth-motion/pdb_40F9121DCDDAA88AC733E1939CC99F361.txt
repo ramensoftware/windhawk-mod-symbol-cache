@@ -1,0 +1,1 @@
+1#magnify.exe#arm64_4036088078_724992#private: static int __cdecl FullscreenMagnifier::EdgePan(int,int,int,int)#

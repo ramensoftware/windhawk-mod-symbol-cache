@@ -1,0 +1,1 @@
+1#3562456960#1445888#private: static int __cdecl FullscreenMagnifier::EdgePan(int,int,int,int)#164796

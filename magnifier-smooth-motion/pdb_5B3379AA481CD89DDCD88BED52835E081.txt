@@ -1,0 +1,1 @@
+1#magnify.exe#x86-64_3182975915_1359872#private: static int __cdecl FullscreenMagnifier::EdgePan(int,int,int,int)#166496

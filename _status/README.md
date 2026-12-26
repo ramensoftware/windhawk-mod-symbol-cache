@@ -30,6 +30,7 @@
 | [inputapp.dll](inputapp.dll.md) |
 | [inputswitch.dll](inputswitch.dll.md) |
 | [logoncontroller.dll](logoncontroller.dll.md) |
+| [magnify.exe](magnify.exe.md) |
 | [monotificationux.exe](monotificationux.exe.md) |
 | [mshtml.dll](mshtml.dll.md) |
 | [museuxdocked.dll](museuxdocked.dll.md) |

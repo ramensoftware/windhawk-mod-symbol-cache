@@ -1,0 +1,1 @@
+1#815991251#2084864#public: virtual long __cdecl XamlIslandViewAdapter::get_DesiredSizeInPhysicalPixels(struct tagSIZE *)#513296
