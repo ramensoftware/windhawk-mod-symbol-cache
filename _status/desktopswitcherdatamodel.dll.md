@@ -16,7 +16,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | acf193...<!-- acf1935ae7a2539c65dfaf96a767664a2fa4e6afeddaac86dead496eb2757c2c --> | 2026-12-11 | KB5143899 | 10.0.26100.10248 | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/6AAD277757000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/975B61874F7927D006DFBBD53DB4C3871/DesktopSwitcherDataModel.pdb) |
 | 9d8ef0...<!-- 9d8ef001a1ba11f7e00ce7ca70dfe4ed0d0cbd9d8ebd7b37413c54ef8fb99641 --> | 2026-11-19 | KB5132057 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/3F179FC457000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/35E2DE07FC54464417A6BD124B35EFC71/DesktopSwitcherDataModel.pdb) |
-| 200dd7...<!-- 200dd747ae5c61e6b3ed3b45b9754d3ee53c90c25ae11c6ecdfed5bae71aa0dd --> | 2026-10-26 | KB5134133 | 10.0.26100.9549 | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/59D4B62857000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/1D6F84ADE26AFC030F90734D01A9C83E1/DesktopSwitcherDataModel.pdb) |
 
 ### 10.0.22621
 
@@ -45,7 +44,6 @@
 | 3b04ba...<!-- 3b04ba367e895c4cb3458e6d02336e33b6952f06a5436fa7685fe678ddb2fdb0 --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/6E24640Fbd000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/F6B88B172EB3825AFE26CD9E9222BD891/DesktopSwitcherDataModel.pdb) |
 | f77398...<!-- f773985ce484d6a37c60642bf5a3a733e75c9a0b13980605a798c49610a9eada --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/A331A7CFbd000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/BD2E25CD1290FD25B78EC5BF29EA074F1/DesktopSwitcherDataModel.pdb) |
 | adf570...<!-- adf570301a2b44c40d2e0269b41dc32f5cb01beedd46657eddefae4e7986b867 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/5630AF25bc000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/7A45F6ABA6DF5A72957FF4111DAC85561/DesktopSwitcherDataModel.pdb) |
-| e26f0f...<!-- e26f0f9d2ee654c6463c8f2022472be0554f94223ecb0bdc1d9c159af3029929 --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/74CC242Abe000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/79DFFBCD4F6B4E1554765072C77767DF1/DesktopSwitcherDataModel.pdb) |
 
 ### 10.0.26100
 
@@ -53,7 +51,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 40d357...<!-- 40d357bcd5c7de1c2025cd3af48a8103ecf7a33a8f1c46a8d4d4dc0840ac1281 --> | 2026-12-11 | KB5143899 |  | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/E07DF72Fbd000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/B23D97CCA59DC3AF81B78B736D779F801/DesktopSwitcherDataModel.pdb) |
 | 71a12e...<!-- 71a12ecdc3401ecff434c29df9bcfd8eefe1b65119b063e8c57c605bdacf41c9 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/A0A3B194bd000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/BABD12B7D9A9961456F978FA4B6280AC1/DesktopSwitcherDataModel.pdb) |
-| 1d7970...<!-- 1d797001a2dbd78addeddce679017f92f42a3d464273c834b5bfd4af2cb72408 --> | 2026-10-26 | KB5134133 |  | 10.0.26100.9711 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/DFA4649Bbd000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/4043E80713B2E99AB3FEAD520FB6BFC41/DesktopSwitcherDataModel.pdb) |
 
 ### 10.0.22621
 

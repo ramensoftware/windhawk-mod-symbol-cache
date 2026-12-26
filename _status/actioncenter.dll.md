@@ -47,7 +47,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 0c49b4...<!-- 0c49b40afdf638b5ad53637fd6fb19c78978ba8049da7bd10b3bf7674557f8b6 --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/BC934DD952000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/DECFF69B6819C5E5DC6E67464F7D2E3A1/ActionCenter.pdb) |
 | 5d8997...<!-- 5d8997d4739f5cc7b0b791ba041b86317898bac4c6bfaf9879386a3c81666532 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/D539C24C52000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/B68C62D8244BC4EB233A727E15AEA4951/ActionCenter.pdb) |
-| a6ce49...<!-- a6ce49092249e00dcfce5271a1fd77a7f7de7640d8333c7722672878ce27954c --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/909B1EFC51000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/5DB17C16A38E227693CAAA887A44994C1/ActionCenter.pdb) |
 
 ### 10.0.26100
 

@@ -19,7 +19,6 @@
 | b7641e...<!-- b7641e46f3c8f4855957661e6b2f87e982ab869e320901e7cc6fb0eb34b80900 --> | 2026-11-19 | KB5132057 | 10.0.26100.10068 | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/67F8BD14338000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/3FDC6747757811BD574B83FCA582AE171/explorer.pdb) |
 | eee840...<!-- eee840f2bce235dce1da0a5f4eacdb94a2bfb11acf13822d7dbcd243273219c3 --> | 2026-11-10 | KB5132061 | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/C21D280B328000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/262318EBDB1B1578041322F56C2FF6991/explorer.pdb) |
 | 0c857b...<!-- 0c857b2af68be73283875745a4aee812761e58ff966d005953c3b4378a244526 --> | 2026-10-28 | KB5127936 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/F9A8CE40327000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/355F8CA11C608EF0DD01607EAEC8184B1/explorer.pdb) |
-| eee089...<!-- eee089fe6f927c7f0d51b0abd9d70c094157e33673ad760713ec7b1cea18ee11 --> | 2026-10-26 | KB5134133 | 10.0.26100.9711 | 10.0.26100.9711 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/BEE7E13F344000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/1D666F27BA2F85885888D3E2B94B0FD81/explorer.pdb) |
 
 ### 10.0.22621
 
@@ -27,7 +26,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 64e524...<!-- 64e5245766bb4684b5dc5b902713bd2464923b425183c36cd4d7fb6ce9c00e66 --> | 2026-11-13 | KB5136483 | 10.0.22621.7714 | 10.0.22621.7714 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/126F6BE4554000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/805FE7B5A6E0B111E3E4340D55648BF11/explorer.pdb) |
 | 8d7e66...<!-- 8d7e6687abb7aee71101761f2bff1bf60bb122cd106d54cdcf40dda806944270 --> | 2026-11-10 | KB5131087 | 10.0.22621.7711 | 10.0.22621.7711 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/69832563554000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/DBDEABEF500A695DA6DFC9ACEE2B2D751/explorer.pdb) |
-| fd236d...<!-- fd236da003d4c11ff0cd11d0ae33ee0797f2b966f1cd4c716042985754d39abe --> | 2026-10-26 | KB5134130 | 10.0.22621.7517 | 10.0.22621.7517 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/754F843A554000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/79CE53D0D9E8F593E2A8E629B10319A51/explorer.pdb) |
 
 ### 10.0.19041
 
@@ -36,7 +34,6 @@
 | d448ce...<!-- d448ce87a4b3ac86967d4cd96185752fa0daed396b33e25abf4100ea655c7e0d --> | 2026-12-10 | KB5143583 | 10.0.19041.7940 | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/5F9B13745ca000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/BD61DA299426E991EE3CC9D0827754981/explorer.pdb) |
 | 0ba136...<!-- 0ba13669ffdc161ae891be692262e9f53cbc0d331ef17e4cf4c97cb03bd07b79 --> | 2026-11-13 | KB5136493 | 10.0.19041.7850 | 10.0.19041.7850 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/F523E3285ca000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/8783085069925D2DC761C2C6D75499DC1/explorer.pdb) |
 | 33fcc2...<!-- 33fcc2e780b4d0556f051455c100506ddf8fd80b107d2812689b841cf0cf60a4 --> | 2026-11-10 | KB5131096 | 10.0.19041.7844 | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/023A5C0A5ca000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/42960A6AC0D6A6F447CD2F10B57480AF1/explorer.pdb) |
-| fe0a06...<!-- fe0a061068d180f86132b428d00405fe795f002f6aa5f499f4b9a457a349604e --> | 2026-10-26 | KB5134125 | 10.0.19041.7811 | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/0D86441F5c9000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/32A20D599963890A54C636E12F29126C1/explorer.pdb) |
 
 ### 10.0.17763
 
@@ -44,14 +41,12 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | f66474...<!-- f664743f165a11f1f27b76587c2ef833994432bb98178b05ab151bbdd48ba72f --> | 2026-12-10 | KB5143582 | 10.0.17763.9623 | 10.0.17763.9623 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/812FFF8942b000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/D1AB0CEE95472BF575EEB1B82A60AA2A1/explorer.pdb) |
 | 3d345e...<!-- 3d345ea2cbce47f45221fd14c4a59a14a3e238b699312d4b17d8264d0c72125f --> | 2026-11-13 | KB5136490 | 10.0.17763.9479 | 10.0.17763.9479 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/ADB7214B42a000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/36EFDFC55DC005F85135148199F8990B1/explorer.pdb) |
-| 9b699a...<!-- 9b699aa815d78a8ddfce83fc84dca3256c852912826b501743d8bf125e0b0cee --> | 2026-10-26 | KB5134124 | 10.0.17763.9121 | 10.0.17763.9121 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/DD1ACEBA42b000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/69DF40C9A753977A8AD669639408F0EA1/explorer.pdb) |
 
 ### 10.0.14393
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | a4fe08...<!-- a4fe08c82be3152ab3bb47fcd26060e46dfe8685143fbe50609d22d0ab574f2d --> | 2026-12-10 | KB5143581 | 10.0.14393.9685 | 10.0.14393.9685 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/6AEC36BD473000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/83B413A5B50E4E4E97F9100659E80CB01/explorer.pdb) |
-| 88e7fa...<!-- 88e7facc8185c42c2a8bb1eec03817fb54adea7a7f4df96ed27e4f801939e8cf --> | 2026-10-26 | KB5134123 | 10.0.14393.8957 | 10.0.14393.8957 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/69A2C2DC472000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/F38CDB352843448F8E7E8EA76715581A1/explorer.pdb) |
 
 ## ARM64 (release builds)
 
@@ -63,7 +58,6 @@
 | b90196...<!-- b901963bd5c9f174269991e67b9331a5173e0a2e3879ace4585a5ac283c21cf0 --> | 2026-11-19 | KB5132265 | 10.0.28000.3614 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/97695DB032a000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/9DF443FA9FB02A083FF45EA9B21CA30E1/explorer.pdb) |
 | a7ab90...<!-- a7ab902de311c829de8be992e34af6ca788bd76be973cc9ba0015470432aab66 --> | 2026-11-10 | KB5132059 | 10.0.28000.3501 | 10.0.28000.3501 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/63C6FC56311000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/C33D4AA3F9C4B7F612186ED79D38F3341/explorer.pdb) |
 | c81b58...<!-- c81b584eb2519d2ea27591fc00e183377712620d336ed592ec8f39e930ce986a --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/8295B277311000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/AD79A22EB9F966A29F9098FBA6D2F07E1/explorer.pdb) |
-| 025338...<!-- 02533830681408b7b520900a4003e5eadb7f896cd23f19caa475c877f1ccde2e --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/B7F2A9EE32c000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/EDF08F07D6B4EA263916074BDEC940DB1/explorer.pdb) |
 
 ### 10.0.26100
 
@@ -73,14 +67,12 @@
 | 6eeb3d...<!-- 6eeb3df73616222922d23960d699800a6d5309134ccba1a2b618bcf88eec6827 --> | 2026-11-19 | KB5132057 | 10.0.26100.10068 | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/9A2BDE9A32c000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/9497695E59F5E02706D006A10791797C1/explorer.pdb) |
 | 83415c...<!-- 83415c59004d7248d0dce31723bdfbd5d457796006925547a569eefb548482b6 --> | 2026-11-10 | KB5132061 | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/A4B3FEF531d000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/A8080AAAB20C050FE28D30D65E34B8531/explorer.pdb) |
 | 8962f1...<!-- 8962f1af55fee1e4ebb91df613a4d262114f36a574e8c08973793c77b71ff0e6 --> | 2026-10-28 | KB5127936 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/0EA7BD4431d000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/25BD2633040E892680643BF7F24BF9081/explorer.pdb) |
-| 4da949...<!-- 4da9491d7563b98a3e62497c05051432d4cd2064dd6014ea45c8ff763e255ebc --> | 2026-10-26 | KB5134133 | 10.0.26100.9711 | 10.0.26100.9711 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/80E39673331000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/694F4F55A4AB110166EA0C86F51F71311/explorer.pdb) |
 
 ### 10.0.22621
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | ce0655...<!-- ce0655311eeda799376b5005f5182b4708612ce1ada0963f885880aea2f44a2c --> | 2026-11-13 | KB5136483 |  | 10.0.22621.7711 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/AC04F8AC56a000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/679BD1EFF83FBFD54483788CFB93E3D81/explorer.pdb) |
-| f1b4b8...<!-- f1b4b85971baa367dfab0d8a8fc459766e1b03f0fabd4a49a1985adab15bdc6f --> | 2026-10-26 | KB5134130 |  | 10.0.22621.7517 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/7AD259C156a000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/DA78E769CA02D39F2ECF5E78F0610E9E1/explorer.pdb) |
 
 ### 10.0.19041
 
@@ -88,7 +80,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 944316...<!-- 944316a2a87b2db8b79b50fa3433e62c7b1f0db2471bfe55f0b523edb16dfc4e --> | 2026-12-10 | KB5143583 |  | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/FFE556C3633000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/6BCFAB31422DA3EB2AEB2D14B2AB36341/explorer.pdb) |
 | fc893b...<!-- fc893b4f479141f52a6663b38fd7bb15e65d87bce5aa4c99a48b551070a980b3 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/F209B4BA633000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/994AFE23238862C7AE0869021DD084791/explorer.pdb) |
-| f18db7...<!-- f18db7276fb5ef61946b1429804eab1aa03c28a4542afde4d4d811d9015653f1 --> | 2026-10-26 | KB5134125 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/F2D3679C633000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/A876E599EA1B03C4D54F0D8AC5B16AE21/explorer.pdb) |
 
 ## x64 (insider preview builds)
 

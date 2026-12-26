@@ -14,7 +14,6 @@
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | c86cb9...<!-- c86cb92c47c2a77de5bab0c3943106e1f9e46f6112c423731778fb2c31dda466 --> | 2026-12-11 | KB5143899 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/BAEE8B9D19000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/FFB9ED5EBBDB74A59A6630D91C86920D1/SecurityHealthSsoUdk.pdb) |
-| 898896...<!-- 898896405c19245e1412ed2b8b4e02eef00869dbdf0b7bb94e1dda845cc756c4 --> | 2026-10-26 | KB5134133 | 10.0.26100.9549 | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/6B69D62419000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/B25A5D381598322FC0FA4E1C938C85B71/SecurityHealthSsoUdk.pdb) |
 
 ### 10.0.22621
 
@@ -30,14 +29,12 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 74e54a...<!-- 74e54a31a02ddf8102c949e991586c296c6582b72eba669e3b78e4fae2c73c94 --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/AF14D0D119000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/CD27BB167704DEFFCCDDE6D5B2EFD5B01/SecurityHealthSsoUdk.pdb) |
 | c8e206...<!-- c8e2068b30d34cecb6628e5dfbf24b6401f9e1ce9ef0a9522da87a49c1ae8255 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/40238C3419000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/DA5EAF3DD55135F296783B33B6E4AC4A1/SecurityHealthSsoUdk.pdb) |
-| aab12d...<!-- aab12da060d3857f43a6fb6816f3c658940182823357e0137f6443e25ea8d1ee --> | 2026-10-26 | KB5134134 |  | 10.0.28000.2804 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/E1E058C41a000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/0BF140818488FA630322B9BDCDA0CA981/SecurityHealthSsoUdk.pdb) |
 
 ### 10.0.26100
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | f7a1df...<!-- f7a1dfee49b1580088d431fded3977ff7cebb23ce98261bb74ec205712854446 --> | 2026-12-11 | KB5143899 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/9BF19BF019000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/4469514E4A74D946FC653428F456B42F1/SecurityHealthSsoUdk.pdb) |
-| a6cb31...<!-- a6cb3196f9ac66e970c059d2593b22915a0178ccdb28afd0e42cf8bbc5dd652e --> | 2026-10-26 | KB5134133 |  | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/securityhealthssoudk.dll/D2A96F7219000/securityhealthssoudk.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SecurityHealthSsoUdk.pdb/6E5FBE04ED81C73907CF893AF7E55D9B1/SecurityHealthSsoUdk.pdb) |
 
 ### 10.0.22621
 

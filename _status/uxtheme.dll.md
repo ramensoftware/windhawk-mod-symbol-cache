@@ -17,7 +17,6 @@
 | 63e7d7...<!-- 63e7d72272d27ad2996e3993c8bbd664c081c95834a8b4cbce11cf3f20ddc219 --> | 2026-12-11 | KB5143899 | 10.0.26100.10248 | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/DA75ED5Daa000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/973D2111361EFCEC913FF82119DEF7071/uxtheme.pdb) |
 | f24684...<!-- f246845af4176ca3de7c9a81a5292098bf3aabd49197ee1ceed12e91eadde224 --> | 2026-11-19 | KB5132057 | 10.0.26100.10068 | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/75150783a9000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/9CFBA1A62F03D9080D4F7ECB9AAF9A2B1/uxtheme.pdb) |
 | e2e972...<!-- e2e972e21a16c62e7c678334dc50f33c2f327c1b6854a2fb096ca244ae650f27 --> | 2026-11-10 | KB5132061 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/83C98C4Faa000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/E5ED82B837F460A6F048D81974686DF21/uxtheme.pdb) |
-| e50871...<!-- e5087142f87989c7430d82a65616817a2515a79fa582549ba48a1dd6ac1b7200 --> | 2026-10-26 | KB5134133 | 10.0.26100.9711 | 10.0.26100.9711 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/DB08095Ca7000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/F3CE08DF667EF1889A1730536C3574D41/uxtheme.pdb) |
 
 ### 10.0.22621
 
@@ -45,7 +44,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 3c1d8b...<!-- 3c1d8bfb2d225aa874e8e30cd29da22866f3285b4ce0652328df0442ca0aacd7 --> | 2026-12-10 | KB5143581 | 10.0.14393.9782 | 10.0.14393.9782 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/6B13AC9796000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UxTheme.pdb/0B15C41A15FC43F29F9F5F49E83627311/UxTheme.pdb) |
 | 1787f1...<!-- 1787f1042b72b47783075f5fe1b9f080ab01d4e454c3a2ca71e29afa115005a9 --> | 2026-11-10 | KB5131291 | 10.0.14393.9685 | 10.0.14393.9685 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/6AEC367B96000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UxTheme.pdb/0E5A8FFB5DCE4DC694966CFBE75460881/UxTheme.pdb) |
-| 1d3602...<!-- 1d36025a47249b32788c3170b6cd927bf207e274392236cd6dbd40bd70b45f4a --> | 2026-10-26 | KB5134123 | 10.0.14393.9611 | 10.0.14393.9611 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/6AC8D50F96000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UxTheme.pdb/2036DB1062C54478B16DC27C1B4B62241/UxTheme.pdb) |
 
 ## ARM64 (release builds)
 
@@ -56,7 +54,6 @@
 | f6ec07...<!-- f6ec07b6689aec639a7172c5d88c918067b09f4d4406cf307e04e579e20f1648 --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/323B603911d000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/33348CF0C7407D35A070511C0FDB86C31/uxtheme.pdb) |
 | d2c581...<!-- d2c581a49ae6eefb3f73135ce6fb4fa22b197e55d6fdafefe9b34546710adf8c --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/F366E1E411b000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/D237866E9E3A855AEF8485684C5688251/uxtheme.pdb) |
 | 025300...<!-- 0253008f5afd0c1d151d8ca5585c56533344fd2243c84f396969afc3e10e5033 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/EDDA7C4311b000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/C59E9B5C681FF9732DA0E2CE4A7583B21/uxtheme.pdb) |
-| c037af...<!-- c037aff0be91334d52e6b76fd30a2350be07f79a98682eccc40f5b4dca37350f --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/907FD88C115000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/31EC6D1FAB744B8FA92FA5FC0DD938BD1/uxtheme.pdb) |
 
 ### 10.0.26100
 
@@ -66,7 +63,6 @@
 | 278a13...<!-- 278a1321cbc4c295b041e365946cb8413fdf88b607242c9507e827a6abc73a74 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/94064B2B11b000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/243E884F1354AB68CAD567B6E5AD5D991/uxtheme.pdb) |
 | cf2322...<!-- cf23224c8f0d5604a4947720f990d516e2de20d0252ea2c43588123b8995f610 --> | 2026-11-10 | KB5132061 | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/3EE6CA2111d000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/2D77B3134098D169EC33FFA465D4367E1/uxtheme.pdb) |
 | 970e26...<!-- 970e2685abc4ea890cef6d8082623be4313f30a95c3e971f5a5ec86f309d8d9e --> | 2026-10-28 | KB5127936 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/A656FC1011d000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/C5E56C363B95076FED15DCE80D49DD311/uxtheme.pdb) |
-| dee866...<!-- dee86671fbb859e5db18ed5395c8e077f8c0ffbedf9e07c85634e42f06270c06 --> | 2026-10-26 | KB5134133 | 10.0.26100.9711 | 10.0.26100.9711 | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.dll/4B425343116000/uxtheme.dll) | [🟢](https://msdl.microsoft.com/download/symbols/uxtheme.pdb/03DFB60B6A40A0D711C918176C794E821/uxtheme.pdb) |
 
 ### 10.0.22621
 

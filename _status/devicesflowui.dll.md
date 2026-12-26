@@ -16,7 +16,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | e27fc1...<!-- e27fc1936de1ff2d9e2fac6895baca12111dad98b1cd8d2285e27a75a0603507 --> | 2026-12-11 | KB5143899 | 10.0.26100.10248 | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/D1CA9DE62bb000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/3B1B51B7E680355D89BDB27160F254261/DevicesFlowUI.pdb) |
 | 320789...<!-- 3207891a87e3046542f431238b1b6847982146896c86eaaa16a777a1eb25d722 --> | 2026-11-19 | KB5132057 | 10.0.26100.9818 | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/21CD294F2bb000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/54EF3EB2A5AF6CA8FCE62CD972AD0D201/DevicesFlowUI.pdb) |
-| cf9700...<!-- cf97005f8ab46112b9fd0b27f1feed84107b1c26810979d5232d1bfa52f8b5e8 --> | 2026-10-26 | KB5134133 | 10.0.26100.9549 | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/3599ABF92c6000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/4554CC368898DF4D90A9BC4560ABD3601/DevicesFlowUI.pdb) |
 
 ### 10.0.22621
 
@@ -41,7 +40,6 @@
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 7b0932...<!-- 7b093285c138460be20193277f2d295eb757b938cd9e9be390ddf806e2c6baba --> | 2026-12-10 | KB5143581 | 10.0.14393.9685 | 10.0.14393.9685 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/6AEC393E185000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/A7614D46094845E28F028EA7CE68097F1/DevicesFlowUI.pdb) |
-| e087f6...<!-- e087f6e0a9d6117a5d52085b226bd5075e3d12517850b4a13b396730993e1af9 --> | 2026-10-26 | KB5134123 | 10.0.14393.8864 | 10.0.14393.8864 | [🔴](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/696F028B185000/devicesflowui.dll) | ❓ |
 
 ## ARM64 (release builds)
 
@@ -52,7 +50,6 @@
 | c3ec87...<!-- c3ec87c5d2dbd357025247fb0494384fc28d00c4c0ed1d7ad7a9bb4bc1cecf6c --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/4D86E0BC421000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/28A02702A4F39FEE8F892B26900F33E61/DevicesFlowUI.pdb) |
 | c16a9f...<!-- c16a9f69f289dab4bf90d02f5d1b6d9760ffacc6a362358508fc9dc7f950d39e --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/7A0284F4421000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/CDBA5F8481DDCC1812F3B7D2C2E673311/DevicesFlowUI.pdb) |
 | 00e64b...<!-- 00e64bf1b5e8f0fbfd6ffd03f14252afefb0faaf0e9b180f226906d142ccb2d5 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/BE36A98442c000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/0D0FA558E351EFF656EFEA51DAAFC2211/DevicesFlowUI.pdb) |
-| c069da...<!-- c069da5e5c101ef8c5aea42179a290c75adb3e595e9a7a4b46f29d7cd31f0246 --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [🔴](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/887C5F91431000/devicesflowui.dll) | ❓ |
 
 ### 10.0.26100
 
@@ -60,7 +57,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 07f2e8...<!-- 07f2e844419f65e061367acd7b8070fff5fe00cdb19f239bc8d1d1553aeeb462 --> | 2026-12-11 | KB5143899 |  | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/256FB891421000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/98353216AEC5EAF3E4118417D2D7EB761/DevicesFlowUI.pdb) |
 | dc4e79...<!-- dc4e79ee981d0947762e54d0a4d16b5b04cbeb584dde1c81d9915652cc79b132 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/70372496421000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/116FD4FB12EB73C0BE37645236815D061/DevicesFlowUI.pdb) |
-| 2ff9d1...<!-- 2ff9d127c99b96ba69c763849ad71ace3a800e6fa9ffd29266fbf71ae9d1db06 --> | 2026-10-26 | KB5134133 |  | 10.0.26100.9711 | [🔴](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/139F028B42f000/devicesflowui.dll) | ❓ |
 
 ### 10.0.22621
 

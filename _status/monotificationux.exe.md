@@ -17,14 +17,12 @@
 | 8af8e8...<!-- 8af8e85262cd424250a7260232b602942cb402674facf85b9fe4eb02c33f7979 --> | 2026-12-11 | KB5143899 | 1512.2611.3032.0 | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/A7E3A0D8b4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/66BCB626DCD0017B08C36C0824EC841A1/MoNotificationUx.pdb) |
 | 0234d0...<!-- 0234d00d315e2c81114efb1b85040e68b3d2ad92801d3f84a6840d2bd24dd9cc --> | 2026-11-10 | KB5132061 | 1511.2611.5012.0 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/5740B317b4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/DCF73777F6F985ADF2AB89FA0301AD841/MoNotificationUx.pdb) |
 | f006d1...<!-- f006d1dd16fdae4f258b2e6a310e759a9167b087503e3d7058522b1c33004468 --> | 2026-10-28 | KB5127936 | 1511.2610.22022.0 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/4C9E836Ab4000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/AAD78AA37C3BC427152BFE691498EE491/MoNotificationUx.pdb) |
-| fe5011...<!-- fe5011237a9f1b0a52daaef7af73e6ab6d76f88d00f9939771b75dbed5866248 --> | 2026-10-26 | KB5134133 | 1510.2610.1012.0 | 10.0.26100.9711 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/97BC3A599f000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/E7ECA4F8A3DC711EBBC43C8AA039F9C31/MoNotificationUx.pdb) |
 
 ### 10.0.22621
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 6a1227...<!-- 6a1227a404b3c65ae8c5df3cafde1d1dd562077c80078aa785c9b88bed121a2b --> | 2026-11-13 | KB5136483 | 1407.2611.3012.0 | 10.0.22621.7711 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/10F91AE296000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/7AA500B6DD9D02238B3E6453D40960331/MoNotificationUx.pdb) |
-| 864bcc...<!-- 864bccae5535a3bda33d0b60b5dff766afd2c960ddac6c27f248677ad428d49f --> | 2026-10-26 | KB5134130 | 1407.2610.1012.0 | 10.0.22621.7649 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/62FD169196000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/95816A6B729D5F49417849D20963BDCF1/MoNotificationUx.pdb) |
 
 ## ARM64 (release builds)
 
@@ -35,7 +33,6 @@
 | 4706ac...<!-- 4706ac2eba2bdca67a0f7ba9149d7c2173590400cdfc5bb7fafe0937a5035357 --> | 2026-12-11 | KB5143901 | 1512.2611.3032.0 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/B959370Cc9000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/E7F99BD5B57AC0D3295D919ECCF4049C1/MoNotificationUx.pdb) |
 | 2b9dd2...<!-- 2b9dd2d73f5943080cae5cad0b8334b30d374d754537ed980675ca63b2777bfe --> | 2026-11-10 | KB5132059 | 1511.2611.3022.0 | 10.0.28000.3501 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/234A7941c9000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/D646DDB70BBE517552512730CB4CBAD61/MoNotificationUx.pdb) |
 | 7fcc0c...<!-- 7fcc0c513a212c0339dc50bb751c8e11e9daf2126c99c18c5bbc920257817367 --> | 2026-10-28 | KB5127653 | 1511.2610.2022.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/9819CC38c9000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/C4DDFC15477D2B47617A30C296E63C3B1/MoNotificationUx.pdb) |
-| 818d02...<!-- 818d023d0d333ea4c8a796bb34e774ed0bfef7a989660c2fabba7ab73da0fde2 --> | 2026-10-26 | KB5134134 | 1510.2610.1012.0 | 10.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/29ABA4C4b2000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/3351EF94EFA3C8023C9A13FCDD13FAC51/MoNotificationUx.pdb) |
 
 ### 10.0.26100
 
@@ -44,14 +41,12 @@
 | ac2bb3...<!-- ac2bb3e479a63d0b29feb23a200699e77827197ca0e0db2250bc9dc96f926c6f --> | 2026-12-11 | KB5143899 | 1512.2611.3032.0 | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/B959370Cc9000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/E7F99BD5B57AC0D3295D919ECCF4049C1/MoNotificationUx.pdb) |
 | 8de051...<!-- 8de0511d9d6c489aae2cc509438339010850b9f718783c27788bfeb3bc88cbf1 --> | 2026-11-10 | KB5132061 | 1511.2611.5012.0 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/79C4EC16c9000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/D62961523742A921B3604FC546FF1BCE1/MoNotificationUx.pdb) |
 | 8c436b...<!-- 8c436b86fa1bca2d6d938fd8004698b4ac5042495ad1e71e56da5fec6c0509bf --> | 2026-10-28 | KB5127936 | 1511.2610.22022.0 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/989CFA8Cc9000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/7F4F0C16348A3BF4067D90DA5BD176AF1/MoNotificationUx.pdb) |
-| 4f8166...<!-- 4f8166ecef1a2644ab18f2b260b93a0663ea281c265384d2973a61e15753ee88 --> | 2026-10-26 | KB5134133 | 1510.2610.1012.0 | 10.0.26100.9711 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/6077AA10b2000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/05FC7C1B6A6D0771B9BA9FE8CB11B56C1/MoNotificationUx.pdb) |
 
 ### 10.0.22621
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 6328e2...<!-- 6328e20c4d8ab55425fcd32de5754760a05854077b18a95fe5118ccf95cb26ec --> | 2026-11-13 | KB5136483 |  | 10.0.22621.7711 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/E58AE86Ba7000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/6DF3BDEC892C20E0586F7BE8DD5DB8221/MoNotificationUx.pdb) |
-| 7d7b6b...<!-- 7d7b6bc5f7d2e429b8825599cf7cbc858305362115f2a78fce55c5cc744cd282 --> | 2026-10-26 | KB5134130 |  | 10.0.22621.7649 | [🟢](https://msdl.microsoft.com/download/symbols/monotificationux.exe/DE1E6F07a7000/monotificationux.exe) | [🟢](https://msdl.microsoft.com/download/symbols/MoNotificationUx.pdb/6912F5E7818C8B990974582DB50A60561/MoNotificationUx.pdb) |
 
 ## x64 (insider preview builds)
 

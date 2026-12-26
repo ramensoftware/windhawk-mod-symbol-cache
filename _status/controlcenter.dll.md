@@ -15,7 +15,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 4e14be...<!-- 4e14bea4f7ed4f55c6bf99e6821a703cf84fc4c5a5c5080e823547e991c1c87f --> | 2026-12-11 | KB5143899 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/A5850DF343a000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/B15CD5DCBB24A13A3FF3F3749648DBBF1/ControlCenter.pdb) |
 | 61fb60...<!-- 61fb606b734724b6172fc00e97caf19735a3b1b93a9648e9c8b7c57336c8d4cb --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/6FFA5DE041d000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/7938913B0445A1F8F50C355CC97647421/ControlCenter.pdb) |
-| 0a9a84...<!-- 0a9a84b0b7ed6110a410bd76150ce0da04dc29b901838155ab7ce2d8bf2ffb51 --> | 2026-10-26 | KB5134133 |  | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/7162BCEC3ea000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/69549732A6CF1C43FDF7ED1FD2227E421/ControlCenter.pdb) |
 
 ## ARM64 (release builds)
 
@@ -25,7 +24,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 3b5daa...<!-- 3b5daaefed34f593ba7a2b7744e73e8cf3102ad71deb914fd77cd3030dd7e642 --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/F87A28BE641000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/9563F46637C37BBDB7444FE92349670D1/ControlCenter.pdb) |
 | 59a988...<!-- 59a988f875a48258cd726c7ebda8cfd9ea01bb4364c32ca222749cec2581f0f4 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/A26AC3DC636000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/5AEA4A614D2087BEB2326F4713C3498A1/ControlCenter.pdb) |
-| d41376...<!-- d4137638e505bf5cdf4023aedaedcff0082732d084bcb3a0974348e9f1b3cfb0 --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/B4E2F4D55c2000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/A008702F032762B4BBA7F8E84E789E201/ControlCenter.pdb) |
 
 ### 10.0.26100
 
@@ -33,7 +31,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 81049b...<!-- 81049b30901142e874f525dd55aecfc246b127fd828d549568fe36ed484db76d --> | 2026-12-11 | KB5143899 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/581F752361d000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/6AE67A2E9DD9E97E8A328F3A1372B58B1/ControlCenter.pdb) |
 | 878afa...<!-- 878afabac0f27b373d9ded477134ea550e0a47bb212a462bffac19218662a33a --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/88A54D745ee000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/233C151CF8CF5EFF3779BD8725BC46601/ControlCenter.pdb) |
-| 540d98...<!-- 540d98210610bfc81b1e8ff8ac41f24892cfde2a03ef0fe6e34608c0462397bf --> | 2026-10-26 | KB5134133 |  | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/AA275FD6514000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/47D23679AFD11C68236FFA05175C2EE11/ControlCenter.pdb) |
 
 ## x64 (insider preview builds)
 

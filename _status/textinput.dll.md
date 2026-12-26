@@ -16,8 +16,6 @@
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 703942...<!-- 703942843bc9511b62464c981f7d3537ef61153ec99b7dd42aa52d173c819633 --> | 2026-12-11 | KB5143899 | 2610.26001.0.0 | 10.0.26100.10248 | [🔴](https://msdl.microsoft.com/download/symbols/textinput.dll/6ADF2E5Da72000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/9D65158C96A4438F97AC4F4BE30D902F1/TextInput.pdb) |
-| c08edc...<!-- c08edc42282091b53cad9928614ac3a3993e223f46f690e5bcc9d33419fb57c9 --> | 2026-10-26 | KB5134133 | 2608.26000.0.0 | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6A8F2C59a6d000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/37248F0E3E21487799AE105CDA0030451/TextInput.pdb) |
-| 9cb7fb...<!-- 9cb7fb15b88e8e6d5c406a201b58d8d4831ff790d5b1d1a1c7586e01afab5ad7 --> | 2026-10-26 | KB5134133 | 2608.26000.0.0 | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6A8F26AAa6d000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/FFB0AB9BB0B5433682988FCDF24BFE701/TextInput.pdb) |
 
 ### 10.0.22621
 
@@ -41,16 +39,12 @@
 | 8a7aee...<!-- 8a7aee986d43944c3a6b9d2b4973a303f28c5b3ba3ebc2f0604ae9ded5d3c85e --> | 2026-12-11 | KB5143901 | 2609.28000.0.0 | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6ABABF5Ad6d000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/79DCECC4EE0047C3B823AD7BFF1678591/TextInput.pdb) |
 | bf1622...<!-- bf16229d64fe9acf7bd0ef568940777a4622a64b1aa87fe686d08f9b73bbfb43 --> | 2026-11-10 | KB5132059 | 2609.3001.0.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6A99F773d6d000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/CFA7444C7DEF480586AAEA6733D8D2B61/TextInput.pdb) |
 | 76cad4...<!-- 76cad464179cff25f315d8c0ef174e09e5a7d3f2be12c4b791050e8860108bbd --> | 2026-11-10 | KB5132059 | 2609.3001.0.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6A99F39Ad6d000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/48817EA9F5AC4308ABFDE54A0F3AF21E1/TextInput.pdb) |
-| a1faaa...<!-- a1faaa2b8127b01f97c95463e705bb9ad69ec5157e5c5b84d94d6fa532c3abb3 --> | 2026-10-26 | KB5134134 | 2607.27000.0.0 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6A67819Dd6a000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/58549B6EDEC24A0EA0E2247A0E05CBE91/TextInput.pdb) |
-| 771a88...<!-- 771a885c1c51e6667d12294d655c1548b116cf92880cbbd626b233c891f78cae --> | 2026-10-26 | KB5134134 | 2607.27000.0.0 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6A678155d6a000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/8F222DAC09434BE588BB08D8BC6BA5DB1/TextInput.pdb) |
 
 ### 10.0.26100
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 58adb0...<!-- 58adb05c003930413651385e489533cf2de1ac33edc197e08bd11631899b1283 --> | 2026-12-11 | KB5143899 | 2610.26001.0.0 | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6ADF3158d5f000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/52E3D7EA832945858173FED6F44343371/TextInput.pdb) |
-| bcdde7...<!-- bcdde7e42f76ac800aa3299fd8e5505d184ce6b222702268c57f1f83e8e4f40b --> | 2026-10-26 | KB5134133 | 2608.26000.0.0 | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6A8F2C33d6a000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/98ACA56433414150926476E30A93D5381/TextInput.pdb) |
-| 8faf5f...<!-- 8faf5f7c2283076fbcb2a5c1b415c79cfa20d1fe5aef92904d9ed10f4478c125 --> | 2026-10-26 | KB5134133 | 2608.26000.0.0 | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/textinput.dll/6A8F26E0d6a000/textinput.dll) | [🟢](https://msdl.microsoft.com/download/symbols/TextInput.pdb/83E4F61BF7B14FAFBB04D184A3C3CA7F1/TextInput.pdb) |
 
 ### 10.0.22621
 

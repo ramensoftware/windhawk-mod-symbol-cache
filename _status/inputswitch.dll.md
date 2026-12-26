@@ -17,7 +17,6 @@
 | 40ee4a...<!-- 40ee4a8c12e50afb2d86f98b06d59f1d5d606c1d26465ed25ef62954d830f640 --> | 2026-12-11 | KB5143899 | 10.0.26100.10248 | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/inputswitch.dll/39C6C3D5d6000/inputswitch.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/692BE9A8EBD1714FE93073CA0FA209E71/InputSwitch.pdb) |
 | 875b61...<!-- 875b61922653805eda008c3bbe6ec8b2403dd1b61b5a934542b1e3919601c45b --> | 2026-11-19 | KB5132057 | 10.0.26100.10068 | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/inputswitch.dll/B9A2A84Dd6000/inputswitch.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/1430710B98286CAECC415B382C3C52591/InputSwitch.pdb) |
 | 3eb2e8...<!-- 3eb2e8f76474d915d0ddf4d9f09a445371593a37b71ad879b2dca2c48be23360 --> | 2026-11-10 | KB5132061 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/inputswitch.dll/9DC25BDCd6000/inputswitch.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/C03709B3484B23C2E4868D3D3D17255C1/InputSwitch.pdb) |
-| e9bf1d...<!-- e9bf1d4fb9cd9e8c4df675ba831afa62cb487147f95cc2638f2820c665de57c8 --> | 2026-10-26 | KB5134133 | 10.0.26100.9549 | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/inputswitch.dll/E8D2D283d6000/inputswitch.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/8FC6B9C46219B678E2AAEA6322C0AF7D1/InputSwitch.pdb) |
 
 ### 10.0.22621
 
@@ -53,7 +52,6 @@
 | 3cc629...<!-- 3cc629cb6300932283678ce31ba2a6e1b8ea1459b11a8efc944b89542faad06f --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/inputswitch.dll/BD27836E1a9000/inputswitch.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/EDB432084E215FF81911AE22B5554FEE1/InputSwitch.pdb) |
 | f9b7a8...<!-- f9b7a800963fa585f04d89a2c6f3f663b3819f5cb604007e80433c86ff34ba59 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/C18C73E9BC3206C41B9DBC0EFE52E4141/InputSwitch.pdb) |
 | 5df7e3...<!-- 5df7e3c88ea1590941c60b7114ef29737be6deb8a423e3304f7236c60cf2ae14 --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🔴](https://msdl.microsoft.com/download/symbols/inputswitch.dll/B9F866961a8000/inputswitch.dll) | ❓ |
-| a48da0...<!-- a48da0d239f1c4da53a01b6ea1be92a6cb6c989151dd9e545819617398cd8c6e --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [🔴](https://msdl.microsoft.com/download/symbols/inputswitch.dll/672445AF1a1000/inputswitch.dll) | ❓ |
 
 ### 10.0.26100
 
@@ -63,7 +61,6 @@
 | 8eb300...<!-- 8eb300f1b0dc12984b2e6db457dcc6616cfd559eda7defa27f3da5f4f68a7480 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/inputswitch.dll/86B122821a0000/inputswitch.dll) | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/F3040C56B5B40FEFD09F371B2712C0561/InputSwitch.pdb) |
 | 815160...<!-- 81516050e6d88f2d660e33f6202880f7b8cb669bdb69d74073b2f1b7cc6dd0ce --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9974 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/InputSwitch.pdb/C76F670A314283F99A85691180B3E9F61/InputSwitch.pdb) |
 | d82630...<!-- d8263014d58388528ac3020433f975aa1d51fbecd01abeafb69a04b9fc90f662 --> | 2026-10-28 | KB5127936 |  | 10.0.26100.9818 | [🔴](https://msdl.microsoft.com/download/symbols/inputswitch.dll/A537273F19f000/inputswitch.dll) | ❓ |
-| b391c9...<!-- b391c93cb93a2efd5e0c42f9de97df94cbe7374c5b3a79cea92c8a1664e40c4e --> | 2026-10-26 | KB5134133 |  | 10.0.26100.9711 | [🔴](https://msdl.microsoft.com/download/symbols/inputswitch.dll/42A614141a3000/inputswitch.dll) | ❓ |
 
 ### 10.0.22621
 

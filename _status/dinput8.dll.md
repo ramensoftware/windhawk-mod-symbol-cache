@@ -27,7 +27,6 @@
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 9e1029...<!-- 9e10297ddab6c91085004523f4157252fb4a77cde5973f783dde7f32f536fb1c --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3365 | [❓](https://msdl.microsoft.com/download/symbols/dinput8.dll/2D1249B884000/dinput8.dll) | ❓ |
-| 282f05...<!-- 282f055278bd00f72b550346e3cfd3fbf77da9ea47bf31de6c8aebd535f0f19a --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [❓](https://msdl.microsoft.com/download/symbols/dinput8.dll/85A641CA84000/dinput8.dll) | ❓ |
 
 ### 10.0.26100
 

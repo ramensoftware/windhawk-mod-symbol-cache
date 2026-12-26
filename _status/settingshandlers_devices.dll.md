@@ -16,7 +16,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | d74470...<!-- d744701e0ff592af7da5141873923875263d9cac59789179c48b257fd50fd346 --> | 2026-12-11 | KB5143899 | 10.0.26100.10068 | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/41D8D4C1e4000/settingshandlers_devices.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SettingsHandlers_Devices.pdb/B743BE98A83673DD2CB806014BBF0B6C1/SettingsHandlers_Devices.pdb) |
 | 170b19...<!-- 170b191c5c57e6c007cc539888d6a4606cf0bed4abbfb5102b857f6c94f34550 --> | 2026-11-10 | KB5132061 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/7309FB55e4000/settingshandlers_devices.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SettingsHandlers_Devices.pdb/DD982B06EDB0523AE2188D7FB8F23C3A1/SettingsHandlers_Devices.pdb) |
-| 9fb87d...<!-- 9fb87da315717cdb94dee3017fb63217e3fecd5763b0830ae28fb4c2b875c839 --> | 2026-10-26 | KB5134133 | 10.0.26100.9711 | 10.0.26100.9711 | [🟢](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/2C843567e9000/settingshandlers_devices.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SettingsHandlers_Devices.pdb/CFAC43F19D7A676D2C15D026DEECD1BE1/SettingsHandlers_Devices.pdb) |
 
 ### 10.0.22621
 
@@ -45,7 +44,6 @@
 | 1b999d...<!-- 1b999de9f8019fadee71fc41d7a25e1e2757a6a536556cb8618d215baea1c97a --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/F6C8DD9E113000/settingshandlers_devices.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SettingsHandlers_Devices.pdb/1BBE1CA680EECE37C76E8A6AE65FB3C41/SettingsHandlers_Devices.pdb) |
 | e1d106...<!-- e1d106ebe6ee82f27a14b5ebc49d35f92b9261bf46c511bdb1634f8f0ef11742 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/C4DB7671113000/settingshandlers_devices.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SettingsHandlers_Devices.pdb/791AADCC8E274259EB873981A5D1919B1/SettingsHandlers_Devices.pdb) |
 | f49161...<!-- f4916120edff30f19510d295f048500240939133939989b21646e1608a82ae39 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/48A5D0BA116000/settingshandlers_devices.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SettingsHandlers_Devices.pdb/D67079590CD132D11ED60B60490267671/SettingsHandlers_Devices.pdb) |
-| 3d6e46...<!-- 3d6e46b8e16d3c2c49494547bf6b3915ae6fe0015cea91e017a968f5e613823b --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [🔴](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/65885583118000/settingshandlers_devices.dll) | ❓ |
 
 ### 10.0.26100
 
@@ -53,7 +51,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 46d572...<!-- 46d572c743c4670d87b426b339d9a60a020827a340cb738f227b56b901a084de --> | 2026-12-11 | KB5143899 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/8DCAC204115000/settingshandlers_devices.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SettingsHandlers_Devices.pdb/D8F188CBACD93EB37F15B4617B85D2851/SettingsHandlers_Devices.pdb) |
 | da899c...<!-- da899c270424f9f6654fe2127f9c83195df47612a38ca4592a3fd06c3986e5e9 --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/1106F24C115000/settingshandlers_devices.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SettingsHandlers_Devices.pdb/1AC83CD9DA4CDE585DD7CF9CF4BAE7801/SettingsHandlers_Devices.pdb) |
-| 11f5d9...<!-- 11f5d9b4ad9384f41b7b3895aa813fe79dd846674acb41f7d6fcf566d87448a7 --> | 2026-10-26 | KB5134133 |  | 10.0.26100.9711 | [🔴](https://msdl.microsoft.com/download/symbols/settingshandlers_devices.dll/EDEFE12311a000/settingshandlers_devices.dll) | ❓ |
 
 ### 10.0.22621
 

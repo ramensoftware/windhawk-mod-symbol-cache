@@ -15,7 +15,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | bbc649...<!-- bbc649a131309e29ad6886673df37824f8c9ebb15903a1a10ae0c833361eb24f --> | 2026-12-11 | KB5143899 | 10.0.26100.10248 | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/7B1973871aa000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/D8A3E319C26C198C42CFAE0D915E62681/DUI70.pdb) |
 | 3336d1...<!-- 3336d1fa486fc9c0bc7dc9ae06b86ce4da461384c695be6e1fb5a6f40e446e08 --> | 2026-11-19 | KB5132057 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/41A65CCC1aa000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/9D8BEEEFDC71DE1BFAB14C9E25E421371/DUI70.pdb) |
-| 13abb1...<!-- 13abb181bf863cdbf3472b7e2459addbcdb85ac486a7b044342628272fda3267 --> | 2026-10-26 | KB5134133 | 10.0.26100.9549 | 10.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/7EC87A971aa000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/30779A883FCC9788695B1C8EBD6CFBEA1/DUI70.pdb) |
 
 ### 10.0.22621
 
@@ -41,7 +40,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 401eef...<!-- 401eefffd56bd31f50bab40630f36a7af315da41b39dc170eaec46472be8b717 --> | 2026-12-10 | KB5143581 | 10.0.14393.9782 | 10.0.14393.9782 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/6B13ABE91a8000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/5566491BCAC74A64A588CA577E30823E1/DUI70.pdb) |
 | 2e7ab6...<!-- 2e7ab6ebcbb3e719058b9fe56997b964020b7042cd269928a38f99c5d0378a16 --> | 2026-11-10 | KB5131291 | 10.0.14393.9685 | 10.0.14393.9685 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/6AEC35E91a8000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/9F1E513A65B848EA91656F86D74CBD0B1/DUI70.pdb) |
-| 950abf...<!-- 950abf74d867096bb3c5af11d990a3b35f80602cb0e67b6c8754992cc70bdc36 --> | 2026-10-26 | KB5134123 | 10.0.14393.9611 | 10.0.14393.9611 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/6AC8D4941a8000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/2AC480695B0740B29C1056DA2F0B55441/DUI70.pdb) |
 
 ## ARM64 (release builds)
 
@@ -52,7 +50,6 @@
 | 8f3f56...<!-- 8f3f566266de5aba0aff01c7c75dd4894dfe7aba1934fb964838d01eba70ac61 --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/EE7BF7DC354000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/45E30F10312BE9FC4B91183317B027C51/DUI70.pdb) |
 | 042a26...<!-- 042a264e6552e9f47493ad10c9f2cb268e7012635507a8e24caac629164007d1 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/5A14AA31D6C0EDBE7BAC3E7D0F2A11E01/DUI70.pdb) |
 | cb66c7...<!-- cb66c767e6f13a815f562b3761c9befc5eddd8e97030be1aa2093ddb671fbbee --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/0F543955354000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/A14262CBBA5865E72BD045D764904AAF1/DUI70.pdb) |
-| 4645c7...<!-- 4645c70337f52d73e7d5b5716505bbbeb0f263192c74033c7e78ca90e0c3c008 --> | 2026-10-26 | KB5134134 |  | 10.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/CE29441D352000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/D7A7D87D18D3F40F4011B2BF4B28F99E1/DUI70.pdb) |
 
 ### 10.0.26100
 
@@ -62,7 +59,6 @@
 | 14a2b7...<!-- 14a2b762922225820c16144e58b5dafbe4bfb183314dfd8f7bf8f3ce74bd7b73 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/DD33251C353000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/1B35D3401AF59EC55258B2539B854A0F1/DUI70.pdb) |
 | b5b08a...<!-- b5b08ab97e68433910cb9dd206d922c3f21bc662fc8dfd4197bf6324e203f2ed --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9974 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/B0E3D90BF5EAAB317716D95B5BAA0D4C1/DUI70.pdb) |
 | 624f36...<!-- 624f367b4994d48d84ec29af1002cc8b6501923a6fa4cfc8eb7b9ffe1deac735 --> | 2026-10-28 | KB5127936 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/4598FE57353000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/C04EF0C7C3BC3D7F79DEED18140693A71/DUI70.pdb) |
-| e46817...<!-- e468179daaa2f4989628a501c78392a50d73f44640056d65e304917f084437f3 --> | 2026-10-26 | KB5134133 | 10.0.26100.9711 | 10.0.26100.9711 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/CEDD1E34353000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/39562ED12C24ACDC0D45EEE452AC60361/DUI70.pdb) |
 
 ### 10.0.22621
 
@@ -77,7 +73,6 @@
 | 3dda1c...<!-- 3dda1ca23fd5b7daef9d8f5988eb53cf26f275825dadd99ba85c12be7f66e507 --> | 2026-12-10 | KB5143583 |  | 10.0.19041.7940 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/3F85AB121b8000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/57837A42831AB19E43C54BC4856282F51/DUI70.pdb) |
 | 579e24...<!-- 579e247a47d3f0e55869979594933e06cc4faa1798cbecc0e44bc9acaad53bf3 --> | 2026-11-13 | KB5136493 |  | 10.0.19041.7850 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/9402A86B1b8000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/8AF138A58AE00AF3C5F7CE175C2F17011/DUI70.pdb) |
 | b1c7d6...<!-- b1c7d6f9e123582a3942594b032fdc5f183168b2672eec359b8a0deb1931019b --> | 2026-11-10 | KB5131096 |  | 10.0.19041.7844 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/2D18F1548A45C99B493396235712BE6C1/DUI70.pdb) |
-| 6794d3...<!-- 6794d361594b87a6030941f98b043c143a979445ad40d3b069e630662e77f096 --> | 2026-10-26 | KB5134125 |  | 10.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/1B2FBF321b8000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/2034C437B474EF6E8C9A23816FE152731/DUI70.pdb) |
 
 ## x64 (insider preview builds)
 

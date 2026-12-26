@@ -19,35 +19,30 @@
 | 1c0a09...<!-- 1c0a09fd30aaa15b8d0b0e8f73cefc847ff902df8ee134eff69e27c05640046d --> | 2026-11-19 | KB5132057 | 7.0.26100.10068 | 7.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/C6F4F22Bf6000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/25400546A1E122932835B0D915776E9F1/propsys.pdb) |
 | 30b290...<!-- 30b2903a06f3d9fb985b1a9e9598b55d5d327bd378386d82ddbecf4438620aa5 --> | 2026-11-10 | KB5132061 | 7.0.26100.9974 | 7.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/52AC12C7f4000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/D94FE9EF66F79D2932E849F2399B91FF1/propsys.pdb) |
 | 1bf22c...<!-- 1bf22cb3fdbb51dcdf192d8108ffea82aa08161b305b2eb0a22b76eec171ad5b --> | 2026-10-28 | KB5127936 | 7.0.26100.9818 | 7.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/800A7D25f4000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/F3003AB1A0902F32A86D2CC613C774461/propsys.pdb) |
-| 1d9e7f...<!-- 1d9e7fc09a540c6b23d239f2dceeb0a57a7a1f51e1c90ad28401ecb202f4b39b --> | 2026-10-26 | KB5134133 | 7.0.26100.9549 | 7.0.26100.9549 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/BCE7B254f5000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/3D09BFA165709518AA9A8A87B6FBE69F1/propsys.pdb) |
 
 ### 7.0.22621
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 86db7c...<!-- 86db7c38b5efd304e233ffe976f619591a97aa6b27bcc6de7ab02c739ebcea8b --> | 2026-11-13 | KB5136483 | 7.0.22621.7711 | 7.0.22621.7711 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/E8573F96109000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/72D5ABE2131F143CD1499FEBFE2031AF1/propsys.pdb) |
-| d6a295...<!-- d6a2953fba0b9adb0633ded4d587e093baa3ada3017ca4e8eefcf1cee5c1f5e8 --> | 2026-10-26 | KB5134130 | 7.0.22621.7517 | 7.0.22621.7517 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/14587E46109000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/1EA5E6F9CE8BA09B9EF7A59A39DD56E71/propsys.pdb) |
 
 ### 7.0.19041
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 815ed5...<!-- 815ed5ebaba2cc496450391ac044b8e05b2d7d3e3a03af731392b287456bd637 --> | 2026-12-10 | KB5143583 | 7.0.19041.7844 | 7.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/F16A1473fa000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/50A1C78A04545D5611B7C34F4BD622C51/propsys.pdb) |
-| 29edbe...<!-- 29edbe3b17bda317bdfa495261dcdcdda7b8687db6010aa0fc01efa654fe6559 --> | 2026-10-26 | KB5134125 | 7.0.19041.7811 | 7.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/2E249DBDfa000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/1B3546F6C6DC94C9CF080A7402D4C37B1/propsys.pdb) |
 
 ### 7.0.17763
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 3f0acb...<!-- 3f0acba816b931eb6e4934797a2a230a69fce4892ccfd2821761dd9d40d22a1e --> | 2026-12-10 | KB5143582 | 7.0.17763.9479 | 7.0.17763.9479 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/07ADF2041a8000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/97F0A5238CA619DCA6FBE464D1E0F6281/propsys.pdb) |
-| bc62ca...<!-- bc62cae53d52439a6ba1fe50b72636c93a15fb4a94e6af85f6622a1a03ebd48e --> | 2026-10-26 | KB5134124 | 7.0.17763.9121 | 7.0.17763.9121 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/B3E1D2C91a8000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/B05228AC87916970C46C473984C0D3D51/propsys.pdb) |
 
 ### 7.0.14393
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 9f1974...<!-- 9f1974d229d112ba95bf2a1804edce918fafb5362d1fc184dff566c2c3210a1e --> | 2026-12-10 | KB5143581 | 7.0.14393.9685 | 7.0.14393.9685 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/6AEC36B2186000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/ED63B2895E8F48648DC1CC223E3DF9691/propsys.pdb) |
-| 268964...<!-- 26896478b6f1af3756d5b1bb59bf2c6be1c579b122cc882bac35fefb3ec3ee36 --> | 2026-10-26 | KB5134123 | 7.0.14393.4169 | 7.0.14393.4169 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/5FF78D0C185000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/022EDD1BDEED400789186516A92990C31/propsys.pdb) |
 
 ## ARM64 (release builds)
 
@@ -59,7 +54,6 @@
 | 449324...<!-- 449324628bcf4afa7d5bcf0827c1eb3b4bd58cd8b7a7948419d7ac049a28f4ec --> | 2026-11-19 | KB5132265 |  | 7.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/566D0D771dd000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/E20714675214BA5F6C92AD1B51AAF7FB1/propsys.pdb) |
 | 6494e4...<!-- 6494e4a889a4b151b62e410538883a19bd85fe75a227d4facb123c57e112b68e --> | 2026-11-10 | KB5132059 |  | 7.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/14759E7E2C3E5550059CE130E3D3FA741/propsys.pdb) |
 | 8540ec...<!-- 8540ec5c23db22047ddf909cd045e395763f607aa4233c6ef1cfe10f8d000aa0 --> | 2026-10-28 | KB5127653 |  | 7.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/840070001db000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/BF31258637CD0874E654CDC4ED8FE7841/propsys.pdb) |
-| 342136...<!-- 342136b10b25c6e21d2524f77cf2221e1d211e9110bf0d6f692b60eb87c62150 --> | 2026-10-26 | KB5134134 |  | 7.0.28000.3231 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/88992B4B1d7000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/A421DB8729271E2B6ACC54C132C8AE701/propsys.pdb) |
 
 ### 7.0.26100
 
@@ -69,21 +63,18 @@
 | 469c64...<!-- 469c64ffafbaaac32a479fcb82883f144810807e49ae15eccb3a26c98cdd97e5 --> | 2026-11-19 | KB5132057 |  | 7.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/B742C82F1c0000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/9CD1803AA61717CF03D09C55D73EA6BC1/propsys.pdb) |
 | cae57d...<!-- cae57d66ea4673b246e3dce53145aa7468bede0c180f358303058bdd7c5f2506 --> | 2026-11-10 | KB5132061 | 7.0.26100.9974 | 7.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/D649E0AF1bd000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/1663FE9F2EFD59D3355C107FF6E88C041/propsys.pdb) |
 | 192b6c...<!-- 192b6cdfb3ca589a163fb2a1d588dee6291b226c2e1a33cee5b7db2e9df14151 --> | 2026-10-28 | KB5127936 |  | 7.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/0EE4539E1bb000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/868017A7C2FACE99F1D993AB5928C4F71/propsys.pdb) |
-| cbc4e2...<!-- cbc4e21d1d1f218513346a0c04c36aa1926b6c6d4049ce4a2d9697277289602e --> | 2026-10-26 | KB5134133 | 7.0.26100.9711 | 7.0.26100.9711 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/A66E4B8F1bd000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/C702E93B3875E3260F58E629B6E865291/propsys.pdb) |
 
 ### 7.0.22621
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | bd9ddc...<!-- bd9ddcfe741b8bd43cdd4da4059d40b59863fe8e7292c371ab672b6db446f1f4 --> | 2026-11-13 | KB5136483 |  | 7.0.22621.7711 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/4AD331441e3000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/B0B85D69269E62029A166D6E42ED1A611/propsys.pdb) |
-| 649a9b...<!-- 649a9b711a6c91255e6db5c8e749195a8635503a2726c788303a737718eac318 --> | 2026-10-26 | KB5134130 |  | 7.0.22621.7517 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/58ADDEEA1e2000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/30039AE68EE76CDE2EDC86C2D2B5BDA91/propsys.pdb) |
 
 ### 7.0.19041
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 4dec1c...<!-- 4dec1c128a88fa936c396a920303fd926ada48df756d4c43d217427d132e82a3 --> | 2026-12-10 | KB5143583 |  | 7.0.19041.7844 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/46CEAC29f9000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/DF0B160442ECE6317CF72F442D90A4131/propsys.pdb) |
-| 2ff838...<!-- 2ff838597cd89b9204e2922bd4d4c2e0ddd82dbdff5ab7b39e9b0669168a8248 --> | 2026-10-26 | KB5134125 |  | 7.0.19041.7811 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/028EC761fb000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/22F20F458825D4844F5378FCBB38C1A81/propsys.pdb) |
 
 ## x64 (insider preview builds)
 
