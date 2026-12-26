@@ -6,7 +6,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| b2e6db...<!-- b2e6db80a2dc937f74c238a9f9cdf9de397e87c4fc8c558546769d7b8398efca --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.dll/D2055FF7fb000/logoncontroller.dll) | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.pdb/1C6CC4E668B356D7D3C0E17E5961A5D71/logoncontroller.pdb) |
+| b2e6db...<!-- b2e6db80a2dc937f74c238a9f9cdf9de397e87c4fc8c558546769d7b8398efca --> | 2026-12-11 | KB5143901 | 10.0.28000.3779 | 10.0.28000.3779 | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.dll/D2055FF7fb000/logoncontroller.dll) | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.pdb/1C6CC4E668B356D7D3C0E17E5961A5D71/logoncontroller.pdb) |
 | d9ef32...<!-- d9ef32a04b802937d0311eb1c77e7a7c03ee4b6c310834686d9a1ad1d27e0367 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.dll/56F3FB28fb000/logoncontroller.dll) | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.pdb/F85F96C20F7288E91D480867260E18F91/logoncontroller.pdb) |
 | 5f8959...<!-- 5f8959bb8de980b1f5269e2309c4c6443ad0f95caf48cb755f649e919eb4b31b --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.dll/A38296AFfb000/logoncontroller.dll) | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.pdb/9D21F9C094AEA90D5961817A2884DEFF1/logoncontroller.pdb) |
 
