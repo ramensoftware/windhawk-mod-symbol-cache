@@ -71,7 +71,6 @@
 | 6c9d3a...<!-- 6c9d3a95de56840201e5e00afd19a1db17bb59b99db29ab874a9f81036cff131 --> | 2026-11-20 | 89851b08...<!-- 89851b08-f15d-4997-bfc9-15f74b2d6dcc --> | 2610.12001.0.0 | 10.0.28000.3562 | [🟢](https://msdl.microsoft.com/download/symbols/startmenu.dll/6ACD81694bc000/startmenu.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartMenu.pdb/F6106DA183B040138FA58EE48263F42D1/StartMenu.pdb) |
 | 33c2ad...<!-- 33c2ad184cdf70035bd00f0af21aed8367fb799aa648a8f2ddf1a43d4267b81f --> | 2026-11-19 | 37a125b7...<!-- 37a125b7-8c85-4f15-a181-ab2cda7c6751 --> |  | 10.0.28000.3620 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/StartMenu.pdb/0A9A39907C514ED7BB74E0493B2C9E7C1/StartMenu.pdb) |
 | 1d27e3...<!-- 1d27e367292a93652429d914131d44fca0e0d157a72584d3b45893b81dc8c85f --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 2609.10000.0.0 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/startmenu.dll/6AA20BB14bf000/startmenu.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartMenu.pdb/56B534EB3B9E4FFBA4B0E7E44BD350EA1/StartMenu.pdb) |
-| 500d59...<!-- 500d5913d7e6f38d4e182565234e9b3d7d044ecad0dfa2285d68d3fcae14d5ce --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 2608.3000.0.0 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/startmenu.dll/6A70F7954dc000/startmenu.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartMenu.pdb/23E1B1B9B7704EDE92795F18584FF5F01/StartMenu.pdb) |
 
 ### 10.0.26100
 

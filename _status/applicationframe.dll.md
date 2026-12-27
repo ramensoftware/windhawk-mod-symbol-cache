@@ -123,7 +123,6 @@
 | 7357f0...<!-- 7357f0811f49e44873a9ea8842c0df617e04d562ea9aa940444a6fb7cafa8ede --> | 2026-11-13 | 3c56791e...<!-- 3c56791e-9718-4ba7-bf14-90863212d38a --> |  | 10.0.28000.3612 | 🔴 | ❓ |
 | 6009a6...<!-- 6009a6c361f36be20f38db525dd385012f9e4eb358f7a6a310f4221fb867b12b --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/applicationframe.dll/2D80EF70b4000/applicationframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/683A1D2797D99C160255ED47D840B9C71/ApplicationFrame.pdb) |
 | e14897...<!-- e14897355a9e5176b6c7e57b207111f1e70245ca2968fa9392ef13404180adcf --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/applicationframe.dll/98F7DDF1b4000/applicationframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/99F5E9EE484F603F6A20B5BA3F4D1C581/ApplicationFrame.pdb) |
-| a74a1d...<!-- a74a1da43d79c261ade35aae44ed87905cd7364833d238e4609422555bb75498 --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/applicationframe.dll/A02D2579b6000/applicationframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/BFA165B8A6FDE0A8194EE64117098CF31/ApplicationFrame.pdb) |
 
 ### 10.0.26100
 
@@ -146,7 +145,6 @@
 | 362ee8...<!-- 362ee83443fa6a3d49508cfbcecf639def52bdee55393eeab6cf35aff16f6572 --> | 2026-11-16 | 5f5dba53...<!-- 5f5dba53-64ac-4815-bbdd-0e63ce84ab27 --> |  | 10.0.26100.10003 | 🔴 | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/D9B33C1DD61FD4C16FF41EE3F2BAB77A1/ApplicationFrame.pdb) |
 | 644f75...<!-- 644f7590014e616b33f4c830cd7ef64137a41b26f4cb020797394a37e8e8317a --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> |  | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/applicationframe.dll/88E45D2Fb5000/applicationframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/747F72195728A7058A098B0AE05787F51/ApplicationFrame.pdb) |
 | 18ab80...<!-- 18ab802611b1bb0c69e15f9fe848f28eb8d6714eab00423e66c839c2342a7fb6 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> |  | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/applicationframe.dll/343DDD16b5000/applicationframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/B43A886603D26F4AF7353ABE39942C4C1/ApplicationFrame.pdb) |
-| fdf41d...<!-- fdf41d26b46e8e231200578089d3d0717d7a5c023d2e7a50e9e6b51522b80084 --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> | 10.0.26100.9807 | 10.0.26100.9807 | [🟢](https://msdl.microsoft.com/download/symbols/applicationframe.dll/D7009A2Cb5000/applicationframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/A1ADB31EC3FCE18FA9B8F5615CECE0771/ApplicationFrame.pdb) |
 
 ### 10.0.22621
 

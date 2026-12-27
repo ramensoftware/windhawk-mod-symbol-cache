@@ -116,7 +116,6 @@
 | 86ba8c...<!-- 86ba8c596cd1e44c1cdfd6cf55bb86735656eca90facb65120645041ab54cbe3 --> | 2026-11-13 | 3c56791e...<!-- 3c56791e-9718-4ba7-bf14-90863212d38a --> |  | 10.0.28000.3612 | 🔴 | ❓ |
 | 67b6c8...<!-- 67b6c845131de8ac9bdafe97ca0b67e73f6020f96d3be0ec7bfd8a88ff614261 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/A52C525B51000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/216DFBEDC2BE9FDE379207818D91640D1/ActionCenter.pdb) |
 | f61b13...<!-- f61b138921e768d6b274cb3e9c77ccbdb039329c8bac14c5de548fb9364af7be --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/56AFD2C951000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/CCE17F73AB550B45B806545EC3DBE4381/ActionCenter.pdb) |
-| 9c6c3b...<!-- 9c6c3bdf7372b75e0481eef514200b4e6cef2d602ff022abbd4a49756f18a059 --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 10.0.28000.2804 | 10.0.28000.2804 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/F743FD1552000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/9D802BD27AF2B507B36E319DCFBA28031/ActionCenter.pdb) |
 
 ### 10.0.26100
 
@@ -130,7 +129,6 @@
 | 4535d3...<!-- 4535d398a41618f8bb6a71df7bac6a6b8113a6448d496994f476201182fee8bf --> | 2026-12-16 | 653a665f...<!-- 653a665f-96db-4abc-ab43-145e8a59be0d --> | 10.0.26100.6 | 10.0.26100.6 | [🔴](https://msdl.microsoft.com/download/symbols/actioncenter.dll/6B2BBAD353000/actioncenter.dll) | ❓ |
 | c660ba...<!-- c660ba33573f2a389c5edc1d3702b1907488e959293689e333395363d932f47a --> | 2026-12-15 | b7ecd7ba...<!-- b7ecd7ba-2add-4113-9f05-6dafe25773b2 --> | 10.0.26100.8972 | 10.0.26100.8972 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/A8F3405C53000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/12A50C940C45C82918969C907A7442711/ActionCenter.pdb) |
 | d478bf...<!-- d478bff2671d1f24de23e5361936b47bbab46748d89c194461ec65bdc67d5f08 --> | 2026-12-14 | 1c84fb64...<!-- 1c84fb64-e6c3-4c4e-81c9-9ee4e3790eb3 --> | 10.0.26100.9836 | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/8E7596A153000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/4D5F17DA23242BD1C6857E6658A9D00A1/ActionCenter.pdb) |
-| 3d3876...<!-- 3d38767be615ffd400f369b55d5d53f9aeeda0ce6ab63fa578387110880334d2 --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> | 10.0.26100.9807 | 10.0.26100.9807 | [🟢](https://msdl.microsoft.com/download/symbols/actioncenter.dll/9F3E514E53000/actioncenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ActionCenter.pdb/DCC5A09A789CECF3A87AEB016F69FDC51/ActionCenter.pdb) |
 
 ### 10.0.22621
 

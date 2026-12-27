@@ -125,7 +125,6 @@
 | 29afc6...<!-- 29afc615c0530d19443b13cf5b62a4206dd7260b815ee548844ef10648904798 --> | 2026-11-13 | 3c56791e...<!-- 3c56791e-9718-4ba7-bf14-90863212d38a --> |  | 10.0.28000.3612 | 🔴 | ❓ |
 | 83c7c8...<!-- 83c7c893bbae838eeb325a6b6823d1e082dee6a1df8b85429ccb959ec17c208c --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/themeui.dll/6B2284C896000/themeui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ThemeUI.pdb/A2D1C382EBFE12CCF0F09CDF064684B71/ThemeUI.pdb) |
 | d82247...<!-- d8224731de01bf40687e9ba35a580ef869263f285450afc32d9a42cf6d249823 --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/themeui.dll/009D686996000/themeui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ThemeUI.pdb/FB167998EFF34E2A430B117E7A5F2C2C1/ThemeUI.pdb) |
-| 6f3e32...<!-- 6f3e327917c9ad863f2445fdcfb859087ff2d8800cfc076ce7c1e0908709bfb7 --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/themeui.dll/ACAC732A99000/themeui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ThemeUI.pdb/53125BFA810453E49BB394841970F7601/ThemeUI.pdb) |
 
 ### 10.0.26100
 
@@ -148,7 +147,6 @@
 | 63e531...<!-- 63e53170490db61083510e0d0dd23f66e0bbe906b3c595af4adad9d94e30dde3 --> | 2026-11-16 | 5f5dba53...<!-- 5f5dba53-64ac-4815-bbdd-0e63ce84ab27 --> |  | 10.0.26100.10003 | 🔴 | [🟢](https://msdl.microsoft.com/download/symbols/ThemeUI.pdb/36374C3123921E721883DD124D24DB6E1/ThemeUI.pdb) |
 | 0d002f...<!-- 0d002f58b7193fc904607ce015ac395786c5d22073a1f035c68fd67b7cee1eb2 --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> | 10.0.26100.9836 | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/themeui.dll/BD211EE898000/themeui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ThemeUI.pdb/57E82B279D826F837DC5F1E8117338051/ThemeUI.pdb) |
 | f47aa2...<!-- f47aa2b6a89c9a8a0dda88c67a96863c15c7df15a61651710af57e9a4a5801f5 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> |  | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/themeui.dll/C55E192498000/themeui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ThemeUI.pdb/286C36600E9FC67923020D9D482A10841/ThemeUI.pdb) |
-| bd8b86...<!-- bd8b86fc09a5246f347f3f229622e604443698342c5bfc90e5645c4306a663de --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> | 10.0.26100.9807 | 10.0.26100.9807 | [🟢](https://msdl.microsoft.com/download/symbols/themeui.dll/A590114698000/themeui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ThemeUI.pdb/99BEE90CD374C831C5918B234525518A1/ThemeUI.pdb) |
 
 ### 10.0.22621
 

@@ -116,7 +116,6 @@
 | ac42da...<!-- ac42da8cff458c0272e58cf38738d1fbd5696a74a2a7316cc219baf827c3a276 --> | 2026-12-12 | 0fcd94fe...<!-- 0fcd94fe-c49d-491e-973c-15c50760d735 --> | 10.0.28000.1 | 10.0.28000.1 | [🟢](https://msdl.microsoft.com/download/symbols/usoapi.dll/2674882F32000/usoapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UsoApi.pdb/56A6E856BB228EDD324508980DFC21721/UsoApi.pdb) |
 | 5e338e...<!-- 5e338e0af02ea1c6432cbec6b751726a118905fa7f1d93e83b606bd42f105f91 --> | 2026-11-17 | de38e33e...<!-- de38e33e-b4cc-430e-bfd9-a40b99c28034 --> | 10.0.28000.3002 | 10.0.28000.3002 | [🟢](https://msdl.microsoft.com/download/symbols/usoapi.dll/0CE2704E34000/usoapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UsoApi.pdb/29AE17D8E9A053700200BEDB9D54BD501/UsoApi.pdb) |
 | 74e710...<!-- 74e710fbdaea8093d0ef2120631cb8839f89735ef887b7c1e44a289e69555419 --> | 2026-11-13 | e250fa19...<!-- e250fa19-30d0-4855-9e78-61704792e155 --> |  | 10.0.28000.3023 | [🟢](https://msdl.microsoft.com/download/symbols/usoapi.dll/0722901434000/usoapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UsoApi.pdb/1C3425432D5868C7BA1F09879C0C8C2B1/UsoApi.pdb) |
-| 4dad1e...<!-- 4dad1e9def6a2ff177adaea26555e877f33e3dc75247666b96dea760dfd59c61 --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/usoapi.dll/AC85E1AF36000/usoapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UsoApi.pdb/C8C7EA0E51B357DEA67B6D3E459A28C81/UsoApi.pdb) |
 
 ### 10.0.26100
 
@@ -147,7 +146,6 @@
 | b1d4c5...<!-- b1d4c55f8594f5a8dd07fd9a461aa176e2dac65ca40de50ab98a525a7ede65fb --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> | 10.0.26100.9871 | 10.0.26100.9871 | [🟢](https://msdl.microsoft.com/download/symbols/usoapi.dll/7A8CE70438000/usoapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UsoApi.pdb/80ACBD3C6C3901CEB7E1776605E593CF1/UsoApi.pdb) |
 | 28384b...<!-- 28384bc9b0da8e1c97b9dbbac21cf5152b8dce77b6ec6fbbd387f65db6ef49a9 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 10.0.26100.9882 | 10.0.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/usoapi.dll/796E151338000/usoapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UsoApi.pdb/5C6075741562FC7703F25CB8F9DF7FDB1/UsoApi.pdb) |
 | fec707...<!-- fec707f2ab6c5395175a1bbc4a5b47ffa2a9ce6079f3cc798ba7a943979f8b7a --> | 2026-11-02 | b13f30a8...<!-- b13f30a8-4b5d-47ef-a689-d7d026da9ad5 --> | 10.0.26100.9817 | 10.0.26100.9817 | [🟢](https://msdl.microsoft.com/download/symbols/usoapi.dll/FB0658D336000/usoapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UsoApi.pdb/E8D90387D5A58ABB5C8C7C049E67ECA81/UsoApi.pdb) |
-| a1d8ac...<!-- a1d8acbd7555244283300b7deb6e5c20b52a2fc1e8591751e4d29026bcd3c963 --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> | 10.0.26100.9807 | 10.0.26100.9807 | [🟢](https://msdl.microsoft.com/download/symbols/usoapi.dll/0F0D5E9636000/usoapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UsoApi.pdb/2C2A5A7FFA65D423FE4885041FE135FE1/UsoApi.pdb) |
 
 ### 10.0.22621
 

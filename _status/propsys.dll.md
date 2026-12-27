@@ -137,7 +137,6 @@
 | 064a64...<!-- 064a64ff500cb1ff5c2645f42fa363174e0ef5cc119654f467c9e1a0f75b5fd0 --> | 2026-10-30 | 63e3467c...<!-- 63e3467c-e031-4c2d-b7c8-e32b12753247 --> |  | 7.0.28000.3393 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/B8B4B07Bf7000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/29C8600A3220FC5D3058A4BF95C3776C1/propsys.pdb) |
 | 4d73f5...<!-- 4d73f563aba2eff4817b4aee634476876f154ae2872f92441f2458264a518fb9 --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 7.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/15340055f7000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/CAC0B7D1E01FC021DDAD36AE181019601/propsys.pdb) |
 | 28e2e9...<!-- 28e2e9a19c057f8af9b07c0511906d6b21985b3c2b8cea616a80cfbcc1fb8bba --> | 2026-10-28 | 8f550c54...<!-- 8f550c54-da87-45d3-89e3-0c03a6f16ae8 --> |  | 7.0.28000.3365 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/251FDBF26465246EE7635C1F7FD16B051/propsys.pdb) |
-| 2aad1a...<!-- 2aad1aee2fcb7effd52c164884d8eb127b3ab9189aa0bf52c65215757e9912ec --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 7.0.28000.3086 | 7.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/98BD789Ffb000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/E4F5E746C98483D41F0B2D3C659D7C051/propsys.pdb) |
 
 ### 7.0.26100
 
@@ -166,7 +165,6 @@
 | 913345...<!-- 9133454f571fafb951e2b5c201b0785d4721bc62466dbca8820f4160472b23ca --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 7.0.26100.9882 | 7.0.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/AE8A63FEf5000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/F3F4EB94C2C7BF2073B38CA338FA86D31/propsys.pdb) |
 | 7a3990...<!-- 7a3990cb31e5ac8c2f723a0a219fd69b1d74ce850ee659666f958fe3aad647ed --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 7.0.26100.9843 | 7.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/BC39212Df5000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/83E1F2D1494709D2AD831644A26062CD1/propsys.pdb) |
 | 1bf22c...<!-- 1bf22cb3fdbb51dcdf192d8108ffea82aa08161b305b2eb0a22b76eec171ad5b --> | 2026-11-02 | b13f30a8...<!-- b13f30a8-4b5d-47ef-a689-d7d026da9ad5 --> | 7.0.26100.9818 | 7.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/800A7D25f4000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/F3003AB1A0902F32A86D2CC613C774461/propsys.pdb) |
-| bf77b6...<!-- bf77b6a0ca4a04b2f85cabc959dbb1a0358047ec8f95901615bdb6b1eacd5a42 --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> | 7.0.26100.9807 | 7.0.26100.9807 | [🟢](https://msdl.microsoft.com/download/symbols/propsys.dll/5A778014f4000/propsys.dll) | [🟢](https://msdl.microsoft.com/download/symbols/propsys.pdb/8B5D84CF3BECE23B1C6A0D216CD476C01/propsys.pdb) |
 
 ### 7.0.22621
 

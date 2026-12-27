@@ -123,7 +123,6 @@
 | d309d8...<!-- d309d84821d342e58478625ade919caef178b873d3832b671943f4f52172cc02 --> | 2026-11-13 | e250fa19...<!-- e250fa19-30d0-4855-9e78-61704792e155 --> |  | 10.0.28000.3442 | [🔴](https://msdl.microsoft.com/download/symbols/magnify.exe/E93B846714c000/magnify.exe) | ❓ |
 | 55a0e1...<!-- 55a0e1196a49e6a651fccb83c2b984aedd3eace964ccc13a8ca7ee1be446867d --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 10.0.28000.3365 | 10.0.28000.3365 | [🔴](https://msdl.microsoft.com/download/symbols/magnify.exe/BE4DABEF136000/magnify.exe) | ❓ |
 | e1e16d...<!-- e1e16da76b259b1f427a6d78f26bd0a798c13c2ae80039e448585f7d647b825b --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🔴](https://msdl.microsoft.com/download/symbols/magnify.exe/8D54A68614c000/magnify.exe) | ❓ |
-| 9391ee...<!-- 9391eebdfee931891b484269ae2e5d640d7c55e1836f70650b85e9bc8a70837d --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 10.0.28000.3086 | 10.0.28000.3086 | [🔴](https://msdl.microsoft.com/download/symbols/magnify.exe/1AA464AF121000/magnify.exe) | ❓ |
 
 ### 10.0.26100
 
@@ -151,7 +150,6 @@
 | 0c3b8a...<!-- 0c3b8a7c4c987e3abbc484258aaeeb58d8c3b3217849856d4d668ee8f09e0d3d --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 10.0.26100.9882 | 10.0.26100.9882 | [🔴](https://msdl.microsoft.com/download/symbols/magnify.exe/E896D4C4151000/magnify.exe) | ❓ |
 | f9a0f7...<!-- f9a0f713f39897f12024ae36727642a487b5051d0c78c04cb6e70e0e45be4009 --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> | 10.0.26100.9843 | 10.0.26100.9843 | [🔴](https://msdl.microsoft.com/download/symbols/magnify.exe/9D074D0E14d000/magnify.exe) | ❓ |
 | 2d5f20...<!-- 2d5f20e368faa7437331f2246b8ba7e00fc8a7d87b516f2e22d11e3a1f3aedac --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> | 10.0.26100.9836 | 10.0.26100.9836 | [🔴](https://msdl.microsoft.com/download/symbols/magnify.exe/8FA5D69D14d000/magnify.exe) | ❓ |
-| da6a72...<!-- da6a72b2ea47223a07964fcc882f4508f1bf998a37724dd65f79765f036f063e --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> | 10.0.26100.9807 | 10.0.26100.9807 | [🔴](https://msdl.microsoft.com/download/symbols/magnify.exe/1BED792C14a000/magnify.exe) | ❓ |
 
 ### 10.0.22621
 

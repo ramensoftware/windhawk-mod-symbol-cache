@@ -117,7 +117,6 @@
 | e7a70a...<!-- e7a70aefc6c01a28fe02bceaeff44fbe2c3d940cbd769d2cbc82a8b91bed9c53 --> | 2026-11-13 | 3c56791e...<!-- 3c56791e-9718-4ba7-bf14-90863212d38a --> |  | 10.0.28000.3612 | 🔴 | ❓ |
 | c30365...<!-- c30365d23a2bd90b8dd97c39c32984fe122626fcd246dcbdc9c465ea8bfff7ea --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/notepad.exe/FE3E831E59000/notepad.exe) | [🟢](https://msdl.microsoft.com/download/symbols/notepad.pdb/88FB7D8785FF1D2B25ACF1989DBFB3441/notepad.pdb) |
 | ea08fc...<!-- ea08fc99980cb2a1d716aff5826c72ccf926b862b0543f33ea4020bcca820d89 --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/notepad.exe/F42FF53059000/notepad.exe) | [🟢](https://msdl.microsoft.com/download/symbols/notepad.pdb/81A689BF5AFA903E13F297308C67F42C1/notepad.pdb) |
-| 87ca82...<!-- 87ca8213820a0ecac9cd131b5e6be9268a56e4e121482a5816ee7baefc9ce042 --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 10.0.28000.2804 | 10.0.28000.2804 | [🟢](https://msdl.microsoft.com/download/symbols/notepad.exe/62B5588759000/notepad.exe) | [🟢](https://msdl.microsoft.com/download/symbols/notepad.pdb/B9C47CCA9C173071E953F01F7C047ECB1/notepad.pdb) |
 
 ### 10.0.26100
 
@@ -134,7 +133,6 @@
 | 468ffe...<!-- 468ffe129c395abf6b21a09efdf261910a95fb98aa982ead73caa7b2b684577e --> | 2026-12-10 | 3765a692...<!-- 3765a692-3205-48c4-835a-d24ae96af4ab --> | 10.0.26100.9278 | 10.0.26100.9278 | [🟢](https://msdl.microsoft.com/download/symbols/notepad.exe/112F10A45a000/notepad.exe) | [🟢](https://msdl.microsoft.com/download/symbols/notepad.pdb/7C615E8830F1E7745577F37A0DDC2E7E1/notepad.pdb) |
 | 71e58e...<!-- 71e58e893a4eead5f73897eb9a6dbcb8b0acebfe08ec741ca0992c8a8527e82d --> | 2026-11-16 | 5f5dba53...<!-- 5f5dba53-64ac-4815-bbdd-0e63ce84ab27 --> | 10.0.26100.9739 | 10.0.26100.9739 | [🟢](https://msdl.microsoft.com/download/symbols/notepad.exe/A71A41335a000/notepad.exe) | [🟢](https://msdl.microsoft.com/download/symbols/notepad.pdb/735428C6F2085DB08A000E27129F0BF01/notepad.pdb) |
 | a48a45...<!-- a48a4553d62c62a59c46fff60552ff9693ff268561deebf19fa4cf10c1dda3a8 --> | 2026-11-16 | c3e98026...<!-- c3e98026-e31c-4082-98e8-b5a7ef6b4cf7 --> | 10.0.26100.9596 | 10.0.26100.9596 | [🟢](https://msdl.microsoft.com/download/symbols/notepad.exe/A4FA85EA5a000/notepad.exe) | [🟢](https://msdl.microsoft.com/download/symbols/notepad.pdb/03B133CBD69896B2229AEDF2ECF3AAB21/notepad.pdb) |
-| ffc05f...<!-- ffc05f65bf482095b83fbafcab856d7ea31f13f1c9af3cb1490fca55c3780906 --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> | 10.0.26100.9807 | 10.0.26100.9807 | [🟢](https://msdl.microsoft.com/download/symbols/notepad.exe/581DE1D95a000/notepad.exe) | [🟢](https://msdl.microsoft.com/download/symbols/notepad.pdb/1F183BF802A8BC918DF763FAB0DC3B461/notepad.pdb) |
 
 ### 10.0.22621
 

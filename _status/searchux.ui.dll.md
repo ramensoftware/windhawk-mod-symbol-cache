@@ -78,7 +78,6 @@
 | 6bf73a...<!-- 6bf73a78547f069d626b6c8eee388c0e62e707ed9881c8720e65c76c1b69c306 --> | 2026-11-19 | 37a125b7...<!-- 37a125b7-8c85-4f15-a181-ab2cda7c6751 --> |  | 10.0.28000.3620 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/SearchUx.UI.pdb/ECDDA9A0191945758B3797EBD95550A81/SearchUx.UI.pdb) |
 | e32494...<!-- e3249493295a8c1f213ed1bfcd95273bcf9d7673663bd6db9734a0d616324752 --> | 2026-11-13 | 3c56791e...<!-- 3c56791e-9718-4ba7-bf14-90863212d38a --> |  | 10.0.28000.3612 | 🔴 | ❓ |
 | aaf80a...<!-- aaf80afcafb87a3d1ce4f7b4b16ae42f4338e99f3859854d97c57035d6c76536 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/searchux.ui.dll/6AB5CD37bcf000/searchux.ui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SearchUx.UI.pdb/7E3F58AEF13B46B781154A1C5464F7DA1/SearchUx.UI.pdb) |
-| c911db...<!-- c911dbc3015188b43c967f238c544c638d9b21ef98489925b7cca97494997240 --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 2608.3000.0.0 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/searchux.ui.dll/6A70FEE6bd1000/searchux.ui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SearchUx.UI.pdb/C2879607F4B44B9CA790515C12F8DCDF1/SearchUx.UI.pdb) |
 
 ### 10.0.26100
 

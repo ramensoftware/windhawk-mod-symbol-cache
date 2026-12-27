@@ -124,7 +124,6 @@
 | eec80a...<!-- eec80a0f3578f88245e59e99dbb1e8b28e7f7a82571f710e75830e031a2a3731 --> | 2026-11-13 | e250fa19...<!-- e250fa19-30d0-4855-9e78-61704792e155 --> |  | 10.0.28000.3442 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/75C14432d8000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/A3E272BA024E5FEBCEBA397BD91C2AEF1/FveWiz.pdb) |
 | e53626...<!-- e53626d458ac7a055e5df76a3b5b4c033ed361fbed0cc987cd523417515924dc --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/fvewiz.dll/F31AF138d8000/fvewiz.dll) | [🟢](https://msdl.microsoft.com/download/symbols/FveWiz.pdb/33F516A8F884260297408CC52C68BABC1/FveWiz.pdb) |
 | 124ff9...<!-- 124ff9c3228c7e0743f9ec3a176916f502a811da594e6ee9dae112bfdad39c1e --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🔴](https://msdl.microsoft.com/download/symbols/fvewiz.dll/3C2AADE5d8000/fvewiz.dll) | ❓ |
-| 0525cd...<!-- 0525cda5cf723ee059a90de93d896a1d7011c16ca4e32b9546f0ed0c9331ad45 --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> |  | 10.0.28000.3086 | [🔴](https://msdl.microsoft.com/download/symbols/fvewiz.dll/4261FC22da000/fvewiz.dll) | ❓ |
 
 ### 10.0.26100
 
@@ -149,7 +148,6 @@
 | 32096d...<!-- 32096d71be701ebaa4e68858d96997998b0a4c073980e25f25a05fe58db05568 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> |  | 10.0.26100.9882 | [🔴](https://msdl.microsoft.com/download/symbols/fvewiz.dll/337448D2db000/fvewiz.dll) | ❓ |
 | 23c8a4...<!-- 23c8a49bdf84673f10e827d4b036dd8afcde0c81085dac9220616d26bb3f67ae --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> |  | 10.0.26100.9836 | [🔴](https://msdl.microsoft.com/download/symbols/fvewiz.dll/DFF6B607db000/fvewiz.dll) | ❓ |
 | 3f0971...<!-- 3f0971a8946466d07444778b31eaf0d7e745ad7e5b2ef6c72e56314298d75796 --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> |  | 10.0.26100.9767 | [🔴](https://msdl.microsoft.com/download/symbols/fvewiz.dll/B85D9B72db000/fvewiz.dll) | ❓ |
-| 18e656...<!-- 18e656b7bc2ec261bd7901db9a878238102a561704708e0919c0d16fb9015b6e --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> |  | 10.0.26100.9807 | 🔴 | ❓ |
 
 ### 10.0.22621
 

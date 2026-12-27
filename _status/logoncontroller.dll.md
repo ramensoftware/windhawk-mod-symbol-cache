@@ -133,7 +133,6 @@
 | 5f8959...<!-- 5f8959bb8de980b1f5269e2309c4c6443ad0f95caf48cb755f649e919eb4b31b --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.dll/A38296AFfb000/logoncontroller.dll) | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.pdb/9D21F9C094AEA90D5961817A2884DEFF1/logoncontroller.pdb) |
 | 0ba825...<!-- 0ba8259632c2a3a49fc4de4521bd7fb53343cdd4b5a03b089e55600a0a83c4ec --> | 2026-11-06 | 5843705f...<!-- 5843705f-1c98-404a-a371-de61bb26c07e --> |  | 10.0.28000.3393 | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.dll/4CBE2645fb000/logoncontroller.dll) | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.pdb/4196EE5C3A90FB5A12CC4F195424252E1/logoncontroller.pdb) |
 | 40ee72...<!-- 40ee72160c9fda620465a107c50481241b5df741bd9bed493e9796d33b152245 --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.dll/3C1685C7fb000/logoncontroller.dll) | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.pdb/8B3DEAD2A4FCF5ADE6374587111B5F031/logoncontroller.pdb) |
-| 3438be...<!-- 3438beae6c88baee117b5d517ffb30308f420567070b06ce7a9ea6b3db2bfe0a --> | 2026-10-27 | a7fff915...<!-- a7fff915-161e-425b-b467-15932061440c --> | 10.0.28000.3086 | 10.0.28000.3086 | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.dll/4F22C1A0f0000/logoncontroller.dll) | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.pdb/0168BBB37246754D4C036196169909BA1/logoncontroller.pdb) |
 
 ### 10.0.26100
 
@@ -159,7 +158,6 @@
 | f0d671...<!-- f0d671f19a6a6d5ffb66dd89c15504835173438065de0b663302b5ba941faa25 --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> |  | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.dll/98D4E7EAfc000/logoncontroller.dll) | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.pdb/3D7063B02F0556041643DEAAC6A0D7161/logoncontroller.pdb) |
 | 9ab2e3...<!-- 9ab2e38aa67b5918a30721b4ddde4625f91b50d4dd593951dbb7dfc39941bd1c --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 10.0.26100.9882 | 10.0.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.dll/2BF2BEEDfc000/logoncontroller.dll) | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.pdb/B5B9B09E05F421455B81AA52148E18E41/logoncontroller.pdb) |
 | 33f093...<!-- 33f0935ef3f106abb2a2763e48dccda7fc07bfabd89e07b74da68454a9666ba6 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 10.0.26100.9843 | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.dll/40AB01B1fc000/logoncontroller.dll) | [🟢](https://msdl.microsoft.com/download/symbols/logoncontroller.pdb/59F425593588B89AA855FB0C0B8439341/logoncontroller.pdb) |
-| 3ef976...<!-- 3ef9765acc25ee8c1988f2b0c8cb41bde811af735ed2da13143ce9a6ca98e13a --> | 2026-10-27 | b761d9de...<!-- b761d9de-8997-4056-ac72-25aefbe93548 --> |  | 10.0.26100.9807 | 🔴 | ❓ |
 
 ### 10.0.22621
 
