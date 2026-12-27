@@ -37,7 +37,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 77e00f...<!-- 77e00fa251bdd2cf762910a2adc6e4fb32039474f574162836d0d027ae0b3cb1 --> | 2026-12-10 | KB5143582 |  | 10.0.17763.9623 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/2371CDB9361000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/79FCEAF87E08C3F159CCDE9C489824FF1/dwmcore.pdb) |
+| 77e00f...<!-- 77e00fa251bdd2cf762910a2adc6e4fb32039474f574162836d0d027ae0b3cb1 --> | 2026-12-10 | KB5143582 | 10.0.17763.9623 | 10.0.17763.9623 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/2371CDB9361000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/79FCEAF87E08C3F159CCDE9C489824FF1/dwmcore.pdb) |
 | d30649...<!-- d3064900666aba02cf6381b21d23834430da8e70c468518ec9c09c25bd99b914 --> | 2026-11-13 | KB5136490 |  | 10.0.17763.9479 | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.dll/5782449D361000/dwmcore.dll) | [🟢](https://msdl.microsoft.com/download/symbols/dwmcore.pdb/DCF8C2EA52C4854A902C844F7AB64E101/dwmcore.pdb) |
 
 ### 10.0.14393
