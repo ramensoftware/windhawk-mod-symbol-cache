@@ -53,7 +53,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | a8ba48...<!-- a8ba484086dd68ca2187380ec93ce04ef943fcd88b88d134bfdfb564855ee965 --> | 2026-12-11 | KB5143899 | 10.0.26100.10068 | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/usoapi.dll/870A462771000/usoapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UsoApi.pdb/7975C6E5060117DFDC3ADA6ABA8B32D31/UsoApi.pdb) |
 | 808a5a...<!-- 808a5a9435a43ba77016493068909d65cc923a51731a4b3dd146f67228a24a6f --> | 2026-11-10 | KB5132061 | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/usoapi.dll/2C7AFC0F6e000/usoapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UsoApi.pdb/1E3EB4372268F07E5CA73D4E9656BA121/UsoApi.pdb) |
-| 32d757...<!-- 32d7576fb217c684099d08e22f158b4d8403ef481bf5a6497ce37b14dd8e88de --> | 2026-10-28 | KB5127936 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/usoapi.dll/4E87FA026e000/usoapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/UsoApi.pdb/6C6D89D15D027AC6FBE2A0A9C896BE1B1/UsoApi.pdb) |
 
 ### 10.0.22621
 

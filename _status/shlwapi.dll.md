@@ -11,7 +11,6 @@
 | 5b0cd2...<!-- 5b0cd2ce8dc406e83165b72c5e032db0b51ed6b15c7090f5e347534e916904c0 --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/99EE727467000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/72FB1EA5415C9DB2C8184A3539B77B7F1/shlwapi.pdb) |
 | 0f3e1d...<!-- 0f3e1d2601edc47bd0f991162084d9bd2d531abf87109a0824b665c4f1a0cd1a --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/CCD4EF6814000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/675928147E2E2334970C44496C16D66A1/shlwapi.pdb) |
 | b48103...<!-- b481035f92e44edd50a11d5c157460635324b03901df28542a7c7a6dde1e8f8b --> | 2026-11-10 | KB5132059 | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/3CBD141065000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/ECAC0B4DE3EA4F68B671E3E13AD47BE21/shlwapi.pdb) |
-| 8bee8a...<!-- 8bee8a9a348994b7a8e7309edbe61d98c35d18f0a736fd52120c869987509f33 --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/DCBBC555E1B8085CA368669CA27B85B01/shlwapi.pdb) |
 
 ### 10.0.26100
 
@@ -23,7 +22,6 @@
 | 869bdd...<!-- 869bdd06110661c194b777d03db78b32fd164bc1a48d85bfab35a82166f978d6 --> | 2026-11-19 | KB5132057 | 10.0.26100.10068 | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/625C7BEF68000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/924107D35EE2CBB3EA3BD9C40C2EECFC1/shlwapi.pdb) |
 | e0d73d...<!-- e0d73df5d1bc246cc6c9ecddeb78d81be0536f6f7640dadd8babbaa15eadad42 --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9974 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/1A5EFE694C0C01E95B5A27388C49E50B1/shlwapi.pdb) |
 | 855aa0...<!-- 855aa0dc138d81ce2491f5c96cbcbc33d72eac697d6b447b80e81b9a378a320a --> | 2026-11-10 | KB5132061 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/72000BE568000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/E26DF934169579B9B46DD67AED3F9E781/shlwapi.pdb) |
-| aa68fd...<!-- aa68fddc3372d15dfe536b2c676bd2b6c48dceddaf01adb1ea9050d894196577 --> | 2026-10-28 | KB5127936 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/CC6F8A8814000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/F1E4F684C4872D995E2B9B3A1756415E1/shlwapi.pdb) |
 
 ### 10.0.22621
 
@@ -66,7 +64,6 @@
 | a2189a...<!-- a2189a53163f519b9ff222f0ff15567349d3185e6192f8bc83f0530b84f71f0d --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/D2B378EE2a000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/6F21D7076315B47092B97C67495AA19E1/shlwapi.pdb) |
 | 092a23...<!-- 092a23b6b421ddd46d2bf2f4e0afd1cc41827fd2ae8246eabef3bc83d3fd10ff --> | 2026-11-19 | KB5132265 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/D00DF9BEc2000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/AF02AE8E04E648BAC8EB846D763CDD071/shlwapi.pdb) |
 | e180cc...<!-- e180ccda7e6821717cdd7e7d79f35f81a11c03fecf06974417a0fac8fdb39ecb --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/0F96320Dbe000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/483ED9B105A9D1CA796B4D6F39D7E39A1/shlwapi.pdb) |
-| 9cdc15...<!-- 9cdc1519501bb6667c9adaf69fa7ecdb81beefe47cb2bfa57d819e8b2860f466 --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/CB6C0D4E2a000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/C00C7F5921A20B93DFFDB560DBE932A91/shlwapi.pdb) |
 
 ### 10.0.26100
 
@@ -78,8 +75,6 @@
 | ca010b...<!-- ca010bf0d15a4882b6e30ceedbd3e06c395745fda4e7f533266f7deb566c92e2 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/7BCA2DCB2a000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/3ECCE89BCD2E2556BCA395136DAA9E7D1/shlwapi.pdb) |
 | a74335...<!-- a7433526c7986a5d3002ebeb7da39c3f1213af6953742d0dbe5ac19bc4d5ed74 --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9974 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/4A00AE442FCC4CBE18490839D715CEF41/shlwapi.pdb) |
 | 60332d...<!-- 60332d5ac2d7f2ab5465c6f408aee414ae8b099210897ebaed7ae34b0c552ecc --> | 2026-11-10 | KB5132061 | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/4928C7F3be000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/1D4F6CDDF5779ACA3F073D89E9F701011/shlwapi.pdb) |
-| d750a6...<!-- d750a66c9d50bc24994cf6129401485c653ba8cb78acfab2734cb709efdbc1f5 --> | 2026-10-28 | KB5127936 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/10081EA1be000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/B9FC8D70EBE1254E4DD395B9F1FEB7DF1/shlwapi.pdb) |
-| 2a3a9b...<!-- 2a3a9ba0ec568a20f0176ef753744afa68984f1750fe497a09604ef5ecc2adbe --> | 2026-10-28 | KB5127936 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.dll/E8EFDC292a000/shlwapi.dll) | [🟢](https://msdl.microsoft.com/download/symbols/shlwapi.pdb/BA20F30BF218CE59037E1A2575EEB94D1/shlwapi.pdb) |
 
 ### 10.0.22621
 

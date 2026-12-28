@@ -80,6 +80,7 @@
 | [winbrand.dll](winbrand.dll.md) |
 | [windows.internal.graphics.display.displayenhancementmanagement.dll](windows.internal.graphics.display.displayenhancementmanagement.dll.md) |
 | [windows.internal.hardwareconfirmator.dll](windows.internal.hardwareconfirmator.dll.md) |
+| [windows.internal.shell.broker.dll](windows.internal.shell.broker.dll.md) |
 | [windows.storage.dll](windows.storage.dll.md) |
 | [windows.ui.blockedshutdown.dll](windows.ui.blockedshutdown.dll.md) |
 | [windows.ui.fileexplorer.dll](windows.ui.fileexplorer.dll.md) |

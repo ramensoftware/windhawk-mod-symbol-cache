@@ -58,7 +58,6 @@
 | c0719a...<!-- c0719aa7a6bec1716686cb09d82f669baac7e15c78831c4447298968fcb9b036 --> | 2026-12-11 | KB5143899 | 10.0.26100.10248 | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/sndvolsso.dll/A8A04D5886000/sndvolsso.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SndVolSSO.pdb/DD5DFACA96D2579A9FE0341E5A8E36F61/SndVolSSO.pdb) |
 | 25d75c...<!-- 25d75c1a73487f53a67109ce873c5474baa6077088d422303ba964f59809769b --> | 2026-11-19 | KB5132057 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/sndvolsso.dll/9529C73686000/sndvolsso.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SndVolSSO.pdb/318A4E18622BBC2C273E157BA06A8FA91/SndVolSSO.pdb) |
 | d06830...<!-- d06830412a1f3ccb1d88c51943ba620e9a535902259035b5bae81c8c0b3e3374 --> | 2026-11-10 | KB5132061 | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/sndvolsso.dll/AE5141C186000/sndvolsso.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SndVolSSO.pdb/C9E9288092CC4144A93A4452A5FAF0C91/SndVolSSO.pdb) |
-| f9123c...<!-- f9123c34bc3514478b0eb1a2f8e6bee7fc6e90bb873702c5e7ae758c19ea7a67 --> | 2026-10-28 | KB5127936 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/sndvolsso.dll/2E3A26B486000/sndvolsso.dll) | [🟢](https://msdl.microsoft.com/download/symbols/SndVolSSO.pdb/77FEE2970D69F7A91D98DFDF4ED9A9611/SndVolSSO.pdb) |
 
 ### 10.0.22621
 

@@ -21,7 +21,6 @@
 | c56f26...<!-- c56f26cfd8839b355980d1f0b580a0bf5d7040c0bd0d79e3ef250ea65060721f --> | 2026-11-19 | KB5132057 | 10.0.26100.10075 | 10.0.26100.10075 | [🔴](https://msdl.microsoft.com/download/symbols/taskmgr.exe/6A3CF5515c6000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/DCFB7977C5A3C9ED9BCE434FC1B306AA1/Taskmgr.pdb) |
 | 7319ac...<!-- 7319aceb9cc5e438bfdebeb586237a4f2f05042dce8ee1ac8e15b1ff9c5ed0d3 --> | 2026-11-10 | KB5132061 | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/AF07E6AD595000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/5BD2613C6031D3C5409E126E6A2121271/Taskmgr.pdb) |
 | 61714d...<!-- 61714d5c3043f9ed4ae9872a158a5244bba73d8739cecbf037d2ee6043239bfd --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/7297C8C452000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.pdb/F9B18ADBCC146761C0C330696ABCDBDE1/taskmgr.pdb) |
-| d55316...<!-- d553168072aa5801c5b0b3915f99f843ea8c4c55891cb9721da48629c91dca6f --> | 2026-10-28 | KB5127936 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/00593E0A595000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/79997CDB73788468B6D09524FD78DCC01/Taskmgr.pdb) |
 
 ### 10.0.22621
 
@@ -71,7 +70,6 @@
 | 970764...<!-- 970764e9906570ab4dfa5d788ebb50fbfae7379d7afa58d48c8fb109e0e876b7 --> | 2026-11-19 | KB5132057 | 10.0.26100.10075 | 10.0.26100.10075 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/0B099066676000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/1F76D06DC61B52BBF7A6C5E25CE7A8A41/Taskmgr.pdb) |
 | 6e2707...<!-- 6e2707fdea97ca5b700712d7ca50a03bb3aa03fac03eb9f03f31dc95639006ab --> | 2026-11-10 | KB5132061 | 10.0.26100.9974 | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/1898CD8E63b000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/3F85E45D125EA6F67DF7EC9EF9F901FC1/Taskmgr.pdb) |
 | 1d5980...<!-- 1d598024ed3adeea24a544707e0c1339e53c9ac8e2c92f0f468056fa97bdfc84 --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/A7D17F5050000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.pdb/0D34AC14F5AF2F2EABBAB8065AA3551A1/taskmgr.pdb) |
-| 716814...<!-- 716814d1c07d9e28cf8cc698a46ee52401cccb90b7bfe5f6b5a287fb1a4fcc5c --> | 2026-10-28 | KB5127936 | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/taskmgr.exe/A2F18CFA63b000/taskmgr.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Taskmgr.pdb/79C569582034A41F31236927AE7F609E1/Taskmgr.pdb) |
 
 ### 10.0.22621
 

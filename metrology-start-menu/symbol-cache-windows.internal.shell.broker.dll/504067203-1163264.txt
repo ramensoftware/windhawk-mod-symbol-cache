@@ -1,0 +1,1 @@
+1#504067203#1163264#long __cdecl TaskbarPinHelper::SetTaskbarPin(struct IShellItem *,bool,enum PINNEDLISTMODIFYCALLER,bool)#625528#long __cdecl TaskbarPinHelper::CanPinToTaskbar(struct IShellItem *,bool *)#33520#long __cdecl TaskbarPinHelper::IsPinnedToTaskbar(struct IShellItem *,bool *)#618772

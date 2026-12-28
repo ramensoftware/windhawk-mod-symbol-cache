@@ -47,14 +47,12 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | b00cb6...<!-- b00cb6434be82d54c1764ce3e68967a1e21b0a4426c7e199db99125b2dc1d1c7 --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/69E21BF17e000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/16515C345F6DA6FC4DAE49B946BF05AD1/timedate.pdb) |
 | 82483d...<!-- 82483d96742df531521e5b358b15b4e0186acf030d0681217135c40f98dff22d --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/A5DE1565BD526E50C35D14899548A5B21/timedate.pdb) |
-| 8b17a9...<!-- 8b17a92eccf17dbfedfd461213a9cf5866d273f749bc7051717a5040c7084bac --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/D8596E0A7e000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/A2B30A104BA92AA81EBE360B30ACEE5E1/timedate.pdb) |
 
 ### 10.0.26100
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 6382cd...<!-- 6382cdb7c137d3b859ec2b760d3e2e3892c46a514ff6b0526cfa2c0e75423416 --> | 2026-12-11 | KB5143899 |  | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/915A4A527c000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/C87F9DE3E78A2A18F9E5624FAD5303BE1/timedate.pdb) |
-| dbb43a...<!-- dbb43a6f0673c0d844081fc48db25186516b4ea06b9568358fcc5493f105245e --> | 2026-10-28 | KB5127936 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/timedate.cpl/C3D6C1807c000/timedate.cpl) | [🟢](https://msdl.microsoft.com/download/symbols/timedate.pdb/732C7F5BBCEB70DBE2A8A4615DFFAF781/timedate.pdb) |
 
 ### 10.0.22621
 

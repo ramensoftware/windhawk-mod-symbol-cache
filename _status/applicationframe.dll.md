@@ -57,7 +57,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 0165b9...<!-- 0165b9f65bdf8600f03e8314534292dbd2fa50b1eb2484c205f88d268bb13e02 --> | 2026-12-11 | KB5143899 |  | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/applicationframe.dll/F0F7F9F3c1000/applicationframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/880C0A30569EA7E2BE97F4F2031953A41/ApplicationFrame.pdb) |
 | 2313a3...<!-- 2313a38a3351817a47dddeb61d1a4efb78e4d13b07f9afbe25304ef0d2492226 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.9974 | [🟢](https://msdl.microsoft.com/download/symbols/applicationframe.dll/08AA582Dc1000/applicationframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/210F22B2D32535017EA090A75991643E1/ApplicationFrame.pdb) |
-| 304a2d...<!-- 304a2df9d7967a25f9f38d71fd92cb072ea00e0f0aafcc1f8be2159fc4d47906 --> | 2026-10-28 | KB5127936 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/applicationframe.dll/D7EC9509c1000/applicationframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ApplicationFrame.pdb/1D51635BF73F0F30E5A49EB83A9CD5601/ApplicationFrame.pdb) |
 
 ### 10.0.22621
 

@@ -49,7 +49,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 8f3f56...<!-- 8f3f566266de5aba0aff01c7c75dd4894dfe7aba1934fb964838d01eba70ac61 --> | 2026-12-11 | KB5143901 |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/EE7BF7DC354000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/45E30F10312BE9FC4B91183317B027C51/DUI70.pdb) |
 | 042a26...<!-- 042a264e6552e9f47493ad10c9f2cb268e7012635507a8e24caac629164007d1 --> | 2026-11-10 | KB5132059 |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/5A14AA31D6C0EDBE7BAC3E7D0F2A11E01/DUI70.pdb) |
-| cb66c7...<!-- cb66c767e6f13a815f562b3761c9befc5eddd8e97030be1aa2093ddb671fbbee --> | 2026-10-28 | KB5127653 |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/0F543955354000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/A14262CBBA5865E72BD045D764904AAF1/DUI70.pdb) |
 
 ### 10.0.26100
 
@@ -58,7 +57,6 @@
 | 3fbff6...<!-- 3fbff6941d33799c3283f73b79dcf439ed57faab549d6a65db406c2cbdebb9f5 --> | 2026-12-11 | KB5143899 |  | 10.0.26100.10248 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/C92B9DAE353000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/451A58EF93884932975DF345236A373F1/DUI70.pdb) |
 | 14a2b7...<!-- 14a2b762922225820c16144e58b5dafbe4bfb183314dfd8f7bf8f3ce74bd7b73 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/DD33251C353000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/1B35D3401AF59EC55258B2539B854A0F1/DUI70.pdb) |
 | b5b08a...<!-- b5b08ab97e68433910cb9dd206d922c3f21bc662fc8dfd4197bf6324e203f2ed --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9974 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/B0E3D90BF5EAAB317716D95B5BAA0D4C1/DUI70.pdb) |
-| 624f36...<!-- 624f367b4994d48d84ec29af1002cc8b6501923a6fa4cfc8eb7b9ffe1deac735 --> | 2026-10-28 | KB5127936 |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/dui70.dll/4598FE57353000/dui70.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUI70.pdb/C04EF0C7C3BC3D7F79DEED18140693A71/DUI70.pdb) |
 
 ### 10.0.22621
 

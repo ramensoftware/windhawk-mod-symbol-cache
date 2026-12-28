@@ -54,7 +54,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 251e19...<!-- 251e19d79a4f2d02011884869d28f3353b625f4e8e975724171969501c8f80ed --> | 2026-12-11 | KB5143899 |  | 10.0.26100.10068 | [🟢](https://msdl.microsoft.com/download/symbols/sud.dll/3582049257000/sud.dll) | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/B321B8CDC1E76873AA623AA5CF108E821/sud.pdb) |
 | ae579f...<!-- ae579f36ec673d12efb74ffeb5223cebfe7d8e56fc6564f51ac8145b4cbc74b6 --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9974 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/sud.pdb/EE0B6FE3947A1684E2B7D71E0E0A6FEF1/sud.pdb) |
-| 36e3b3...<!-- 36e3b39e7fc5ae0245457863b7f69b3a9298ceffc7a9040a5a0d6e4e08191789 --> | 2026-10-28 | KB5127936 |  | 10.0.26100.9818 | [🔴](https://msdl.microsoft.com/download/symbols/sud.dll/21946C7457000/sud.dll) | ❓ |
 
 ### 10.0.22621
 

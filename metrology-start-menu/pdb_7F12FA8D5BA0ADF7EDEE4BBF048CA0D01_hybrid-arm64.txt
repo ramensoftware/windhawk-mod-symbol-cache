@@ -1,0 +1,1 @@
+1;windows.internal.shell.broker.dll;arm64_3517208854_1740800;long __cdecl TaskbarPinHelper::SetTaskbarPin(struct IShellItem *,bool,enum PINNEDLISTMODIFYCALLER,bool);418024;long __cdecl TaskbarPinHelper::CanPinToTaskbar(struct IShellItem *,bool *);38672;long __cdecl TaskbarPinHelper::IsPinnedToTaskbar(struct IShellItem *,bool *);43648
