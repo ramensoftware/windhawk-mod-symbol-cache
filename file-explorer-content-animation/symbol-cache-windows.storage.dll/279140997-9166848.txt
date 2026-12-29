@@ -1,1 +1,1 @@
-1#279140997#9166848#private: void __cdecl CDefCollection::_OnDeleteViewItem(struct tagITEMKEY const *,unsigned long)#721916
+1#279140997#9166848#private: void __cdecl CDefCollection::_OnDeleteViewItem(struct tagITEMKEY const *,unsigned long)#721916#private: void __cdecl CDefCollection::_OnAddViewItem(struct tagITEMKEY,int,int)#706056#private: void __cdecl CDefCollection::_OnUpdateDir(void)#3049376#private: enum MERGE_RESULT_FLAGS __cdecl CDefCollection::_MergeOperationChanges(struct IItemChangeArray *)#706256

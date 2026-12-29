@@ -1,1 +1,1 @@
-1#windows.storage.dll#x86-64_4148028235_9191424#private: void __cdecl CDefCollection::_OnDeleteViewItem(struct tagITEMKEY const *,unsigned long)#1344228
+1#windows.storage.dll#x86-64_4148028235_9191424#private: void __cdecl CDefCollection::_OnDeleteViewItem(struct tagITEMKEY const *,unsigned long)#1344228#private: void __cdecl CDefCollection::_OnAddViewItem(struct tagITEMKEY,int,int)#1348648#private: void __cdecl CDefCollection::_OnUpdateDir(void)#3025560#private: enum MERGE_RESULT_FLAGS __cdecl CDefCollection::_MergeOperationChanges(struct IItemChangeArray *)#1348856
