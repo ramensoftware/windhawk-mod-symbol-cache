@@ -1,1 +1,0 @@
-1#3573795979#7528448#public: virtual long __stdcall CDefImageRenderer::Draw(struct HDC__ *,struct tagRECT const *)#5366944#private: int __thiscall CDefImageRenderer::_GetOverlayIndex(void)#5389241

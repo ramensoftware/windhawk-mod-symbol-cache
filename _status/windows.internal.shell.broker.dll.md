@@ -104,12 +104,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 40a9ac...<!-- 40a9ac23a7bf60f3b38bf71aa364175ab114c899e2d80c55e577dea31ea56bb3 --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.shell.broker.dll/1D35398Dda000/windows.internal.shell.broker.dll) | ❓ |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 62f41f...<!-- 62f41ff9558bea1c0e3ffa39111cae20a055f7e040c5ebca2885ccc581889f7a --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.shell.broker.dll/29EF9BEAd4000/windows.internal.shell.broker.dll) | ❓ |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -125,8 +119,6 @@
 | 653f07...<!-- 653f0701390ed1dfcb2049ed5caf728e5d8a3a5186e8ac698d30b0e29c61b7fe --> | 2026-11-19 | 37a125b7...<!-- 37a125b7-8c85-4f15-a181-ab2cda7c6751 --> |  | 10.0.28000.3614 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.shell.broker.dll/D544BCB1dd000/windows.internal.shell.broker.dll) | ❓ |
 | 895ad0...<!-- 895ad0662632cdb98822ade98cec803b9d145ba76aff277a5d9e7d8aa3b0b6a8 --> | 2026-11-13 | 3c56791e...<!-- 3c56791e-9718-4ba7-bf14-90863212d38a --> |  | 10.0.28000.3612 | 🔴 | ❓ |
 | 5efa99...<!-- 5efa9904bed5bfbfc0405198a45719cf44bc7100b9de245e271f96205b9e0e0f --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3365 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.shell.broker.dll/44D277D5dc000/windows.internal.shell.broker.dll) | ❓ |
-| 124777...<!-- 12477796a566367daeb6402866452b789ccfe824796050c2d6597ff74994269d --> | 2026-10-30 | 63e3467c...<!-- 63e3467c-e031-4c2d-b7c8-e32b12753247 --> |  | 10.0.28000.3393 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.shell.broker.dll/50231F7Add000/windows.internal.shell.broker.dll) | ❓ |
-| ad45cf...<!-- ad45cfdc69005a3c927bb50c73f05810237031f3e2a2799152c438fed4e0a3ab --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.shell.broker.dll/4A3BFFC9dd000/windows.internal.shell.broker.dll) | ❓ |
 
 ### 10.0.26100
 
@@ -152,8 +144,6 @@
 | 03f7b8...<!-- 03f7b8527335620ef64a02a62d106a9e0acaf29c2e4ef9fa6833e953bb7ea5ac --> | 2026-11-10 | e67f397c...<!-- e67f397c-56e7-44a2-9566-0f1af5c01841 --> | 10.0.26100.9818 | 10.0.26100.9818 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.shell.broker.dll/07E5EBE7de000/windows.internal.shell.broker.dll) | ❓ |
 | 79ad46...<!-- 79ad4664c7586ea680194c68d82c63f9a0126215108ccb70d62950400d3aecae --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> |  | 10.0.26100.9871 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.shell.broker.dll/D315576Be0000/windows.internal.shell.broker.dll) | ❓ |
 | e6686a...<!-- e6686a4e40a9bbb36f834d93ece525ebbdafc9650e35229a178edce8c09ddbe9 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> |  | 10.0.26100.9882 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.shell.broker.dll/874AAB1De0000/windows.internal.shell.broker.dll) | ❓ |
-| b2d461...<!-- b2d461b321c3003a0e7952056af48dee0f73983276980306c053e34d2b340e96 --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> |  | 10.0.26100.9843 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.shell.broker.dll/1283772De0000/windows.internal.shell.broker.dll) | ❓ |
-| a721fc...<!-- a721fcd919aa3e899ee77ca67dd4ec569bf7f5ede92c85dc9c3ec9929e541441 --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> |  | 10.0.26100.9836 | [🔴](https://msdl.microsoft.com/download/symbols/windows.internal.shell.broker.dll/8C7EA8CDe0000/windows.internal.shell.broker.dll) | ❓ |
 
 ### 10.0.22621
 

@@ -199,12 +199,6 @@
 | a5dce6...<!-- a5dce67f265c74b534e9f8483a55bf308c281d808d28cbd57e0028a973216c47 --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> |  | 10.0.29704.1010 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/740BBCFCc000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/590DBCD97F988DF2602599228DA813B71/comctl32.pdb) |
 | 53ab10...<!-- 53ab106d1ae4af8dac9941ba97dec9d75555e25bbe8edcc30a9a920576ed1898 --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 5.82 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/43855AC0bd000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32v582.pdb/6B0DA40F0EE38B748F8716624CBB12731/comctl32v582.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 0ad20b...<!-- 0ad20b24dd5637e4fd130d9fa8bb95968f59455cf6343aa667c73a222e5b63b1 --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 5.82 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/9C347731bd000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32v582.pdb/B58D49F5197B3FC3AB03FBAEA1DF61961/comctl32v582.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -230,8 +224,6 @@
 | 5fded5...<!-- 5fded56d5cfe68567a2f6fb4d46eec8e3727ed8f35d0224721304883b4441d4f --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3495 | 🔴 | ❓ |
 | a04e9e...<!-- a04e9e3afeb0796903e1c0dcd4d805c18a9be2a4bde6d1040f64819c75b8055f --> | 2026-11-06 | 5843705f...<!-- 5843705f-1c98-404a-a371-de61bb26c07e --> |  | 10.0.28000.3454 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/4C5F8880c000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/0389BBB0BA5FE2E6735A5D3B4E7984531/comctl32.pdb) |
 | 8ad385...<!-- 8ad385604bb2f7561441bb118117b1f0c6021b7119c5a33c73adf23722b3a650 --> | 2026-11-06 | c2244dcc...<!-- c2244dcc-57d1-40f2-875b-97c56c2cc86c --> |  | 10.0.28000.3442 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/6177D146c000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/4C558DCA681A4D3359D68D6B068EE7B41/comctl32.pdb) |
-| ab5712...<!-- ab5712c1de91cdba9ab6ec522d4b78e9444ded2903bd3e894022b115121eaaf2 --> | 2026-10-30 | 63e3467c...<!-- 63e3467c-e031-4c2d-b7c8-e32b12753247 --> |  | 10.0.28000.3393 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/85B3D875c000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/ADB9A4B070F856D4E8ADDE106F8ADD231/comctl32.pdb) |
-| 7015b8...<!-- 7015b8afa0fec7c479cad6818c2bcd12bd17218bd5a67653d5608e93ef13f683 --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/E1FC1293c000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/C1B0F6993D7435572D44B0149D2BC4A01/comctl32.pdb) |
 
 ### 10.0.26100
 
@@ -269,8 +261,6 @@
 | 0151fc...<!-- 0151fcd8bbb9af4fa504d2aed5c8a70a8927b67d3f16d75e37e963b8704be5b8 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 10.0.26100.9882 | 10.0.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/D9E26109c000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/38B849F9E8C276165A3C874A09BF16F01/comctl32.pdb) |
 | b345c7...<!-- b345c76112fb43eda3d831a032eea1a7f52560edc86a337f9e67169c56a21742 --> | 2026-11-02 | b13f30a8...<!-- b13f30a8-4b5d-47ef-a689-d7d026da9ad5 --> |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/E3E1411Fc000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/DB20507494A163B9557745DDE76EF48B1/comctl32.pdb) |
 | 3f6369...<!-- 3f636931391da0678ce54c9b8a4f28a44346ef7e517fab71a8c9dc203deb5a5a --> | 2026-11-02 | b13f30a8...<!-- b13f30a8-4b5d-47ef-a689-d7d026da9ad5 --> |  | 10.0.26100.9817 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/01EE2570c000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/B929871EF4CC562837FE97CE553547981/comctl32.pdb) |
-| 9df192...<!-- 9df192e38be6822e365558807e078be902c1ab2c61e8ca194871dad54bc2afe0 --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> | 10.0.26100.9843 | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/28293ACDc000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/3CE2B39CEA831C7172371919ACA6933E1/comctl32.pdb) |
-| 2fe95d...<!-- 2fe95d0583b33a9c947d51989c37e8ecb9a1803f2223ea835ca2685eed1f6741 --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> |  | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/29C86C83c000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/B7C0C00A5C3FFC600F4A0164E403CEF51/comctl32.pdb) |
 
 ### 10.0.22621
 
@@ -330,12 +320,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 1eae1f...<!-- 1eae1ffcbbf88e485fcd6587165a12da385d433e30d8db660ae3cf556719737c --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 6.10 | 6.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/CA83D72027e000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/CD5D4B6A2EF37F70447674DE3C6F076A1/comctl32.pdb) |
 
-### 6.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 89ae1f...<!-- 89ae1f1411af1ed7218b5e0e3cdd9aced69ee04d0f3a371a9f115ab73a9e901e --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 6.10 | 6.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/583EDC9C27e000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/822D37C616C09A2E6234DFF526FF47741/comctl32.pdb) |
-
 ### 6.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -354,7 +338,6 @@
 | 2f82d6...<!-- 2f82d6d2b8fddd96543658890176e7f7be619677aab6a64b0a1ea2cd7a5088ae --> | 2026-11-13 | e250fa19...<!-- e250fa19-30d0-4855-9e78-61704792e155 --> | 6.10 | 6.0.28000.3531 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/098364C028c000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/1A27870D48E6F68A08C6C5C203BCAFC21/comctl32.pdb) |
 | 907f43...<!-- 907f439bb7f5e97190305b5b8686ea02d133df911f67929c02ae7626470a967b --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 6.10 | 6.0.28000.3495 | [🔴](https://msdl.microsoft.com/download/symbols/comctl32.dll/6CC3DBA428c000/comctl32.dll) | ❓ |
 | 37187e...<!-- 37187ef0a28b854a283dc855b8aaacdb0b45cc80fc8a064db3ce5414c40e47ec --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 6.10 | 6.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/CFA5E11F28c000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/E4A324046F5FA49D15C7B37D399251A81/comctl32.pdb) |
-| 61a717...<!-- 61a7176c48f3045fe10783fd8724404d910d2b80152686e323cf54c9023e01ed --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> | 6.10 | 6.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/2CC93C8C28c000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.pdb/9643277F82AF757A1318672D68EA8A951/comctl32.pdb) |
 
 ### 6.0.26100
 
@@ -427,7 +410,6 @@
 | 524807...<!-- 524807e0bc8f6a85e1358610893c5af80320ae81db4c0e682f66c6c82f987552 --> | 2026-11-13 | e250fa19...<!-- e250fa19-30d0-4855-9e78-61704792e155 --> | 5.82 | 5.82.28000.3531 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/54C8ED07b3000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32v582.pdb/4EDE6BA25C480E6275CF7DE751939FAB1/comctl32v582.pdb) |
 | 704bdc...<!-- 704bdcdc9775173eef7ea948b4ad708454d93c03ce062a77d0a5443f85555a03 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 5.82 | 5.82.28000.3495 | [🔴](https://msdl.microsoft.com/download/symbols/comctl32.dll/FBAA4A9Eb3000/comctl32.dll) | ❓ |
 | 57493c...<!-- 57493c4604b5a85ea5e4765831986eeb8fb812bcb5c5fc85425d165f39aa2f81 --> | 2026-11-06 | c2244dcc...<!-- c2244dcc-57d1-40f2-875b-97c56c2cc86c --> | 5.82 | 5.82.28000.3442 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/7AB3AC11b3000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32v582.pdb/4BDE5CA5173579630CBC891BAC6177651/comctl32v582.pdb) |
-| 83c400...<!-- 83c400afe813087299b91a1fa404302c24864e0e0ae2f94f72f2cfe63712be7a --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> | 5.82 | 5.82.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/0741E41Db3000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32v582.pdb/7C70999B1554DB6C47FB218D5CD492CB1/comctl32v582.pdb) |
 
 ### 5.82.26100
 
@@ -442,7 +424,6 @@
 | cab15c...<!-- cab15ca80f70f43edc77cc7e5e50c444f79c5d24e4d9e8b0dfbf3bed3c063257 --> | 2026-11-10 | e67f397c...<!-- e67f397c-56e7-44a2-9566-0f1af5c01841 --> | 5.82 | 5.82.26100.9968 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/913EFF4Fb5000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32v582.pdb/236393BB0F5245483413B2FD72B002191/comctl32v582.pdb) |
 | 25d575...<!-- 25d57560d07b8440e63ec98e31d630e880d505accc8a1f61449acc189cbecb63 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 5.82 | 5.82.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/C527C961b5000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32v582.pdb/22112EB87B154ECDC541C3EA15910B061/comctl32v582.pdb) |
 | 0dd6aa...<!-- 0dd6aa604ec145ee6d98d258746f1b7e0c8cfa023166f2df321fa9e5cff1bb15 --> | 2026-11-02 | b13f30a8...<!-- b13f30a8-4b5d-47ef-a689-d7d026da9ad5 --> | 5.82 | 5.82.26100.9817 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/3ECC8E73b5000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32v582.pdb/84E32682DD53AB8271477C9757A7AAA61/comctl32v582.pdb) |
-| 27fe1b...<!-- 27fe1b0ecea60596fc5d7eab3b564d6829a5acbd35b56627de2f2f9dbbe4ceb0 --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> | 5.82 | 5.82.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/comctl32.dll/F028BAC1b5000/comctl32.dll) | [🟢](https://msdl.microsoft.com/download/symbols/comctl32v582.pdb/9E5A58856F36C2102D6AEBF6B9418D641/comctl32v582.pdb) |
 
 ### 5.82.22621
 

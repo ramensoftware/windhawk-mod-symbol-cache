@@ -64,12 +64,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 0f565b...<!-- 0f565bf86b7cfb5084efd63bd6f2def32bec2a4e55ddeece82696dd75a328835 --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> |  | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/3718CCCA419000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/A214D7DE73B1B95776D545E4FC7DC8111/ControlCenter.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 99defb...<!-- 99defbbf53b4a5641a7fae7da3929506454840fcf90e36f4e2bce21e699da775 --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> |  | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/FD95C940419000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/0BDBE3D3F95E98C67ACFB6E83DE76D4E1/ControlCenter.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -86,8 +80,6 @@
 | 265b62...<!-- 265b62e2743b7dc28ba3ddf48ddb22327d87401c1842ad651ce2cb207914cc17 --> | 2026-11-13 | 3c56791e...<!-- 3c56791e-9718-4ba7-bf14-90863212d38a --> |  | 10.0.28000.3612 | 🔴 | ❓ |
 | 874357...<!-- 8743577735453d0995761029ca5f5bedef921333c5ead24e2ea07be51bcc48e9 --> | 2026-11-13 | e250fa19...<!-- e250fa19-30d0-4855-9e78-61704792e155 --> |  | 10.0.28000.3442 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/5EB3F3DC43e000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/0F843EA31BE32402C8DA8DBF6441DB941/ControlCenter.pdb) |
 | 94b549...<!-- 94b549fec0339055d9383ec01397bd5cb8d534deed7ecc978edfae897f5e67ff --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/B6A4CC9E437000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/B98A9A0D43CFFC1043FA1896F5073F5D1/ControlCenter.pdb) |
-| c1fce6...<!-- c1fce6ec92838168925719872fb9f71da4f4bb2edeaa493a8ecf2c462385aa95 --> | 2026-10-30 | 63e3467c...<!-- 63e3467c-e031-4c2d-b7c8-e32b12753247 --> |  | 10.0.28000.3393 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/28E92D90436000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/4E4D0D6F7C1E2A16E021CA55875699091/ControlCenter.pdb) |
-| 25ca6a...<!-- 25ca6a11c04aeb8323e94e48f186ac22294bd1a4e25af69fc32cd64cf2918773 --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/EE9F333A436000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/42098FBF86A4C6C7E0F8E4404A32E8821/ControlCenter.pdb) |
 
 ### 10.0.26100
 
@@ -111,5 +103,3 @@
 | 61fb60...<!-- 61fb606b734724b6172fc00e97caf19735a3b1b93a9648e9c8b7c57336c8d4cb --> | 2026-11-10 | e67f397c...<!-- e67f397c-56e7-44a2-9566-0f1af5c01841 --> |  | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/6FFA5DE041d000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/7938913B0445A1F8F50C355CC97647421/ControlCenter.pdb) |
 | b686d9...<!-- b686d90df906ba39bb35fcd553843bf0c246f684cae1cf6f5e74762ff3d44b48 --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> |  | 10.0.26100.9871 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/FEB96358430000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/0CD30F13D0282B4D3D62513DA0306C6C1/ControlCenter.pdb) |
 | d9d812...<!-- d9d8126fcf72d35b6fc079357951dbb931b302d03625dfbd0872cc8225770cfd --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> |  | 10.0.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/05EBAEBE430000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/E94DEED81998190CD047636C3265072D1/ControlCenter.pdb) |
-| 16e3f6...<!-- 16e3f6fb5f3ea6d5cce449d697e9ab989ab7961efef1978b86fbc284c9a88bdd --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> |  | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/2FF7145C426000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/7031B54AE67891341F9E895CB947753C1/ControlCenter.pdb) |
-| 3a0371...<!-- 3a037115b34d0098beaacf185068b039038b9f2cf884120235865c22e84f1838 --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> |  | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/controlcenter.dll/04CC70E8426000/controlcenter.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ControlCenter.pdb/7C63A0B02C1BF6C602A891DFDCB9F1541/ControlCenter.pdb) |

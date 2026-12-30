@@ -107,12 +107,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 6522c2...<!-- 6522c2529ac9b865faec9d58b4ff01ef47ae3301275ddabf2a7df6da88efdb18 --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/5D4DA0592fd000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/DDA5912CD5B2FB6A2FBDEC46957B31B21/ExplorerFrame.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| e6ceaa...<!-- e6ceaa273c4f007f0437f8ad2e83bb7e9a783f29fbb8904f4832ab542433f58f --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/61512D532fd000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/76912AE5CBBA6507E78C27631953435D1/ExplorerFrame.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -133,8 +127,6 @@
 | 0a1c4a...<!-- 0a1c4ae30c33123346fb5121e32672536c395cf43a41b2d20e1d2304b6fff127 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 10.0.28000.3501 | 10.0.28000.3501 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/76190B77318000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/786E1F32EB4B37B54F1EECC6117E891E1/ExplorerFrame.pdb) |
 | 40a08a...<!-- 40a08a8652d71dbcfd51d83b2256288cd82e1437e35648968b3029c0df15e931 --> | 2026-11-06 | 5843705f...<!-- 5843705f-1c98-404a-a371-de61bb26c07e --> |  | 10.0.28000.3454 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/B4EF93FD320000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/CC23337E8B9F645543AD24A771FC0AE91/ExplorerFrame.pdb) |
 | 25d009...<!-- 25d009e5657914fd590c2f0d3510bc61b4c2c4a49afffb06ef7e4cb2c325ee60 --> | 2026-11-06 | c2244dcc...<!-- c2244dcc-57d1-40f2-875b-97c56c2cc86c --> |  | 10.0.28000.3442 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/5D42DE70320000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/ADAF89BADF3E34CB7A4A53A0CC8057B41/ExplorerFrame.pdb) |
-| 8dc669...<!-- 8dc6690a1058d938fbff971452f376d46e2303a7bf5b6700bdff08ecaee46df2 --> | 2026-10-30 | 63e3467c...<!-- 63e3467c-e031-4c2d-b7c8-e32b12753247 --> |  | 10.0.28000.3393 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/BE987D7231c000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/6E08579F7E35AF9BA565DFB8BC6F1C4A1/ExplorerFrame.pdb) |
-| c3b6a9...<!-- c3b6a9c10a08e2549ccde38944b0b080bd749980b70803fc6b8d82809620fae6 --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/4DB1E76E31c000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/2BF2C8BB7F7A80D017C79C908D0378E21/ExplorerFrame.pdb) |
 
 ### 10.0.26100
 
@@ -161,8 +153,6 @@
 | 3777dc...<!-- 3777dca1c489f61ecf8836f33b82e893da6866f042938635347ea00cac9a054c --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> | 10.0.26100.9871 | 10.0.26100.9871 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/FCEF802133f000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/92105ADA56C6148862D98D5B561AC0E81/ExplorerFrame.pdb) |
 | dcc850...<!-- dcc850efcbd1687050fa47b90189ba90b4ab70f536cfbf27d17c9444db02d5a1 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> |  | 10.0.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/1E2CE76333f000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/2379C4D001F5A898DFA1C5674EFCF96F1/ExplorerFrame.pdb) |
 | 0c7f4d...<!-- 0c7f4d6623fed919e6f9addfc5d1519a7dd3716a96b833b0f26fd6e6c39ae563 --> | 2026-11-02 | b13f30a8...<!-- b13f30a8-4b5d-47ef-a689-d7d026da9ad5 --> | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/0127D437327000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/468742F3D41C3441A5022FBFFEF9A6561/ExplorerFrame.pdb) |
-| 6a5036...<!-- 6a50360c504f1c6e1847f77a45d643d327c6e6eed12d3b4010ca2b75b0a26fcf --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> |  | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/83D812C833c000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/B39E0184C9A8388D37A26D7ECD58F4511/ExplorerFrame.pdb) |
-| a623f1...<!-- a623f1979a838a2204df957100728746a9140680b93ed541ef11fecaaf770b3c --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> | 10.0.26100.9836 | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/explorerframe.dll/7FADB7C733c000/explorerframe.dll) | [🟢](https://msdl.microsoft.com/download/symbols/ExplorerFrame.pdb/92663E40B83F7AC9151AFCA6FCEA53CA1/ExplorerFrame.pdb) |
 
 ### 10.0.22621
 

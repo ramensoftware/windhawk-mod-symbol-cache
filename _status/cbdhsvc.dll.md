@@ -96,12 +96,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | be8ff3...<!-- be8ff3caf89017c7735c0cf5f48fbcd1accecca015db7b6c9e49a7d861e80861 --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/cbdhsvc.dll/929466CDd4000/cbdhsvc.dll) | [🟢](https://msdl.microsoft.com/download/symbols/CBDHSvc.pdb/72A779BA2CD3BD6090767293615DD3A31/CBDHSvc.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 31b6c7...<!-- 31b6c73f7050cf0f4af96baeac83c67445941d1285aa2a5f27fe3b3a7517d97a --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/cbdhsvc.dll/E7803DE6d4000/cbdhsvc.dll) | [🟢](https://msdl.microsoft.com/download/symbols/CBDHSvc.pdb/0838DD561AA623C721DCC239E028EB071/CBDHSvc.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -115,7 +109,6 @@
 | 8a006a...<!-- 8a006a7d0544133c7921446f7ffd0d29714556d86ccd83e2ff879c2f58021f68 --> | 2026-11-19 | 37a125b7...<!-- 37a125b7-8c85-4f15-a181-ab2cda7c6751 --> |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/cbdhsvc.dll/F6475E58d8000/cbdhsvc.dll) | [🟢](https://msdl.microsoft.com/download/symbols/CBDHSvc.pdb/13315B29521213A645FABB6281F8C0A51/CBDHSvc.pdb) |
 | 914765...<!-- 914765f913beefddfc7b4a98e6de3f4ca5234d75e8f0dffdea6225320befdd94 --> | 2026-11-13 | 3c56791e...<!-- 3c56791e-9718-4ba7-bf14-90863212d38a --> |  | 10.0.28000.3612 | 🔴 | ❓ |
 | b412ad...<!-- b412adc308118b4a602626275e96ae8307310a3f17412455f45b3286caf580be --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/cbdhsvc.dll/77D41C9Bd8000/cbdhsvc.dll) | [🟢](https://msdl.microsoft.com/download/symbols/CBDHSvc.pdb/E77415CC2BC1A4D7E93AAC8E6B23F7151/CBDHSvc.pdb) |
-| dffb9a...<!-- dffb9a242b324aac230ecb99aa1466b46a6c77e2bc383b5d3e5d58b6e1a77699 --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/cbdhsvc.dll/3D0F843Cd8000/cbdhsvc.dll) | [🟢](https://msdl.microsoft.com/download/symbols/CBDHSvc.pdb/FDD0CF05E20204809B414952AC9718681/CBDHSvc.pdb) |
 
 ### 10.0.26100
 

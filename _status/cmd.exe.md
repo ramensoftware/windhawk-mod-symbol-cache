@@ -92,12 +92,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 817afd...<!-- 817afdc3e7c468e66999cbfca6b4d44bc7e540dfa00e20cc61b26551c08467fe --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/EBB92D3C6b000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/D404A913803FE812AC8BFE59F22F78EA1/cmd.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| a248c4...<!-- a248c4970a95baf7dc1f99d639fd27a7261f80a34d6b1b5210b0a04990cfd4f1 --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/cmd.exe/A2CA303B6b000/cmd.exe) | [🟢](https://msdl.microsoft.com/download/symbols/cmd.pdb/7F95BA213313CEE9CC8F7CE8E07AD62A1/cmd.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |

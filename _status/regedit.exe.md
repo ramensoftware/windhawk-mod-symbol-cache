@@ -99,12 +99,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 845c70...<!-- 845c7045a3d3a0112f61399fdc61e4e02043d355aed4449f295b6688478c4f6e --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/0B148B02cd000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/0CA99E9338C381EA6953CE1AECF6BA681/regedit.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 9c5663...<!-- 9c566387a5a0fec5cb83ef08bae243b10cea4106839ed8b7ed4f645593894e1b --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/regedit.exe/6BCCB050cd000/regedit.exe) | [🟢](https://msdl.microsoft.com/download/symbols/regedit.pdb/6ED4B81D315E7D22E8BFC775ABBD9F831/regedit.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |

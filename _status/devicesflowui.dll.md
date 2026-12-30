@@ -102,12 +102,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 7fac67...<!-- 7fac6779e5ac678d6676cd5c3dff936c48ff1db325342f1b01f763d24d967c02 --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/B6366E5E29a000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/4712C2B155D36CC6A700DA4FA131955A1/DevicesFlowUI.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 0358f4...<!-- 0358f420c0b780454bf492b4285d3887d1a1e2b0de3246fd4676d0692dfca131 --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🔴](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/F3AAA9192ad000/devicesflowui.dll) | ❓ |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -122,7 +116,6 @@
 | 833984...<!-- 8339845566f01192f417094985be7d8d24af8e68fde6bd173d1e3e6b90a1b933 --> | 2026-11-19 | 37a125b7...<!-- 37a125b7-8c85-4f15-a181-ab2cda7c6751 --> |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/DFA693952aa000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/E81FA7F1BE6452131D9EC2F36FC2997A1/DevicesFlowUI.pdb) |
 | 0c2f78...<!-- 0c2f78af905bd84375f24ea485aaec05e0c942d034fb540ea84107cfc4a2f147 --> | 2026-11-13 | 3c56791e...<!-- 3c56791e-9718-4ba7-bf14-90863212d38a --> |  | 10.0.28000.3612 | 🔴 | ❓ |
 | 996c4f...<!-- 996c4f29dd3e1d3a3a3e0b4d11d73307d1e2fd8a9ffeaf9d603e2316ad94c3ed --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/7FB9AFBC2b3000/devicesflowui.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DevicesFlowUI.pdb/4C7A8057242F3A7DC4832B2EAA8F39B51/DevicesFlowUI.pdb) |
-| e8a058...<!-- e8a05860e975c40b0f3a29c5a50da414834ea651f3cb1d216028b131ae0e58c8 --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🔴](https://msdl.microsoft.com/download/symbols/devicesflowui.dll/89FA8E232aa000/devicesflowui.dll) | ❓ |
 
 ### 10.0.26100
 

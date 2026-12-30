@@ -101,12 +101,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | e44cee...<!-- e44cee258ef2ce2b6e66e7f4fe61c87e7d48f8d5e8472459ecf05fa648bc6a87 --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/443AC0B153a000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/920E08B9B6720EC5EF087E2810157EF11/StartTileData.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 139046...<!-- 139046ca0d5c199e2b14ca2b1e3ac5c8f9b6a98e4e6d49e2a64ebc23bcb2203c --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/61ECB260538000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/02D64678A811A147D14AC8B76A51809A1/StartTileData.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -127,8 +121,6 @@
 | 331128...<!-- 33112891d057c0f07894f979a9011a08c2fd62630ca37a40802c4d57aebc9e96 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 10.0.28000.3365 | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/92767D8B54c000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/64FD54D7E8708A74C939D50CAE4AADE21/StartTileData.pdb) |
 | adc98c...<!-- adc98c6b40b3c7695eef6a91b5d069dd34f5d96d09cae5dc5ce647494d4f2f06 --> | 2026-11-06 | 5843705f...<!-- 5843705f-1c98-404a-a371-de61bb26c07e --> |  | 10.0.28000.3454 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/6E87B259552000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/1163BB9F51F8214A5283ECBBDC5AE4AA1/StartTileData.pdb) |
 | 3be5e9...<!-- 3be5e99ca44016964247af446b5a27c0681987050a9ed3fea145e0615643459e --> | 2026-11-06 | c2244dcc...<!-- c2244dcc-57d1-40f2-875b-97c56c2cc86c --> |  | 10.0.28000.3442 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/96D726EC552000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/55475D3719DB54C482EB007CA17E4C7D1/StartTileData.pdb) |
-| 08a2d5...<!-- 08a2d5430435101f9feadec668536e5e29697e9c655f3226ecdd2704bdc3fa24 --> | 2026-10-30 | 63e3467c...<!-- 63e3467c-e031-4c2d-b7c8-e32b12753247 --> |  | 10.0.28000.3393 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/3EDFD95C54f000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/FE7D6BA2D0DD004E117B7670A1AEA5701/StartTileData.pdb) |
-| 276f6c...<!-- 276f6ca83d07322f11e25ac8f17a729d49ee3df0c070fc39be4b4b7d1917943b --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/790E221054f000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/1F40F289E0FD92D1F5FF4DD9B782056B1/StartTileData.pdb) |
 
 ### 10.0.26100
 
@@ -155,8 +147,6 @@
 | 143a8c...<!-- 143a8ceb9970bc72e65c17cdd2e7b45c0e0331ea3edd1df8fad72b0c45fa5751 --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> | 10.0.26100.9871 | 10.0.26100.9871 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/50FB5F15566000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/28AEEEC4183A4694671E4206F28CB8FE1/StartTileData.pdb) |
 | 8b56d4...<!-- 8b56d4fd6a5c1ca3fd77aa85065c2b353256a030022e76dadf7731f8c0618f60 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 10.0.26100.9882 | 10.0.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/4BC9569B566000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/E046A22ABA865919A8C8389397E22E571/StartTileData.pdb) |
 | 3ce668...<!-- 3ce668fda3856f764e10a0c704e28e02d1fb34a4a10c7029e90b2bd71c736daf --> | 2026-11-02 | b13f30a8...<!-- b13f30a8-4b5d-47ef-a689-d7d026da9ad5 --> | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/62F5C4A655e000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/93FC920184B24B9D20A4DA78E8C59A8C1/StartTileData.pdb) |
-| fb4558...<!-- fb45583fb4537980267d713c71c757bc399adc2abbbb06cc3ed6780a05988fa7 --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> |  | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/DE710B67562000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/7AC62FF215D3D9E0036250BCF2597C321/StartTileData.pdb) |
-| 51738b...<!-- 51738b5925c78ab6d3165e2d11ca1f9a7fe52ee01c7d0ce9045350f8539d62a7 --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> |  | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/starttiledata.dll/A0B1C160562000/starttiledata.dll) | [🟢](https://msdl.microsoft.com/download/symbols/StartTileData.pdb/DB5F4230737A8026778E9BCD7F7303001/StartTileData.pdb) |
 
 ### 10.0.22621
 

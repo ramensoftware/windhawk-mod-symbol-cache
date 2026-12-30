@@ -110,12 +110,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 2f6e2e...<!-- 2f6e2ea72f9144b72a7cea197466964ae7aab8393c79b13a9487342bf57a3237 --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/C61B4ACE306000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/90FF5E08EDB93EC941CAD09739180F591/explorer.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| ca323c...<!-- ca323c6a0e2d39201097a06491fdff445ad164801cc8b25adb34a7b81a526bcc --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/9E8ED44D305000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/474BC53C304523163C67593FC9D0B2C91/explorer.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -136,8 +130,6 @@
 | 3f43b6...<!-- 3f43b61d7e94ceac6a17c4b8c0fda393ca591e4107ef9299e6d2becb9bef22f4 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> | 10.0.28000.3501 | 10.0.28000.3501 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/CA7131AE30e000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/CCED6A50ED30CDF45002490336780C9D1/explorer.pdb) |
 | d9e6ab...<!-- d9e6ab871d83ca74aa655b4b96f8ebd315168cdc7b49c5a7695e371fdcbc8fe7 --> | 2026-11-06 | 5843705f...<!-- 5843705f-1c98-404a-a371-de61bb26c07e --> | 10.0.28000.3454 | 10.0.28000.3454 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/7DBF0154329000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/89648AD9C335A32D0C50AB4C5679CFE01/explorer.pdb) |
 | 24e173...<!-- 24e173858ed89c1a2319f5efd960cc49e83cbb04c2fa6b0469e59f7e7357de5d --> | 2026-11-06 | c2244dcc...<!-- c2244dcc-57d1-40f2-875b-97c56c2cc86c --> | 10.0.28000.3442 | 10.0.28000.3442 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/A24F9282329000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/6D6069131CDE84A01761B1E8663F3CFE1/explorer.pdb) |
-| 1ee2cf...<!-- 1ee2cfbd81eaf19b5197f96656deccaa311cdcce5aba0caeadb3d7bf3915f92c --> | 2026-10-30 | 63e3467c...<!-- 63e3467c-e031-4c2d-b7c8-e32b12753247 --> | 10.0.28000.3393 | 10.0.28000.3393 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/E1F9C7A3324000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/1CD59B70173A1BA9A6936100A9C56D171/explorer.pdb) |
-| 543f88...<!-- 543f88b6e858ad270fe69e4aea58fd750992e8922fba39ef1341e14169167350 --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> | 10.0.28000.3382 | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/2C29C070324000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/C739F48121BC39E10D71E25C4C401B9A1/explorer.pdb) |
 
 ### 10.0.26100
 
@@ -164,8 +156,6 @@
 | 765795...<!-- 7657955ff57b16d9a59ee7ab0e2789a91808736f1e0a04919838ed3ce98f3341 --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> | 10.0.26100.9871 | 10.0.26100.9871 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/15DAAD51333000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/9B042A10AE47C3D548A2C77931B2BE811/explorer.pdb) |
 | 4e52ce...<!-- 4e52ce8ffc135418dfb727db344fae33d11525f4922a9b455b9442ee303b2cd5 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 10.0.26100.9882 | 10.0.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/8D9F3B83333000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/B798598ABD647165400077E53ECD6F781/explorer.pdb) |
 | 0c857b...<!-- 0c857b2af68be73283875745a4aee812761e58ff966d005953c3b4378a244526 --> | 2026-11-02 | b13f30a8...<!-- b13f30a8-4b5d-47ef-a689-d7d026da9ad5 --> | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/F9A8CE40327000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/355F8CA11C608EF0DD01607EAEC8184B1/explorer.pdb) |
-| 0c7b6e...<!-- 0c7b6e58771a63e01ad9d490725c30fd5a99f2d0c0d26619f561cc1e33cb0998 --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> | 10.0.26100.9843 | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/D4D4F8ED333000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/7A10F68BD0BF3DEFA7E954901A0D0F5F1/explorer.pdb) |
-| e56956...<!-- e5695669b578bec8aa5d9d9db07fdbc0dc3f53675446cab71ae024006d29c486 --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> | 10.0.26100.9836 | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/explorer.exe/EC775266332000/explorer.exe) | [🟢](https://msdl.microsoft.com/download/symbols/explorer.pdb/4B2CEC17F4B8D4DA86A56AEB699A17921/explorer.pdb) |
 
 ### 10.0.22621
 

@@ -96,12 +96,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 7f8c29...<!-- 7f8c295e7b079caad06222bf95c1be5edc986e233a653269543675e3cd2e32bb --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/09F9901355000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/C1ED04DDBE844610A69E45EF0FA292E11/DesktopSwitcherDataModel.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| e793b3...<!-- e793b3a4cba2d1e511aa6c03293d350b2850a98622ad8ef861c08ad80f28a624 --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/CC0EF92B55000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/240A494723E1F92B98CA23800163F84F1/DesktopSwitcherDataModel.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -115,7 +109,6 @@
 | e94846...<!-- e94846a8c91fee938e9064418f9d18e4d6a2b38450bbd8dc95bf9158f10901a6 --> | 2026-11-19 | 37a125b7...<!-- 37a125b7-8c85-4f15-a181-ab2cda7c6751 --> |  | 10.0.28000.3614 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/13D02CC656000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/3E07BD17A2F6027C4C69AEA26C1F24551/DesktopSwitcherDataModel.pdb) |
 | 1ad114...<!-- 1ad1141e01d086af75cb85be244773f98b73b7ee673aade6053391e9fc4bf54d --> | 2026-11-13 | 3c56791e...<!-- 3c56791e-9718-4ba7-bf14-90863212d38a --> |  | 10.0.28000.3612 | 🔴 | ❓ |
 | 4577b6...<!-- 4577b69e27a9bf186684420da96c3da6a5bc5983bd643af1c048a756fb854fe3 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3365 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/D437967A56000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/C94D797561F102E571DD2ECE210D13D81/DesktopSwitcherDataModel.pdb) |
-| 6eb0ec...<!-- 6eb0ec16abc60cddc330361372ac2f47c633a13cda9c94605c6006b16be99fbf --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/EF2DB6CC56000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/9DF923493797C5EDD78F804266A038D21/DesktopSwitcherDataModel.pdb) |
 
 ### 10.0.26100
 
@@ -138,7 +131,6 @@
 | 5ef76b...<!-- 5ef76ba728d5ce4625aa1536a14393e6a5040cd3283b45195f31b7b39407c27f --> | 2026-11-16 | 5f5dba53...<!-- 5f5dba53-64ac-4815-bbdd-0e63ce84ab27 --> |  | 10.0.26100.10003 | 🔴 | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/B930287B468195C3AF4EC5DAB112D0BE1/DesktopSwitcherDataModel.pdb) |
 | 904cff...<!-- 904cff20c283febfb199927bdd3b880921c9ff4d0452b401264a8c7c355afe8f --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> |  | 10.0.26100.9871 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/BFB021E457000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/18D8DAFC7D3E504E195B49B1DFACECA51/DesktopSwitcherDataModel.pdb) |
 | d939c2...<!-- d939c2975f2c069ffad5f42722ae2403b6202e765669e51f3cff6be5618cb0f6 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> |  | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/2BAC4B6757000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/DD4D1D2290CADACBC16F588BF03FB0581/DesktopSwitcherDataModel.pdb) |
-| e012a8...<!-- e012a82d007f0c32d2778b2d496d3dad7df8c101cd0c5f4bf0849a0d1526e969 --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> |  | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/desktopswitcherdatamodel.dll/A400E5F557000/desktopswitcherdatamodel.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DesktopSwitcherDataModel.pdb/7B2C82207D2706AC3965C11BCED070DC1/DesktopSwitcherDataModel.pdb) |
 
 ### 10.0.22621
 

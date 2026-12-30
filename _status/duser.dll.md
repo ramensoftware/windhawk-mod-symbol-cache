@@ -92,12 +92,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 44f041...<!-- 44f04197e25d22ca6659d2a69b352ffc60f1000d4f5884a7322633b48df41cde --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/duser.dll/B6BC23B3a2000/duser.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUser.pdb/E878F0065BC115AB3581A071A0CBC99A1/DUser.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 167171...<!-- 16717145e9905364acb8f30412ef0fbbd391ee1a04139319187c2f5649afc35d --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/duser.dll/46F14849a2000/duser.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUser.pdb/64739CE178053E4212E3FC4366BE04721/DUser.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -143,8 +137,6 @@
 | 94fd69...<!-- 94fd69fafa7ba78526f349cfcc50dbb0d78bc0a9bb64602928c19b7fc56c5737 --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> | 10.0.26100.9871 | 10.0.26100.9871 | [🟢](https://msdl.microsoft.com/download/symbols/duser.dll/4EF4523Ca3000/duser.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUser.pdb/13075C91DB7644184541F4A43EF5D7781/DUser.pdb) |
 | 34d4d3...<!-- 34d4d395cb224742d569e7f6ec537dc6890087de3c276b78d5b8eed31ca604c2 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 10.0.26100.9882 | 10.0.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/duser.dll/871C8015a3000/duser.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUser.pdb/D8ED460BFA86EF287F868D067E32C9891/DUser.pdb) |
 | a07896...<!-- a078962fad7e81589adf49e5afc2a33998dff7762ea23c10c73d279af28ad28d --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 10.0.26100.9767 | 10.0.26100.9767 | [🟢](https://msdl.microsoft.com/download/symbols/duser.dll/A684A480a3000/duser.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUser.pdb/5B2C03920CB2941B34B3C8614201892C1/DUser.pdb) |
-| c5f1a3...<!-- c5f1a30ca6ce6093f87dea7580b519ecaed807169a50fd5e9fc0db98d37e2e86 --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> | 10.0.26100.9843 | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/duser.dll/150CDD75a3000/duser.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUser.pdb/6AD4C6D8A7C6A3F833A38B4B1CF7B9161/DUser.pdb) |
-| 8e2fad...<!-- 8e2fad4a096898c141ec18a03673082e346a546f769a6360de6efe97f2c80e1f --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> |  | 10.0.26100.9756 | [🟢](https://msdl.microsoft.com/download/symbols/duser.dll/0F9A60A2a3000/duser.dll) | [🟢](https://msdl.microsoft.com/download/symbols/DUser.pdb/D7FA4C54A37B66EF05AC043EBF5725D81/DUser.pdb) |
 
 ### 10.0.22621
 

@@ -93,12 +93,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 3b9c76...<!-- 3b9c76a255d45a520182d73a7c2cde23df1fad6fd2846549435507bdd4b925a5 --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/E252EB32193000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/643FA0C24885931C55EE1C15DB8961781/windows.ui.fileexplorer.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| c3fef9...<!-- c3fef9a91a1d1aae83d5aceefe226a2a295e11a6bc4891869ad573a4a6b30109 --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/DEEB07AA193000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/16379F14A860BE196493FC73817464FB1/windows.ui.fileexplorer.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -117,8 +111,6 @@
 | 9cb644...<!-- 9cb644e11e05a3662661c427582d2053734ea691c0ed29d0648a137eaef05df5 --> | 2026-11-13 | 3c56791e...<!-- 3c56791e-9718-4ba7-bf14-90863212d38a --> |  | 10.0.28000.3612 | 🔴 | ❓ |
 | b04c9a...<!-- b04c9a1df7a2a0173c41d446e74bcdea13103c728ce229e5cf96c01b8f39330f --> | 2026-11-13 | e250fa19...<!-- e250fa19-30d0-4855-9e78-61704792e155 --> |  | 10.0.28000.3442 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/701852C11f5000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/AD59A14A410D777ABE38A2BC3E2937641/windows.ui.fileexplorer.pdb) |
 | 3547a4...<!-- 3547a4da04e74bab995b2a006f175979a65f1b1764a883739f02248f4a9e0759 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/B4E9D7B3D73ED32740E199FC77A0D5731/windows.ui.fileexplorer.pdb) |
-| 26eef6...<!-- 26eef6b11627a0e8e67f1f5bb0d288765b803aaa5c95752ea4943ac837c6731c --> | 2026-10-30 | 63e3467c...<!-- 63e3467c-e031-4c2d-b7c8-e32b12753247 --> |  | 10.0.28000.3393 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/925C12481f3000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/270FD3AC5667EBC3D51CB1EEA3CABC1B1/windows.ui.fileexplorer.pdb) |
-| 817851...<!-- 817851d40226bb94af3b410545827451f71669933b812334f918cba811952239 --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/77B4499F1f4000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/409C85B725E2E6C41A0DA9903B78364A1/windows.ui.fileexplorer.pdb) |
 
 ### 10.0.26100
 
@@ -143,8 +135,6 @@
 | 4ce847...<!-- 4ce847cbbe84bedab2799bc7de9aa1d85684e66b95e2c59daf4ecee759aef0b1 --> | 2026-11-10 | e67f397c...<!-- e67f397c-56e7-44a2-9566-0f1af5c01841 --> | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/E325F0521ef000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/A10350488A60EE83C7E652A0C499F7D91/windows.ui.fileexplorer.pdb) |
 | e7f263...<!-- e7f263ef295645166dff05f59e26c63ef74476b12c2a4a76c7331348e3c1f40b --> | 2026-11-09 | ad797313...<!-- ad797313-9cfd-46b9-8dab-a6a5eab0e3b7 --> |  | 10.0.26100.9871 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/550ED8081f6000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/E827A61E7821BD9997C75BA59EC3EAF91/windows.ui.fileexplorer.pdb) |
 | fd9ff3...<!-- fd9ff325b128d09e939e2d5b41924fbe5782501728a11c08f261c0f631bb4c40 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> |  | 10.0.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/DCD019441f6000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/8C256F8CAE84A488D5A3AFC3D36DB3D71/windows.ui.fileexplorer.pdb) |
-| 6000eb...<!-- 6000ebad0f70fb1625f79e79c1c8a692cea7ba3ef300ef6e27f1ecad3d00e961 --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> |  | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/389395E21f3000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/ACB5237A690F8EA26BBD49DB11ED66911/windows.ui.fileexplorer.pdb) |
-| 79405e...<!-- 79405ecd984cd46cb7c3b3ff2221c2b8ee8d44eefe869bced3f069cf474987fa --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> |  | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.dll/13A4845F1f3000/windows.ui.fileexplorer.dll) | [🟢](https://msdl.microsoft.com/download/symbols/windows.ui.fileexplorer.pdb/C5AFAAF5B3B2B93EB2052F25409095F11/windows.ui.fileexplorer.pdb) |
 
 ### 10.0.22621
 

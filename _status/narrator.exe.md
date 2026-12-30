@@ -105,12 +105,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | 3288d9...<!-- 3288d9c2b9e4ca78655826e26e6003d2d775522672bea0afea684414ff090290 --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/2AB1CB9311f000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/BB501A2722263F7C55A3EBE4FCE12A071/Narrator.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| 223961...<!-- 2239615467bfa1414883855925fca71570c8ca2c60dcb267c198f5480799f7d7 --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/89CC81D411f000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/B4A410CCBEC6EE793457DBA38AA5D7EA1/Narrator.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
@@ -132,8 +126,6 @@
 | a19a98...<!-- a19a98f648a8d37c350e2d97212c8c00261b9ddd902f5125a335e136d17cae57 --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3501 | 🟢 | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/907D006CF5F2CDF014730505BC4F060B1/Narrator.pdb) |
 | e21a7c...<!-- e21a7cd4b5fbac1ac6769b98c504a356f36e3124a5d4203ac0710efc460a716b --> | 2026-11-10 | 0ebee78b...<!-- 0ebee78b-ea45-4f17-93a0-3146414efeb1 --> |  | 10.0.28000.3495 | 🔴 | ❓ |
 | ef10c2...<!-- ef10c22b4db36f585179361e9767da4d09f0919e82de8fdbb92623f241d3e9b4 --> | 2026-11-06 | 5843705f...<!-- 5843705f-1c98-404a-a371-de61bb26c07e --> |  | 10.0.28000.3454 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/69629D2C120000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/0EF03A41134CA0F89D53D6ADC39E043F1/Narrator.pdb) |
-| 229eb4...<!-- 229eb416ec3578353978e2bbedfee680e73c2d90e3948c8532bf0b7b1faf1d04 --> | 2026-10-30 | 63e3467c...<!-- 63e3467c-e031-4c2d-b7c8-e32b12753247 --> |  | 10.0.28000.3393 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/00AF9BBE121000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/7E1CE05FE58432EA816734E43E4C713F1/Narrator.pdb) |
-| 9776d7...<!-- 9776d75c51494ef440840a455d7a28043d399022ff2f75c4585b6929e0107cea --> | 2026-10-30 | 132bf691...<!-- 132bf691-577f-47d7-96e8-4b9fb50d1832 --> |  | 10.0.28000.3382 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/BB16884F121000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/B736196F09D06C3E0F42C0A94626C1F01/Narrator.pdb) |
 
 ### 10.0.26100
 
@@ -164,8 +156,6 @@
 | b765bf...<!-- b765bffb621c697612ecc3722e87c0dacfe8316a3c1bfde1fb6fdf03aad924a9 --> | 2026-11-06 | 80338691...<!-- 80338691-87c9-4f05-af86-d45e0cf883e0 --> | 10.0.26100.9882 | 10.0.26100.9882 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/703EE0AE11d000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/6932C1B7490B58B4EB8B5E6D7A1A80811/Narrator.pdb) |
 | a8dcf8...<!-- a8dcf8e1fadc1d89538f74355b5dac272100a0204e09e275749a9b82dbb2f24b --> | 2026-11-02 | b13f30a8...<!-- b13f30a8-4b5d-47ef-a689-d7d026da9ad5 --> | 10.0.26100.9818 | 10.0.26100.9818 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/3A945AB0120000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/9E9A2EFFFF864BC4523F7D2738CC2CCA1/Narrator.pdb) |
 | 409ef4...<!-- 409ef4875b099b694ad44579ccd3603e8a8f36969afd58a17a55d843082e3843 --> | 2026-11-02 | b13f30a8...<!-- b13f30a8-4b5d-47ef-a689-d7d026da9ad5 --> | 10.0.26100.9817 | 10.0.26100.9817 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/0E2C21E1120000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/D654634B309A5E9D6075F8043FB2C0411/Narrator.pdb) |
-| b448c5...<!-- b448c578006a3c45f9d8e5247833be3144ca5d711be0622e77f766e740a0b6c2 --> | 2026-10-30 | 6848e148...<!-- 6848e148-e484-4f7e-a9be-7b00db0f2013 --> | 10.0.26100.9843 | 10.0.26100.9843 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/35A13E5611c000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/A4929F72C3C473DCCB4DE6E865B301BE1/Narrator.pdb) |
-| 2c708a...<!-- 2c708ae71710b512cfede283c46e99626b5788a4a60f6adccff92fc99f9e5cd5 --> | 2026-10-30 | 0aaa4b9b...<!-- 0aaa4b9b-83a8-452a-876d-61194aa75fdc --> | 10.0.26100.9836 | 10.0.26100.9836 | [🟢](https://msdl.microsoft.com/download/symbols/narrator.exe/110877E411c000/narrator.exe) | [🟢](https://msdl.microsoft.com/download/symbols/Narrator.pdb/C0955419BD2EA67CA61A795B6C7A5AFB1/Narrator.pdb) |
 
 ### 10.0.22621
 

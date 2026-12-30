@@ -101,12 +101,6 @@
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
 | e0a583...<!-- e0a5835e7ed72087aeb1e481a5ecb67e3b3fc32f5c5257c7c4827fb8e39155db --> | 2026-11-09 | 64b19285...<!-- 64b19285-7e29-43e6-90c1-16e24ae2500e --> | 10.0.29704.1000 | 10.0.29704.1000 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/0DC81C813e000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/F711B76F1B612C4215DB90B6FA1910D81/consent.pdb) |
 
-### 10.0.29698
-
-| SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
-| ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| bc5cf5...<!-- bc5cf51bc94b2cafc9d7632dbe577e17d79c5c5755e1292a24ab6c1188044381 --> | 2026-10-30 | aab2b64c...<!-- aab2b64c-3521-4716-9060-632df5659bfd --> | 10.0.29698.1000 | 10.0.29698.1000 | [🟢](https://msdl.microsoft.com/download/symbols/consent.exe/C72C5B203e000/consent.exe) | [🟢](https://msdl.microsoft.com/download/symbols/consent.pdb/3EADD9331FE63A57A919664B123F19FB1/consent.pdb) |
-
 ### 10.0.28000
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
