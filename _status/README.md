@@ -65,6 +65,7 @@
 | [taskbarcpl.dll](taskbarcpl.dll.md) |
 | [taskmgr.exe](taskmgr.exe.md) |
 | [textinput.dll](textinput.dll.md) |
+| [themecpl.dll](themecpl.dll.md) |
 | [themeui.dll](themeui.dll.md) |
 | [thumbcache.dll](thumbcache.dll.md) |
 | [timedate.cpl](timedate.cpl.md) |

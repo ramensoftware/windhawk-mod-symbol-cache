@@ -44,7 +44,7 @@
 
 | SHA256 | Update date | Update id | File version | Assembly version | File on symbol server | PDB on symbol server |
 | ------ | ----------- | --------- | ------------ | ---------------- | --------------------- | -------------------- |
-| f5c93c...<!-- f5c93c27e8500e507e45e6bb0534ae856a7e98b6d90563e11cc159cf96fc48b5 --> | 2026-12-11 | KB5143899 |  | 10.0.26100.10248 | [❓](https://msdl.microsoft.com/download/symbols/dispbroker.desktop.dll/C16B22D8158000/dispbroker.desktop.dll) | ❓ |
+| f5c93c...<!-- f5c93c27e8500e507e45e6bb0534ae856a7e98b6d90563e11cc159cf96fc48b5 --> | 2026-12-11 | KB5143899 | 10.0.26100.10248 | 10.0.26100.10248 | [❓](https://msdl.microsoft.com/download/symbols/dispbroker.desktop.dll/C16B22D8158000/dispbroker.desktop.dll) | ❓ |
 | 5cfca3...<!-- 5cfca30749cfdc5d9c49b57f2fb81cf6cbf4f077c3bd7f82e85a11ffe78adbe3 --> | 2026-11-19 | KB5132057 |  | 10.0.26100.10068 | [❓](https://msdl.microsoft.com/download/symbols/dispbroker.desktop.dll/7DA160B5158000/dispbroker.desktop.dll) | ❓ |
 | 84b911...<!-- 84b9114a2ee599318553ea980a724db5afd32827fa5862c907b770a607887543 --> | 2026-11-10 | KB5132061 |  | 10.0.26100.9818 | [❓](https://msdl.microsoft.com/download/symbols/dispbroker.desktop.dll/80D5AE87155000/dispbroker.desktop.dll) | ❓ |
 

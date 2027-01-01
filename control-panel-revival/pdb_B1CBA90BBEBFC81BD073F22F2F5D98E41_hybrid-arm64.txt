@@ -1,1 +1,1 @@
-1;shell32.dll;arm64_1277293214_15769600;private: bool __cdecl COpenControlPanel::_MapLegacyName(unsigned short const *,unsigned short *,unsigned int,bool *);3179560
+1;shell32.dll;arm64_1277293214_15769600;public: virtual long __cdecl COpenControlPanel::Open(unsigned short const *,unsigned short const *,struct IUnknown *);3174752;private: bool __cdecl COpenControlPanel::_MapLegacyName(unsigned short const *,unsigned short *,unsigned int,bool *);3179560
