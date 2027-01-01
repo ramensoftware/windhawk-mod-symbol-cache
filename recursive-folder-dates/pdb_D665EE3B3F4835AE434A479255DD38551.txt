@@ -1,0 +1,1 @@
+1#windows.storage.dll#arm64_1853762632_9646080#public: long __cdecl CRecursiveFolderOperation::Prepare(void)#1627448#public: virtual long __cdecl CRecursiveFolderOperation::Do(void)#1696768
